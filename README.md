@@ -21,7 +21,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 
 ## Fonctionnement
 
-- **100 firmwares natifs**, compilés en WebAssembly depuis leurs sources par une action GitHub ([performances](docs/performance.md)).
+- **101 firmwares natifs**, compilés en WebAssembly depuis leurs sources par une action GitHub ([performances](docs/performance.md)) ; Orrery, publié sans sources, joue le module de son auteur.
 - **43 émulés** sur [fm1-emu](https://github.com/joakimeriksson/fm1-emu) (Joakim Eriksson), figé au commit `60645a5`.
 - **FM-1+VA** est écrit d'après le manuel de Baud Girl ; son firmware n'est pas redistribué.
 - Les paquets `.fwsc` sont ceux de leurs auteurs, vérifiés par SHA-256 ([catalogue](firmwares/catalogue.json), [vérification](docs/verification.md)).
@@ -97,7 +97,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 </details>
 
 <details>
-<summary>Synthé (56)</summary>
+<summary>Synthé (57)</summary>
 
 | Firmware | Auteur | Licence | Source | État |
 |---|---|---|---|---|
@@ -143,6 +143,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | NOIZ DEMONS | SPIKE the Percussionist | GPL-3.0 | [4fe0f1a](https://github.com/SPIKE-the-Percussionist/noiz_demons/tree/4fe0f1afb4d97f56dfb763c176679fe6e059ecec) | fonctionne, natif |
 | OberVave | zvenson | GPL-3.0 | [4673c4a](https://github.com/zvenson/obervave/tree/4673c4a7579a9dd0260d08febe875ffac9608917) | fonctionne, natif |
 | OPN-1 | putchdev | GPL-3.0 | [960c103](https://github.com/putchdev/opn-1/tree/960c1038cb660788026c8136467e99597019a333) | fonctionne |
+| Orrery | XWAVE Art | Usage libre (XWAVE Art), sans source publiée | [12d01d9](https://github.com/XWAVEart/orrery-fm1/tree/12d01d951ecd88b60468dbe46acf03a5dd326af3) | non évalué, natif |
 | PATCHWERK | Matt Kuebrich | GPL-3.0-only | [6f91629](https://github.com/MattKuebrich/patchwerk/tree/6f91629dfae5cf40675f7355cfe46b0d42b8b224) | non évalué, natif |
 | Penumbra | Lunar Eclipse Forge | GPL-3.0 | [dcc00e1](https://github.com/MadMooneyham/Penumbra/tree/dcc00e18016dd352a4373fc7a3c69ce4f72a1dbf) | vérifié |
 | Ruido | Miguel Hernández Domenech | GPL-3.0-only | [963e912](https://github.com/miguelhd/ruido/tree/963e91203f4dece98e9a6944c52dac5ed92bb417) | non évalué, natif |
@@ -236,7 +237,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 - **Ce dépôt** : licence MIT (`LICENSE`), © 2026 Ninjathune-Human, sauf ce qui reprend du code sous GPL-3.0 et reste sous GPL-3.0 (`LICENSES/GPL-3.0.txt`) : `index.html`, dont le panneau est adapté de l'[émulateur DUB-1](https://github.com/sbegueria/fm1-dub) (le moteur FM-1+VA, écrit ici, est sous MIT, comme sa copie `engine.js`), et les adaptateurs de `tools/worklets/` écrits d'après le code de leur firmware (marqués `SPDX-License-Identifier: GPL-3.0-only`).
 - **Polices** : M PLUS Rounded 1c et Barlow Semi Condensed, SIL Open Font License 1.1 (`LICENSES/OFL-1.1.txt`).
 - **fm1-emu** : licence MIT, © 2026 Joakim Eriksson (`runtime/LICENSE-fm1-emu.txt`).
-- **Firmwares** : chacun sous la licence de son auteur (GPL-3.0 pour la plupart, MPL-2.0 pour neuf, Apache-2.0 pour le firmware officiel V15), textes dans `firmwares/licences/` ; la colonne « Source » renvoie au code exact de chaque paquet.
+- **Firmwares** : chacun sous la licence de son auteur (GPL-3.0 pour la plupart, MPL-2.0 pour neuf, Apache-2.0 pour le firmware officiel V15), textes dans `firmwares/licences/` (Orrery : usage libre accordé par XWAVE Art, sans licence de redistribution explicite) ; la colonne « Source » renvoie au code exact de chaque paquet.
 - **Catalogue** : d'après le [FM-1 Firmware Hub](https://thefirmwarehub.com/) de zvenson.
 - **FM-1+VA** est une création de Baud Girl ([baudgirl.com](https://baudgirl.com/work/FM-1+VA)).
 - FM-1 est une marque de son propriétaire. Projet indépendant.

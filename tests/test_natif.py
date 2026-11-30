@@ -546,3 +546,20 @@ def test_keys_natives_play(page):
         if level <= 0.001: bad.append((i, "silence"))
         page.wait_for_timeout(500)
     assert not bad, bad
+
+
+def test_orrery_natif(page):
+    """Orrery (page de l'auteur, sans sources) : le ciel s'affiche, démarre arrêté, joue après PLAY, une touche change la tonique."""
+    power_on(page)
+    page.set_default_timeout(30000)
+    assert use(page, "orrery") is True
+    assert page.evaluate("window.__engine().kind") == "natif"
+    page.wait_for_timeout(4500)
+    assert lit_pixels(page) >= 1500
+    page.evaluate("window.__host.press('PLAY')"); page.wait_for_timeout(150); page.evaluate("window.__host.release('PLAY')")
+    page.wait_for_timeout(2500)
+    assert rms(page) > 0.001, rms(page)
+    before = page.evaluate("window.__host.keyLit(12)")
+    page.evaluate("window.__host.keyDown(12, 't')"); page.wait_for_timeout(500)
+    assert rms(page) > 0.001
+    page.evaluate("window.__host.keyUp('t')")

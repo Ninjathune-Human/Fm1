@@ -812,6 +812,15 @@
    "wasm": "build/natif/speak37.wasm",
    "worklet": "tools/worklets/rfm1.js",
    "dialecte": "choralroot"
+  },
+  {
+   "id": "orrery",
+   "depot": "XWAVEart/orrery-fm1",
+   "commit": "12d01d951ecd88b60468dbe46acf03a5dd326af3",
+   "script": "README.md",
+   "construction": "mkdir -p app/build && cp -r emu app/build/emu && cp licenses/THIRD_PARTY_NOTICES.md LICENSE.txt && python3 \"$HERE/tools/worklets/fm1base_bundle.py\" app/build/emu natif-orrery",
+   "wasm": "app/build/emu/app.wasm",
+   "dialecte": "base"
   }
  ]
 }

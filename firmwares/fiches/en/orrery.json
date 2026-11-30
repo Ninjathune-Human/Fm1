@@ -1,0 +1,113 @@
+{
+ "id": "orrery",
+ "resume": "A playable sky: a seed grows a small solar system (a star, planets, sometimes a companion, a dust belt and comets) whose orbits are the music. The 27 keys set the scale root and do not trigger voices.",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "Moves the keyboard register down (not the sounding root). Held together with OCT+ for about a second, centres the register."
+  },
+  {
+   "commande": "OCT+",
+   "role": "Moves the keyboard register up. Held together with OCT- for about a second, centres the register."
+  },
+  {
+   "commande": "FX",
+   "role": "Effect pages: SPACE (hall), SHIMMER, WOW / DRIVE. Held, BYPASS turns hall, shimmer, tape, wow and drive off; a second hold turns them back on."
+  },
+  {
+   "commande": "SEL",
+   "role": "PITCH: scale, glide, voicing. Held, opens the scale list (K1 scrolls, SAVE picks, HOME returns)."
+  },
+  {
+   "commande": "ENV",
+   "role": "REROLL: rerolls the selected body, keeping its orbit and the root. Held, REGEN rerolls every planet."
+  },
+  {
+   "commande": "LFO",
+   "role": "MOTION: orbit, moon (a planet's own LFO), overall motion."
+  },
+  {
+   "commande": "EDIT",
+   "role": "SOUND: the selected body's sound (MAIN, then VOICE pages). In the library, held, starts a delete."
+  },
+  {
+   "commande": "GLO",
+   "role": "MIX: levels, balance, reverb, extras. Held, opens SETTINGS (ECO, HOME K, TEMPO, KEY GLIDE)."
+  },
+  {
+   "commande": "HOME",
+   "role": "Back to the top-down sky. Held, FREEZE stops orbit time while the drones keep sounding; hold again to unfreeze."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Saves the sky into the current slot, or the next empty one. Held, opens the 64-slot library."
+  },
+  {
+   "commande": "ARP",
+   "role": "GENESIS: a new sky from a fresh seed, keeping the play or stop state. Held, SUPERNOVA: a new sky that keeps the key and scale if the star is heavy enough."
+  },
+  {
+   "commande": "SEQ",
+   "role": "KEY SEQ: the key-sequence page. Held, ALIGN stays at maximum while you hold."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Play or stop (boots stopped, silent). Held, resets the sky's clock to bar 0."
+  },
+  {
+   "commande": "REC",
+   "role": "Arms or finishes recording a key sequence (16 steps at most). Held, clears the sequence."
+  },
+  {
+   "commande": "MASTER",
+   "role": "Output level."
+  },
+  {
+   "commande": "SELECT",
+   "role": "Chooses the body the pages and K knobs edit: star, companion, planets inner to outer, belt, comets, then the whole sky."
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Chooses the scale from 86 (Aeolian by default)."
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "Speed of orbit time, from STOP to 64X (1X by default)."
+  },
+  {
+   "commande": "Touches",
+   "role": "The 27 keys (F to G) set the scale root and leave it there when released; a MIDI note does the same and its release is ignored."
+  }
+ ],
+ "gestes": [
+  "OCT- and OCT+ together: centres the keyboard register.",
+  "Hold FX: BYPASS the effects, again to bring them back.",
+  "Hold HOME: FREEZE, orbit time stops.",
+  "Hold SAVE: library; in it, SAVE loads, held SAVE writes, held EDIT deletes.",
+  "REC, then keys, then REC: records a path of roots the sky walks at the rate you set."
+ ],
+ "modes": [
+  {
+   "nom": "Page groups",
+   "texte": "SOUND, MOTION, PITCH, MIX and FX are groups: the first tap opens the group's last page, further taps cycle it. K1 to K4 set the page's four parameters; on the home sky, those of the selected body."
+  },
+  {
+   "nom": "Key sequence",
+   "texte": "REC records up to 16 roots (the first key also becomes the root), a second REC plays them at the RATE set on the KEY SEQ page."
+  },
+  {
+   "nom": "Library",
+   "texte": "64 slots keep the sky, with each planet's shape and detune. Settings (ECO, HOME K, TEMPO) are kept separately."
+  }
+ ],
+ "a_savoir": [
+  "It is not a keyboard where each key starts a voice: once PLAY is pressed the sky is already sounding, and orbit time moves the sound.",
+  "If an edit would overtax the processor budget, the screen says NO ROOM and the change is refused.",
+  "MIDI clock is not wired: tempo is the SETTINGS value. USB audio input is not used."
+ ],
+ "source": {
+  "url": "https://github.com/XWAVEart/orrery-fm1/blob/12d01d951ecd88b60468dbe46acf03a5dd326af3/README.md",
+  "commit": "12d01d951ecd88b60468dbe46acf03a5dd326af3"
+ },
+ "d_apres_le_code": false
+}

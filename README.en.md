@@ -21,7 +21,7 @@ In the Duo, at the top of FM1-B's list: capture a sound (microphone, the FM-1 ne
 
 ## How it works
 
-- **100 native firmwares**, compiled to WebAssembly from their sources by a GitHub Action ([performance](docs/performance.md)).
+- **101 native firmwares**, compiled to WebAssembly from their sources by a GitHub Action ([performance](docs/performance.md)); Orrery, published without sources, runs its author's build.
 - **43 emulated** on [fm1-emu](https://github.com/joakimeriksson/fm1-emu) (Joakim Eriksson), pinned at commit `60645a5`.
 - **FM-1+VA** is written from Baud Girl's manual; her firmware is not redistributed.
 - The `.fwsc` packages are their authors', checked by SHA-256 ([catalogue](firmwares/catalogue.json), [verification](docs/verification.md)).
@@ -31,5 +31,5 @@ The full list, with authors, licences and the exact source of each package, is i
 ## Licences
 
 - This repository: MIT, except `index.html` (panel adapted from the [DUB-1 emulator](https://github.com/sbegueria/fm1-dub)) and the firmware adapters in `tools/worklets/`, which stay under GPL-3.0.
-- fm1-emu: MIT, © 2026 Joakim Eriksson. Each firmware keeps its author's licence (`firmwares/licences/`). Catalogue after zvenson's [FM-1 Firmware Hub](https://thefirmwarehub.com/).
+- fm1-emu: MIT, © 2026 Joakim Eriksson. Each firmware keeps its author's licence (`firmwares/licences/`). Orrery: free use granted by XWAVE Art, with no explicit redistribution licence. Catalogue after zvenson's [FM-1 Firmware Hub](https://thefirmwarehub.com/).
 - FM-1 is a trademark of its owner. Independent project.

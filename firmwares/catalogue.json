@@ -2085,6 +2085,31 @@
    "tempo_lie": false
   },
   {
+   "id": "orrery",
+   "nom": "Orrery",
+   "version": "v17",
+   "auteur": "XWAVE Art",
+   "categories": [
+    "Synthé"
+   ],
+   "licence": "Usage libre (XWAVE Art), sans source publiée",
+   "beta": false,
+   "fichier": null,
+   "sha256": "3d51f2bb1fb3e61fb4156e1c51466dafa2fcb43f859390c458bb849486c13c7d",
+   "taille": null,
+   "depot": "https://github.com/XWAVEart/orrery-fm1",
+   "commit_source": "12d01d951ecd88b60468dbe46acf03a5dd326af3",
+   "source_c": null,
+   "description": "A generative cinematic ambient solar-system drone instrument: a seed grows a star and planets whose orbits are the music, and the 27 keys set the scale root.",
+   "emulateur_fm1emu": "pas encore évalué",
+   "paquet_en_ligne": null,
+   "provenance_paquet": "natif seulement ; émulateur navigateur publié par l'auteur (emu/, fm1-base) au commit indiqué, sans sources ; sha256 du firmware v17 selon son README",
+   "natif_seulement": true,
+   "horloge_midi": false,
+   "tempo_lie": false,
+   "vignette": "firmwares/vignettes/orrery.png"
+  },
+  {
    "id": "perf1",
    "nom": "PERF-1",
    "version": "0.17.0",

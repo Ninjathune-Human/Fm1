@@ -1,0 +1,113 @@
+{
+ "id": "orrery",
+ "resume": "Un ciel jouable : une graine fait naître un petit système solaire (une étoile, des planètes, parfois une compagne, une ceinture de poussière, des comètes) dont les orbites sont la musique. Les 27 touches choisissent la tonique de la gamme, sans déclencher de voix.",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "Descend le registre du clavier (pas la tonique qui sonne). Avec OCT+ maintenus ensemble environ une seconde, recentre le registre."
+  },
+  {
+   "commande": "OCT+",
+   "role": "Monte le registre du clavier. Avec OCT- maintenus ensemble environ une seconde, recentre le registre."
+  },
+  {
+   "commande": "FX",
+   "role": "Pages d'effets : SPACE (salle), SHIMMER, WOW / DRIVE. Maintenu, BYPASS coupe salle, shimmer, bande, wow et drive ; un second maintien les rétablit."
+  },
+  {
+   "commande": "SEL",
+   "role": "PITCH : gamme, glissando (GLIDE), voicing. Maintenu, ouvre la liste des gammes (K1 défile, SAVE choisit, HOME revient)."
+  },
+  {
+   "commande": "ENV",
+   "role": "REROLL : retire au hasard l'astre sélectionné en gardant son orbite et la tonique. Maintenu, REGEN retire toutes les planètes."
+  },
+  {
+   "commande": "LFO",
+   "role": "MOTION : orbite, lune (le LFO propre d'une planète), mouvement général."
+  },
+  {
+   "commande": "EDIT",
+   "role": "SOUND : le son de l'astre sélectionné (pages MAIN puis VOICE). Dans la bibliothèque, maintenu, commence une suppression."
+  },
+  {
+   "commande": "GLO",
+   "role": "MIX : niveaux, balance, réverbération, extras. Maintenu, ouvre SETTINGS (ECO, HOME K, TEMPO, KEY GLIDE)."
+  },
+  {
+   "commande": "HOME",
+   "role": "Revient au ciel vu d'en haut. Maintenu, FREEZE arrête le temps des orbites sans couper les drones ; un second maintien le relance."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Garde le ciel dans l'emplacement courant, ou dans le prochain vide. Maintenu, ouvre la bibliothèque de 64 emplacements."
+  },
+  {
+   "commande": "ARP",
+   "role": "GENESIS : un nouveau ciel depuis une graine neuve, sans changer l'état lecture ou arrêt. Maintenu, SUPERNOVA : un nouveau ciel qui garde la tonique et la gamme si l'étoile est assez massive."
+  },
+  {
+   "commande": "SEQ",
+   "role": "KEY SEQ : la page de la séquence de toniques. Maintenu, ALIGN reste au maximum le temps du maintien."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Lance ou arrête (démarre arrêté, silencieux). Maintenu, remet l'horloge du ciel à la mesure 0."
+  },
+  {
+   "commande": "REC",
+   "role": "Arme ou termine l'enregistrement d'une séquence de toniques (16 pas au plus). Maintenu, efface la séquence."
+  },
+  {
+   "commande": "MASTER",
+   "role": "Volume de sortie."
+  },
+  {
+   "commande": "SELECT",
+   "role": "Choisit l'astre que les pages et les molettes K éditent : étoile, compagne, planètes de l'intérieur vers l'extérieur, ceinture, comètes, puis le ciel entier."
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Choisit la gamme parmi 86 (éolien par défaut)."
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "Vitesse du temps des orbites, de STOP à 64X (1X par défaut)."
+  },
+  {
+   "commande": "Touches",
+   "role": "Les 27 touches (Fa à Sol) fixent la tonique de la gamme et la laissent quand on les relâche ; une note MIDI fait de même, le relâchement est ignoré."
+  }
+ ],
+ "gestes": [
+  "OCT- et OCT+ ensemble : recentre le registre du clavier.",
+  "FX maintenu : BYPASS des effets, puis de nouveau pour les rétablir.",
+  "HOME maintenu : FREEZE, le temps des orbites s'arrête.",
+  "SAVE maintenu : bibliothèque ; dans la bibliothèque, SAVE charge, SAVE maintenu écrit, EDIT maintenu supprime.",
+  "REC, puis des touches, puis REC : enregistre un chemin de toniques que le ciel parcourt au rythme réglé."
+ ],
+ "modes": [
+  {
+   "nom": "Pages en groupes",
+   "texte": "SOUND, MOTION, PITCH, MIX et FX sont des groupes : le premier appui ouvre la dernière page du groupe, les suivants les parcourent. Les molettes K1 à K4 règlent les quatre paramètres de la page ; sur l'accueil, ceux de l'astre sélectionné."
+  },
+  {
+   "nom": "Séquence de toniques",
+   "texte": "REC enregistre jusqu'à 16 toniques (la première touche devient aussi la tonique), un second REC les joue au rythme RATE de la page KEY SEQ."
+  },
+  {
+   "nom": "Bibliothèque",
+   "texte": "64 emplacements gardent le ciel, avec la forme et le désaccord de chaque planète. Les réglages (ECO, HOME K, TEMPO) sont gardés à part."
+  }
+ ],
+ "a_savoir": [
+  "Ce n'est pas un clavier où chaque touche lance une voix : une fois PLAY pressé, le ciel sonne déjà ; le temps des orbites fait bouger le son.",
+  "Si une modification dépasse le budget du processeur, l'écran affiche NO ROOM et le changement est refusé.",
+  "L'horloge MIDI n'est pas branchée : le tempo est la valeur de SETTINGS. L'entrée audio USB n'est pas utilisée."
+ ],
+ "source": {
+  "url": "https://github.com/XWAVEart/orrery-fm1/blob/12d01d951ecd88b60468dbe46acf03a5dd326af3/README.md",
+  "commit": "12d01d951ecd88b60468dbe46acf03a5dd326af3"
+ },
+ "d_apres_le_code": false
+}
