@@ -19,8 +19,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  FM1_EMU_COMMIT: 60645a58d6cd1597ed565a3f00e4981964623232
-  RUNTIME_TAG: runtime-60645a5
+  FM1_EMU_COMMIT: 12d6b57cebe3c1868cece0bdd68f409cc3e699df
+  RUNTIME_TAG: runtime-12d6b57
   EMSDK_VERSION: 3.1.64
   NATIF_TAG: natif
 

@@ -22,7 +22,7 @@ In the Duo, at the top of FM1-B's list: capture a sound (microphone, the FM-1 ne
 ## How it works
 
 - **101 native firmwares**, compiled to WebAssembly from their sources by a GitHub Action ([performance](docs/performance.md)); Orrery, published without sources, runs its author's build.
-- **43 emulated** on [fm1-emu](https://github.com/joakimeriksson/fm1-emu) (Joakim Eriksson), pinned at commit `60645a5`.
+- **43 emulated** on [fm1-emu](https://github.com/joakimeriksson/fm1-emu) (Joakim Eriksson), pinned at commit `12d6b57`.
 - **FM-1+VA** is written from Baud Girl's manual; her firmware is not redistributed.
 - The `.fwsc` packages are their authors', checked by SHA-256 ([catalogue](firmwares/catalogue.json), [verification](docs/verification.md)).
 

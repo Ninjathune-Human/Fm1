@@ -22,7 +22,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 ## Fonctionnement
 
 - **101 firmwares natifs**, compilés en WebAssembly depuis leurs sources par une action GitHub ([performances](docs/performance.md)) ; Orrery, publié sans sources, joue le module de son auteur.
-- **43 émulés** sur [fm1-emu](https://github.com/joakimeriksson/fm1-emu) (Joakim Eriksson), figé au commit `60645a5`.
+- **43 émulés** sur [fm1-emu](https://github.com/joakimeriksson/fm1-emu) (Joakim Eriksson), figé au commit `12d6b57`.
 - **FM-1+VA** est écrit d'après le manuel de Baud Girl ; son firmware n'est pas redistribué.
 - Les paquets `.fwsc` sont ceux de leurs auteurs, vérifiés par SHA-256 ([catalogue](firmwares/catalogue.json), [vérification](docs/verification.md)).
 
