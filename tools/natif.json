@@ -170,7 +170,7 @@
   {
    "id": "estampie",
    "depot": "ocean/estampie",
-   "commit": "a53ecf428c29c780108fd70a31b71a32a6b5c313",
+   "commit": "57ea691aae13122cfb59b1f5a6518179ff029cd2",
    "script": "web/emu/build.sh",
    "zig": "0.17.0"
   },
@@ -297,7 +297,7 @@
   {
    "id": "golana",
    "depot": "Gadlele/Golana",
-   "commit": "a4d7ca2e5d52a4c35e2468401f00d883cadbda03",
+   "commit": "472914d794fb879eb502f62d3380a3b674ab2547",
    "script": "web/emu/build.sh"
   },
   {
