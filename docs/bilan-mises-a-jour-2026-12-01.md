@@ -126,3 +126,52 @@ Version compilée désormais (ancienne version du catalogue, version publiée) :
 - **ZP-12** 2.5 → 3.0 : la 3.0 range son kit d'usine dans la zone d'échantillons de sa flash (protocole 6) et son lien d'envoi appelle link.kit(), que la page ne fournissait pas. Ajouts : export sim_zl_kitv (zp12_avant.sh), zone du kit gardée secteur par secteur quand elle diffère du kit d'usine (zp12.js), link.kit dans takeZp12 (index.html). L'ancien test d'envoi attendait 16 sons d'un son de 4 s : ils ne tiennent pas (7), recalé sur 1 s.
 
 **Écartés d'office** : Hortator, Rainbow (noms de version qui ne se comparent pas), Melodee et SLOOP3 (le catalogue est en stable, la publication est une préversion), MIDImon, Opn1 et TastyWaves (déjà plus récents que le catalogue).
+
+## Relecture des fiches (1er décembre 2026)
+
+Pour chacun des 50 natifs mis à jour, le document source de la fiche a été comparé entre l'ancien commit et le nouveau (lignes ajoutées + supprimées). Une fiche est à relire d'abord si son document a beaucoup changé.
+
+| Natif | Document source | Lignes changées |
+|---|---|---|
+| perf1 | `docs/MANUAL.md` | 2914 |
+| tessera | `MANUAL.md` | 2878 |
+| mono2k | `web/manual.html` | 1302 |
+| estampie | `docs/guide/guide.html` | 1231 |
+| loom | `docs/MANUAL.md` | 945 |
+| fmel | `firmware/src/mel.c` | 464 |
+| arctic | `MANUAL.md` | 367 |
+| amb | `docs/MANUAL.md` | 362 |
+| felucca8 | `README.md` | 355 |
+| monk | `docs/MANUAL.md` | 277 |
+| ravel | `README.md` | 275 |
+| dub | `docs/MANUAL.md` | 261 |
+| mope1 | `README.md` | 196 |
+| grimm | `MANUAL.md` | 156 |
+| delrio | `README.md` | 121 |
+| choralroot | `docs/MANUAL.md` | 92 |
+| skiff | `README.md` | 85 |
+| golana | `docs/MANUAL.md` | 85 |
+| chipbox | `site/guide/index.html` | 82 |
+| frodhes | `README.md` | 79 |
+| fomni | `README.md` | 71 |
+| duell | `docs/QUICKSTART.md` | 60 |
+| frasil | `README.fr.md` | 51 |
+| felucca | `README.md` | 48 |
+| nachtfahrt | `docs/MANUAL.md` | 39 |
+| fumi | `README.md` | 27 |
+| niagara | `README.md` | 25 |
+| zp12 | `README.md` | 23 |
+| fmini | `docs/index.html` | 19 |
+| echofield | `README.md` | 19 |
+| x0x | `docs/MANUAL.md` | 18 |
+| min1 | `README.md` | 18 |
+| elixir | `README.md` | 10 |
+| scintilla | `firmware/README.md` | 6 |
+| ctl | `README.md` | 5 |
+| obervave | `README.md` | 4 |
+| dark1 | `docs/MANUAL.md` | 4 |
+| bytemania | `README.md` | 2 |
+
+Document inchangé (fiche toujours juste) : caravel, golanadz, mutable, polly, shineon, spampy.
+
+Sans fiche : aurora, chimeravocal, dinghy, evilgenius, ruido, smileyface.
