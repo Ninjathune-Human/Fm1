@@ -136,7 +136,7 @@
   {
    "id": "dub",
    "depot": "sbegueria/fm1-dub",
-   "commit": "05b992a37f7dc7d11f49c22403966dec3ee20ba1",
+   "commit": "e89138a3de7d11f97c941ef467d166eb0763d160",
    "script": "web/emu/build.sh",
    "avant": "mkdir -p build/gen build/emu && (python3 tools/gen_font.py build/gen/felucca_font.h || python3 tools/gen_font_noraqm.py tools/gen_font.py build/gen/felucca_font.h) && python3 tools/gen_words.py firmware/words.tsv web/words build/gen/ann_words.h",
    "construction": "$ZIG cc -target wasm32-wasi -mexec-model=reactor -O2 -g0 -ffp-contract=off -std=gnu99 -w -DEN_HOST -DEN_WEB '-DEN_VERSION=\"1.4.3\"' -Ifirmware/src -Ifirmware/src/dsp -Ibuild/gen -Wl,--strip-debug -Wl,--export-dynamic -Wl,-z,stack-size=1048576 -Wl,--initial-memory=33554432 -o build/emu/amb.wasm web/emu/amb_web.c firmware/src/dsp/amb.c && cp web/emu/worklet.js build/emu/",
@@ -597,7 +597,7 @@
   {
    "id": "tessera",
    "depot": "Rastapopolix/tessera",
-   "commit": "49d0475c307edf4a4686f2c3892f1cb657969bcf",
+   "commit": "a4bbd6df833edda9a09dda5398b421282e58eace",
    "script": "web/sim/build.sh",
    "avant": "python3 tools/gen_909_tables.py build/gen/x0x_drum_tables.h"
   },
@@ -656,7 +656,7 @@
   {
    "id": "zp12",
    "depot": "zvenson/zp12",
-   "commit": "70972d2dc0f25decec6e28b2b35f85b3f55dc491",
+   "commit": "7b8b97586ef87854d1859aad907e5f10ca49898d",
    "script": "sim/build.sh",
    "zig": "0.17.0",
    "avant": "bash \"$HERE/tools/worklets/zp12_avant.sh\"",
