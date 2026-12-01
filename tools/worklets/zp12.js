@@ -9,7 +9,8 @@ const STORE_LO = 0xC4000, SECT = 4096, HOLD_MS = 24;
 const PARTS = [[0xC4000, 0xDC000], [0xE5000, 0xE9000], [0xEA000, 0xFC000]];
 const BTN = (b) => (b < 12 ? b + 2 : b - 12);                 // bouton du panneau (FX..REC, OCT- OCT+) → ordre Dinghy
 const ENC = [0, 1, 6, 2, 3, 4, 5];                            // rôle du panneau (SELECT ALGORITHM PRESETS K1..K4) → zp12
-const inParts = (a, n) => PARTS.some(([lo, hi]) => a >= lo && a + n <= hi);
+let KITAREA = null;                                          // (3.0) la zone d'échantillons du kit d'usine : [ZK_LO, ZK_HI), où ses propres sons peuvent aller
+const inParts = (a, n) => PARTS.some(([lo, hi]) => a >= lo && a + n <= hi) || (KITAREA !== null && a >= KITAREA[0] && a + n <= KITAREA[1]);
 
 class Zp12 extends AudioWorkletProcessor {
   constructor() {
@@ -24,6 +25,8 @@ class Zp12 extends AudioWorkletProcessor {
       try {
         const ex = (this.ex = (await WebAssembly.instantiate(m.wasm, {})).instance.exports), f = this.flash();
         const s = m.sectors;
+        KITAREA = ex.sim_zl_kitv ? [ex.sim_zl_kitv(0xFFFF, 0), ex.sim_zl_kitv(0xFFFF, 1)] : null;
+        this.kit0 = KITAREA ? f.slice(KITAREA[0], KITAREA[1]) : null;      // le kit d'usine tel que le firmware le met : seuls les secteurs qui en diffèrent sont gardés
         if (s instanceof ArrayBuffer) { if (s.byteLength === ex.sim_store_size()) f.set(new Uint8Array(s), STORE_LO); }   // (une sauvegarde d'avant : sa réserve seule)
         else for (const [k, v] of Object.entries(s || {})) {
           const off = +k, b = v instanceof Uint8Array ? v : new Uint8Array(v);
@@ -52,6 +55,14 @@ class Zp12 extends AudioWorkletProcessor {
     const ex = this.ex, f = this.flash();
     let value = 0, error = null;
     if (m.op === "kit") value = ex.sim_zl_kit();
+    else if (m.op === "kitinfo") {                           // 3.0 (protocole 6) : la zone et les sons d'usine, comme la réponse KIT de sp_link.c ; null avant
+      if (!KITAREA) value = null;
+      else {
+        const waves = [];
+        for (let k = 0; k < ex.sim_zl_kitv(0xFFFF, 2); k++) waves.push({ off: ex.sim_zl_kitv(k, 0), n: ex.sim_zl_kitv(k, 1), crc: ex.sim_zl_kitv(k, 2), state: ex.sim_zl_kitv(k, 3) });
+        value = { lo: KITAREA[0], hi: KITAREA[1], waves };
+      }
+    }
     else if (m.op === "read") value = Array.from(f.subarray(m.a, m.a + m.n));
     else if (m.op === "erase") { if (m.a % SECT || !inParts(m.a, SECT)) error = "erase"; else { f.fill(0xff, m.a, m.a + SECT); this.dirty = true; } }
     else if (m.op === "write") {
@@ -98,6 +109,10 @@ class Zp12 extends AudioWorkletProcessor {
       this.writes = w; this.dirty = false;
       const f = this.flash(), sectors = {};
       for (const [lo, hi] of PARTS) for (let a = lo; a < hi; a += SECT) { const s = f.subarray(a, a + SECT); if (s.some((v) => v !== 0xff)) sectors[a] = s.slice(); }
+      if (KITAREA) for (let a = KITAREA[0]; a < KITAREA[1]; a += SECT) {     // la zone du kit : ce qui n'est plus le kit d'usine (un son à soi, un secteur effacé)
+        const s = f.subarray(a, a + SECT), o = this.kit0.subarray(a - KITAREA[0], a - KITAREA[0] + SECT);
+        if (s.some((v, i) => v !== o[i])) sectors[a] = s.slice();
+      }
       msg.sectors = sectors;
     }
     if (this.frames >= sampleRate) { msg.load = this.busy / ((this.frames / sampleRate) * 1000); this.busy = this.frames = 0; }

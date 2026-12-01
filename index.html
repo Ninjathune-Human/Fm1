@@ -2758,7 +2758,9 @@ class NativeFirmware {
   async takeZp12(files, ac) {
     await import(new URL(this.entry.natif + this.entry.natif_echantillons, location.href).href);
     const Z = window.ZP12Link, call = (op, o = {}) => this.ask({ type: "zp12", op, ...o });
-    const link = { info: { proto: 5, kit: await call("kit") }, hold: async () => {}, reboot: async () => {},
+    const kitinfo = await call("kitinfo");            // 3.0 (protocole 6) : le kit d'usine dans la zone d'échantillons ; null avant
+    const link = { info: { proto: kitinfo ? 6 : 5, kit: await call("kit") }, hold: async () => {}, reboot: async () => {},
+      kit: async () => (kitinfo ? await call("kitinfo") : null),
       erase: (a) => call("erase", { a }), write: (a, data) => call("write", { a, data }), read: (a, n) => call("read", { a, n }),
       reload: () => call("reload"), assign: async (pad, wave) => { if (await call("assign", { a: (pad & 31) | (wave & 63) << 8 })) throw new Error("pad refusé"); } };
     const d = await Z.readDir(link), names = [];

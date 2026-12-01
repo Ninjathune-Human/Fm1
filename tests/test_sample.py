@@ -660,7 +660,7 @@ def test_cibles_selon_fm1a(page):
     assert b.evaluate("window.__sample.targets()") == ["file", "erase"]          # FM-1+VA ne prend pas d'échantillons
 
 
-def sent_to(page, tmp_path, fid):
+def sent_to(page, tmp_path, fid, seconds=4):
     from test_natif import _natif
     from test_emu import use
     _natif(fid)
@@ -672,7 +672,7 @@ def sent_to(page, tmp_path, fid):
     a.wait_for_timeout(4000)                                                     # l'écran de démarrage
     b.evaluate("document.getElementById('go').click()")
     b.wait_for_function("window.__sample.on")
-    import_wav(b, wav(tmp_path / "boucle.wav", 4))
+    import_wav(b, wav(tmp_path / "boucle.wav", seconds))
     assert fid in b.evaluate("window.__sample.targets()")
     send_key(b)
     b.evaluate(f"window.__sample.target = '{fid}'")
@@ -689,7 +689,7 @@ def test_envoi_pigeon(page, tmp_path):
 
 
 def test_envoi_zp12(page, tmp_path):
-    a, b = sent_to(page, tmp_path, "zp12")
+    a, b = sent_to(page, tmp_path, "zp12", 1)      # (un son de 1 s : ses 16 tranches tiennent dans sa mémoire ; celles de 4 s, un quart de seconde chacune, non : 7 sons)
     send_key(b)
     a.wait_for_function("document.getElementById('status').textContent.startsWith('zp12 : 16 sons')", timeout=60000)
 

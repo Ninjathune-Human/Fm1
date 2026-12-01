@@ -656,7 +656,7 @@
   {
    "id": "zp12",
    "depot": "zvenson/zp12",
-   "commit": "7b8b97586ef87854d1859aad907e5f10ca49898d",
+   "commit": "70972d2dc0f25decec6e28b2b35f85b3f55dc491",
    "script": "sim/build.sh",
    "zig": "0.17.0",
    "avant": "bash \"$HERE/tools/worklets/zp12_avant.sh\"",
