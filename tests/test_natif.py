@@ -225,6 +225,9 @@ def test_every_native_reacts(page):
         page.wait_for_timeout(4000)        # après l'écran de démarrage (environ 3 s chez fmini et pigeon), qui ignore le panneau
         granular = i in ("echofield", "graine")     # des grains discrets qui montent doucement : tenus plus longtemps, seuil plus bas
         percussif = i == "dungeontracker"           # une touche joue un échantillon de 0,2 s : mesuré tout de suite
+        if i == "orrery":                   # démarre arrêté, et SELECT y est déjà au bout de sa course (SKY, sans bouclage) : PLAY d'abord
+            page.evaluate("window.__host.press('PLAY')"); page.wait_for_timeout(150); page.evaluate("window.__host.release('PLAY')")
+            page.wait_for_timeout(1500)
         before = page.evaluate(shot)
         page.evaluate("window.__host.turn('SELECT', 3)")
         page.wait_for_timeout(400)

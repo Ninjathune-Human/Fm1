@@ -105,7 +105,7 @@ régénérer `firmwares/catalogue.json` depuis le Hub, puis revérifier chaque p
 
 ## Le cœur d'émulation fm1-emu
 
-Épinglé au commit `60645a5` ; la tête du dépôt (30 novembre) est **218 commits plus loin** (332 fichiers modifiés, dont le cœur, le worklet web et un catalogue rafraîchi chaque jour depuis le Hub, 353 firmwares). À reprendre : c'est la mise à jour qui touche le plus de firmwares d'un coup (tous les émulés), et la plus risquée (il faut rejouer toute la suite de tests).
+Épinglé au commit `60645a5` ; la tête du dépôt (30 novembre) est **218 commits plus loin** (332 fichiers modifiés, dont le cœur, le worklet web et un catalogue rafraîchi chaque jour depuis le Hub, 353 firmwares). **Repris le 1er décembre au commit `12d6b57`** (essai sur une branche d'essai : les 44 tests des émulés passent comme avant). À reprendre, c'était la mise à jour qui touchait le plus de firmwares d'un coup (tous les émulés), et la plus risquée (il faut rejouer toute la suite de tests).
 
 ## Autres constats
 
