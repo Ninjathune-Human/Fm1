@@ -139,7 +139,7 @@
    "commit": "05b992a37f7dc7d11f49c22403966dec3ee20ba1",
    "script": "web/emu/build.sh",
    "avant": "mkdir -p build/gen build/emu && (python3 tools/gen_font.py build/gen/felucca_font.h || python3 tools/gen_font_noraqm.py tools/gen_font.py build/gen/felucca_font.h) && python3 tools/gen_words.py firmware/words.tsv web/words build/gen/ann_words.h && python3 tools/gen_sets.py sets build/gen/first_sets.h && echo 'char *amb_getenv(const char *n) { (void)n; return 0; }' > build/gen/noenv.c",
-   "construction": "$ZIG cc -target wasm32-wasi -mexec-model=reactor -O2 -g0 -ffp-contract=off -std=gnu99 -w -DEN_HOST -DEN_WEB -Dgetenv=amb_getenv -DDUB1_CUES=0 '-DEN_VERSION=\"1.5.0\"' -Ifirmware/src -Ifirmware/src/dsp -Ibuild/gen -Wl,--strip-debug -Wl,--export-dynamic -Wl,-z,stack-size=1048576 -Wl,--initial-memory=33554432 -o build/emu/amb.wasm web/emu/amb_web.c firmware/src/dsp/amb.c build/gen/noenv.c && cp web/emu/worklet.js web/dub1container.js web/dub1sets.js build/emu/",
+   "construction": "$ZIG cc -target wasm32-wasi -mexec-model=reactor -O2 -g0 -ffp-contract=off -std=gnu99 -w -DEN_HOST -DEN_WEB -Dgetenv=amb_getenv -DDUB1_CUES=0 '-DEN_VERSION=\"1.5.0\"' -Ifirmware/src -Ifirmware/src/dsp -Ibuild/gen -Wl,--strip-debug -Wl,--export-dynamic -Wl,-z,stack-size=1048576 -Wl,--initial-memory=33554432 -o build/emu/amb.wasm web/emu/amb_web.c firmware/src/dsp/amb.c build/gen/noenv.c && cp web/emu/worklet.js web/dub1container.js web/dub1sets.js build/emu/ && sed -i 's/web_midi(m\\.st >>> 0, m\\.d1 >>> 0, m\\.d2 >>> 0)/web_midi((m.st ?? m.b0) >>> 0, (m.d1 ?? m.b1) >>> 0, (m.d2 ?? m.b2) >>> 0)/' build/emu/worklet.js",
    "wasm": "build/emu/amb.wasm",
    "zig": "0.17.0"
   },
