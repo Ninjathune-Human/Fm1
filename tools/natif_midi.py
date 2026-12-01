@@ -12,7 +12,7 @@ Avant la compilation, les versions navigateur des familles X0X (X0X, X0X RMX, FO
 NACHTFAHRT, DARK-1, HYP-1, PERF-1), dont le simulateur a une file d'entrée MIDI (plat_midi_in) que leur page ne remplit
 pas : le harnais (web/emu/*_web.c) exporte web_midi_in(port, paquet), qui la remplit comme le port USB de l'appareil ;
 leur worklet, de la même forme que ceux de fm1-base, reçoit ensuite la branche ci-dessus. (TRIBE n'a pas de file : son
-moteur ne lit pas le MIDI.) Tessera (web/sim) : son web_midi passe par midi_enqueue, qui date le paquet pour l'horloge.
+moteur ne lit pas le MIDI.) Tessera (web/sim, puis platform/core/tess_core.c depuis 3.7) : son web_midi passe par midi_enqueue, qui date le paquet pour l'horloge.
     python3 tools/natif_midi.py patch <dépôt>
 """
 import glob, os, re, sys
@@ -73,7 +73,7 @@ def patch(root):
     # midi_enqueue, celle du port USB (usb.c, dans le même fichier compilé), les y met
     usb = os.path.join(root, "firmware", "src", "usb.c")
     if os.path.exists(usb) and "static int midi_enqueue(uint32_t pkt, uint32_t source)" in open(usb, encoding="utf-8").read():
-        for h in sorted(glob.glob(os.path.join(root, "web", "sim", "*.c"))):
+        for h in sorted(glob.glob(os.path.join(root, "web", "sim", "*.c")) + glob.glob(os.path.join(root, "platform", "core", "tess_core.c"))):
             text = open(h, encoding="utf-8").read()
             if text.count(BARE) == 1:
                 open(h, "w", encoding="utf-8").write(text.replace(BARE, ENQUEUE))

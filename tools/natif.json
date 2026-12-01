@@ -597,7 +597,7 @@
   {
    "id": "tessera",
    "depot": "Rastapopolix/tessera",
-   "commit": "a4bbd6df833edda9a09dda5398b421282e58eace",
+   "commit": "49d0475c307edf4a4686f2c3892f1cb657969bcf",
    "script": "web/sim/build.sh",
    "avant": "python3 tools/gen_909_tables.py build/gen/x0x_drum_tables.h"
   },

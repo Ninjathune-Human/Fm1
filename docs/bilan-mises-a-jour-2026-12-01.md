@@ -122,7 +122,7 @@ Version compilée désormais (ancienne version du catalogue, version publiée) :
 
 **Refusés, laissés à leur commit précédent** (la vérification a échoué avec la nouvelle version) :
 - **Dub** 1.4.3 → 1.5.0 : deux causes, corrigées dans natif.json. (1) La commande de compilation, écrite pour 1.4.3, ne générait pas `first_sets.h`. (2) La 1.5.0 appelle `getenv` à chaque image (lecture de la batterie) ; les stubs WASI du worklet ne gèrent pas l'environnement, la libc quitte et le firmware s'arrête à la première image (écran noir). `getenv` est renommé vers une fonction vide à la compilation. (3) La 1.5.0 lit le MIDI de la page sous les champs st, d1, d2 (la page envoie b0, b1, b2) : le worklet accepte les deux, sinon le PLAY de l'autre FM-1 ne l'arrête pas en tempo lié.
-- **Tessera** 3.5.2 → 3.7.6 : le tempo lié du Duo ne part plus quand on lance PLAY sur l'autre FM-1.
+- **Tessera** 3.5.2 → 3.7.6 : cause trouvée, le filtre qui écarte le MIDI temps réel et la file MIDI sont passés de web/sim/sim.c à platform/core/tess_core.c, hors de portée de nos deux correctifs de construction (natif_build.sh, natif_midi.py). Ils couvrent ce fichier désormais ; en attente de la vérification.
 - **ZP-12** 2.5 → 3.0 : l'envoi d'échantillons ne se termine plus.
 
 **Écartés d'office** : Hortator, Rainbow (noms de version qui ne se comparent pas), Melodee et SLOOP3 (le catalogue est en stable, la publication est une préversion), MIDImon, Opn1 et TastyWaves (déjà plus récents que le catalogue).

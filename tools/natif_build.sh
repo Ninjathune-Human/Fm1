@@ -40,7 +40,7 @@ done
 
 # le MIDI temps réel (horloge, Start, Continue, Stop) jusqu'au firmware, comme par l'USB de l'appareil : la version navigateur
 # de la famille Felucca (web_midi, web/emu/felucca_web.c et ses copies) l'écarte, et le tempo lié du Duo en a besoin
-for f in $(grep -rlF 'if (status < 0x80u || status >= 0xF0u)' --include='*.c' . 2>/dev/null | grep -E '(^|/)web/'); do
+for f in $(grep -rlF 'if (status < 0x80u || status >= 0xF0u)' --include='*.c' . 2>/dev/null | grep -E '(^|/)(web|platform/core)/'); do
   sed -i 's/if (status < 0x80u || status >= 0xF0u)/if (status < 0x80u || (status >= 0xF0u \&\& status < 0xF8u))/' "$f" && echo "natif $ID : MIDI temps réel admis ($f)"
 done
 export HERE                                # (NATIF_AVANT et NATIF_CONSTRUCTION y trouvent nos scripts)
