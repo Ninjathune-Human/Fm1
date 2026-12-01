@@ -47,3 +47,7 @@ test("chaque firmware dit s'il est vérifié en Duo, tempo lié (tempo_lie) : se
     if (e.tempo_lie) assert.ok(e.horloge_midi || e.demarre === false, e.id);
   }
 });
+
+test("version_natif, quand elle est donnée, est la version compilée : un texte non vide, sans v devant", () => {
+  for (const e of cat.firmwares) if ("version_natif" in e) assert.match(e.version_natif, /^[0-9][^\s]*$/, e.id);
+});

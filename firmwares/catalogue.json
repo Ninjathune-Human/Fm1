@@ -31,6 +31,7 @@
    "id": "felucca",
    "nom": "Felucca",
    "version": "1.7.0",
+   "version_natif": "1.8.4",
    "auteur": "Leo Kuroshita (Hügelton Instruments)",
    "categories": [
     "Groovebox",
@@ -80,6 +81,7 @@
    "id": "amb",
    "nom": "AMB-1",
    "version": "1.3.2",
+   "version_natif": "1.3.3",
    "auteur": "Charles Vestal",
    "categories": [
     "Synthé"
@@ -103,6 +105,7 @@
    "id": "arctic",
    "nom": "Arctic Scream",
    "version": "2.0",
+   "version_natif": "2.2.0",
    "auteur": "p0larpatch",
    "categories": [
     "Synthé"
@@ -224,6 +227,7 @@
    "id": "bytemania",
    "nom": "Bytemania",
    "version": "1.3.1",
+   "version_natif": "1.3.3",
    "auteur": "lloyd (llozd)",
    "categories": [
     "Synthé"
@@ -248,6 +252,7 @@
    "id": "caravel",
    "nom": "Caravel",
    "version": "0.12.0",
+   "version_natif": "1.2.2",
    "auteur": "BonszaiMusic",
    "categories": [
     "Synthé"
@@ -297,6 +302,7 @@
    "id": "chipbox",
    "nom": "Chipbox",
    "version": "1.6.1-bluetoothbanter",
+   "version_natif": "1.7.0-signatureshowcase",
    "auteur": "Pasquale Barilla",
    "categories": [
     "Groovebox"
@@ -321,6 +327,7 @@
    "id": "choralroot",
    "nom": "ChoralRoot",
    "version": "0.41",
+   "version_natif": "0.46-smk37",
    "auteur": "Quixotic7",
    "categories": [
     "Accords"
@@ -419,6 +426,7 @@
    "id": "ctl",
    "nom": "CTL-1",
    "version": "1.0.3",
+   "version_natif": "1.1.1",
    "auteur": "Charles Vestal",
    "categories": [
     "Autre"
@@ -466,6 +474,7 @@
    "id": "delrio",
    "nom": "Del Rio",
    "version": "1.0",
+   "version_natif": "1.0.1",
    "auteur": "Jess Del Rio",
    "categories": [
     "Boîte à rythmes"
@@ -490,6 +499,7 @@
    "id": "dinghy",
    "nom": "Dinghy",
    "version": "0.5",
+   "version_natif": "0.6.1",
    "auteur": "zvenson",
    "categories": [
     "Base de développement"
@@ -538,6 +548,7 @@
    "id": "dub",
    "nom": "DUB-1",
    "version": "1.4.3",
+   "version_natif": "1.5.0",
    "auteur": "sbegueria",
    "categories": [
     "Groovebox"
@@ -562,6 +573,7 @@
    "id": "duell",
    "nom": "DUELL",
    "version": "1.2",
+   "version_natif": "1.5.1",
    "auteur": "OSCILL/R",
    "categories": [
     "Synthé"
@@ -587,6 +599,7 @@
    "id": "estampie",
    "nom": "ESTAMPIE",
    "version": "0.3.8",
+   "version_natif": "1.6.1",
    "auteur": "Drew Robinson",
    "categories": [
     "Groovebox"
@@ -684,6 +697,7 @@
    "id": "felucca8",
    "nom": "Argo",
    "version": "1.6.1_and_sequences",
+   "version_natif": "1.8.6",
    "auteur": "echoe",
    "categories": [
     "Groovebox"
@@ -975,6 +989,7 @@
    "id": "fmel",
    "nom": "FMEL-1",
    "version": "1.0",
+   "version_natif": "1.3",
    "auteur": "Antonio Altea",
    "categories": [
     "Synthé"
@@ -1000,6 +1015,7 @@
    "id": "fmini",
    "nom": "FMini-1",
    "version": "2.5.12",
+   "version_natif": "2.6.0",
    "auteur": "Ruppert",
    "categories": [
     "Synthé"
@@ -1049,6 +1065,7 @@
    "id": "fomni",
    "nom": "FoMni",
    "version": "0.4.1",
+   "version_natif": "0.5.1",
    "auteur": "Charles Vestal",
    "categories": [
     "Accords"
@@ -1073,6 +1090,7 @@
    "id": "frasil",
    "nom": "FRASIL",
    "version": "3.3",
+   "version_natif": "3.4.1",
    "auteur": "Styves Goupil",
    "categories": [
     "Synthé"
@@ -1096,6 +1114,7 @@
    "id": "frodhes",
    "nom": "Frodhes",
    "version": "0.9.11",
+   "version_natif": "0.9.16",
    "auteur": "Leonardo Mirabal",
    "categories": [
     "Synthé"
@@ -1121,6 +1140,7 @@
    "id": "fumi",
    "nom": "FuMi-1",
    "version": "1.1.0",
+   "version_natif": "1.1.1",
    "auteur": "cartesive",
    "categories": [
     "Accords"
@@ -1196,6 +1216,7 @@
    "id": "golana",
    "nom": "Golana",
    "version": "1.3",
+   "version_natif": "1.5.1",
    "auteur": "Gadlele",
    "categories": [
     "Synthé"
@@ -1220,6 +1241,7 @@
    "id": "golanadz",
    "nom": "Golana DZ Edition",
    "version": "0.1.0-beta",
+   "version_natif": "0.2.2-beta1",
    "auteur": "dzwerg",
    "categories": [
     "Groovebox"
@@ -1245,6 +1267,7 @@
    "id": "grimm",
    "nom": "GR!MM",
    "version": "2.0.2",
+   "version_natif": "3.0",
    "auteur": "GRiMMBIENT",
    "categories": [
     "Groovebox"
@@ -1509,6 +1532,7 @@
    "id": "loom",
    "nom": "LOOM-8",
    "version": "0.15.1",
+   "version_natif": "0.20.3",
    "auteur": "Charles Vestal",
    "categories": [
     "Groovebox"
@@ -1677,6 +1701,7 @@
    "id": "min1",
    "nom": "MIN-1",
    "version": "0.2.1",
+   "version_natif": "0.2.2",
    "auteur": "Reytian",
    "categories": [
     "Autre"
@@ -1772,6 +1797,7 @@
    "id": "monk",
    "nom": "MONK-1",
    "version": "0.10",
+   "version_natif": "0.10.1",
    "auteur": "Charles Vestal",
    "categories": [
     "Synthé"
@@ -1798,6 +1824,7 @@
    "id": "mono2k",
    "nom": "MONO2K",
    "version": "1.9.1",
+   "version_natif": "1.13",
    "auteur": "Iñigo Hernandez",
    "categories": [
     "Groovebox"
@@ -1846,6 +1873,7 @@
    "id": "mope1",
    "nom": "MOPE-1",
    "version": "0.1.0",
+   "version_natif": "0.5.0",
    "auteur": "slothpallas",
    "categories": [
     "Synthé"
@@ -1894,6 +1922,7 @@
    "id": "mutable",
    "nom": "Mutable Dreams",
    "version": "2.1",
+   "version_natif": "2.4",
    "auteur": "Kid Bunka",
    "categories": [
     "Groovebox",
@@ -1943,6 +1972,7 @@
    "id": "niagara",
    "nom": "Niagara Drift",
    "version": "0.3",
+   "version_natif": "0.3.1",
    "auteur": "evanyerburgh",
    "categories": [
     "Synthé"
@@ -2017,6 +2047,7 @@
    "id": "obervave",
    "nom": "OberVave",
    "version": "3.5.2",
+   "version_natif": "3.5.5",
    "auteur": "zvenson",
    "categories": [
     "Synthé"
@@ -2113,6 +2144,7 @@
    "id": "perf1",
    "nom": "PERF-1",
    "version": "0.17.0",
+   "version_natif": "1.1.0",
    "auteur": "deamonSLINKY",
    "categories": [
     "Groovebox"
@@ -2186,6 +2218,7 @@
    "id": "polly",
    "nom": "Polly",
    "version": "0.6.4",
+   "version_natif": "0.6.5",
    "auteur": "Charles Vestal",
    "categories": [
     "Groovebox"
@@ -2259,6 +2292,7 @@
    "id": "ravel",
    "nom": "Ravel",
    "version": "1.41.2",
+   "version_natif": "1.48.0",
    "auteur": "De-Pattern",
    "categories": [
     "Groovebox"
@@ -2307,6 +2341,7 @@
    "id": "shineon",
    "nom": "Shine On",
    "version": "3.5",
+   "version_natif": "3.5.2",
    "auteur": "zvenson",
    "categories": [
     "Synthé"
@@ -2378,6 +2413,7 @@
    "id": "skiff",
    "nom": "Skiff",
    "version": "2.6",
+   "version_natif": "2.7.2",
    "auteur": "illuminus5",
    "categories": [
     "Groovebox"
@@ -2521,6 +2557,7 @@
    "id": "tessera",
    "nom": "Tessera",
    "version": "3.5.2",
+   "version_natif": "3.7.6",
    "auteur": "Theo Dainis (Rastapopolix)",
    "categories": [
     "Groovebox"
@@ -2716,6 +2753,7 @@
    "id": "x0x",
    "nom": "X0X",
    "version": "1.2.2",
+   "version_natif": "1.3.1",
    "auteur": "Charles Vestal",
    "categories": [
     "Groovebox"
@@ -2791,6 +2829,7 @@
    "id": "zp12",
    "nom": "zp12",
    "version": "2.5",
+   "version_natif": "3.0",
    "auteur": "zvenson",
    "categories": [
     "Boîte à rythmes"
@@ -2815,6 +2854,7 @@
    "id": "nachtfahrt",
    "nom": "NACHTFAHRT",
    "version": "1.0.0",
+   "version_natif": "1.0.2",
    "auteur": "FartyPants (Cranky Man)",
    "categories": [
     "Synthé"
@@ -2860,6 +2900,7 @@
    "id": "spampy",
    "nom": "SPAMPY",
    "version": "1.0",
+   "version_natif": "1.2-r080",
    "auteur": "Spampy-Droid",
    "categories": [
     "Groovebox"
@@ -2883,6 +2924,7 @@
    "id": "scintilla",
    "nom": "Scintilla",
    "version": "0.3.2",
+   "version_natif": "0.3.3",
    "auteur": "Joakim Eriksson",
    "categories": [
     "Synthé"
@@ -2907,6 +2949,7 @@
    "id": "echofield",
    "nom": "ECHOFIELD",
    "version": "0.2.11",
+   "version_natif": "0.2.15",
    "auteur": "Philip Bos (PhilipsKnobs)",
    "categories": [
     "Synthé"
@@ -2931,6 +2974,7 @@
    "id": "elixir",
    "nom": "Elixir",
    "version": "1.3.1",
+   "version_natif": "1.5.4",
    "auteur": "dmajka",
    "categories": [
     "Boîte à rythmes"
@@ -3004,6 +3048,7 @@
    "id": "dark1",
    "nom": "DARK-1",
    "version": "1.0.6",
+   "version_natif": "1.0.7",
    "auteur": "Polystellarflow",
    "categories": [
     "Groovebox"
@@ -3290,6 +3335,7 @@
    "id": "aurora",
    "nom": "AURORA",
    "version": "0.8.0",
+   "version_natif": "0.9.1",
    "auteur": "twochannels",
    "categories": [
     "Synthé"
@@ -3314,6 +3360,7 @@
    "id": "chimeravocal",
    "nom": "FM-1 Chimera Vocal",
    "version": "0.8.0",
+   "version_natif": "1.1.1",
    "auteur": "Shan-Sherif",
    "categories": [
     "Synthé"
@@ -3410,6 +3457,7 @@
    "id": "smileyface",
    "nom": "Smileyface",
    "version": "1.1.5",
+   "version_natif": "1.3.0-tutorialtime",
    "auteur": "pbarilla",
    "categories": [
     "Boîte à rythmes"
@@ -3434,6 +3482,7 @@
    "id": "ruido",
    "nom": "Ruido",
    "version": "0.7.1",
+   "version_natif": "0.8.0",
    "auteur": "Miguel Hernández Domenech",
    "categories": [
     "Synthé"
@@ -3458,6 +3507,7 @@
    "id": "evilgenius",
    "nom": "EVILGENIUS",
    "version": "0.1.3",
+   "version_natif": "0.1.4",
    "auteur": "Michael P Jones (Quixotic7)",
    "categories": [
     "Groovebox"

@@ -200,6 +200,19 @@ def test_fiche_version_precedente(page, a_jour):
     assert ("version précédente" in page.inner_text("#fiche")) is not a_jour
 
 
+def test_fiche_meta_donne_la_version_compilee(page):
+    """Un firmware compilé affiche sa version compilée (version_natif), pas celle du paquet du Hub."""
+    stub_core(page)
+    fake(page, "amb")
+    page.route("**/natif/manifest.json", lambda r: r.fulfill(json={"amb": {"wasm": "x.wasm", "processeur": "natif-amb", "dialecte": "x0x"}}))
+    page.goto(page.base + "index.html")
+    open_fiche(page)
+    page.click("#fw-picker")
+    click_row(page, "amb")
+    page.wait_for_function("document.getElementById('fiche-meta').textContent.includes('1.3.3')")
+    assert "1.3.2" not in page.inner_text("#fiche-meta")
+
+
 def test_fiche_absente_garde_la_ligne_meta(page):
     stub_core(page)
     fake(page, "amb", status=404)
