@@ -51,7 +51,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | DARK-1 | Polystellarflow | GPL-3.0 | [3f7cd63](https://github.com/sparky480v/Dark-1/tree/3f7cd6323a168c4880a82eacdcf453389a5347d0) | vérifié |
 | DUB-1 | sbegueria | GPL-3.0 | [e89138a](https://github.com/sbegueria/fm1-dub/tree/e89138a3de7d11f97c941ef467d166eb0763d160) | fonctionne, natif |
 | Dungeon Tracker | BourbonWX | GPL-3.0-only | [4e43c2f](https://github.com/BourbonWX/Dungeon-Tracker/tree/4e43c2f34899237f685a10999b00213644aef394) | non évalué, natif |
-| ESTAMPIE | Drew Robinson | GPL-3.0 | [57ea691](https://github.com/ocean/estampie/tree/57ea691aae13122cfb59b1f5a6518179ff029cd2) | vérifié, bêta, natif |
+| ESTAMPIE | Drew Robinson | GPL-3.0 | [f336acd](https://github.com/ocean/estampie/tree/f336acd57fb14d5877ceb6e78cd7f357a79b540e) | vérifié, bêta, natif |
 | EVILGENIUS | Michael P Jones (Quixotic7) | MPL-2.0 | [4441c86](https://github.com/Quixotic7/evilgenius/tree/4441c86417db88ae6eb3d601fe149457157b0d6f) | non évalué, natif |
 | Felucca | Leo Kuroshita (Hügelton Instruments) | GPL-3.0 | [d7b1b7c](https://github.com/hugelton/Felucca/tree/d7b1b7c4099bba28854869ddb256b3d9f634cee8) | fonctionne, natif |
 | Felucca [Salt] | Chance Roth (ChanceTheMaker) | GPL-3.0 | [9490527](https://github.com/ChanceTheMaker/Felucca/tree/949052728758229ab5ab1816ccf9fa61fafc5803) | fonctionne, bêta |

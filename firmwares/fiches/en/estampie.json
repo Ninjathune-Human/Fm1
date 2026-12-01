@@ -8,7 +8,7 @@
   },
   {
    "commande": "OCT+",
-   "role": "Octave up. In a question, answers yes."
+   "role": "Octave up. In a question, answers yes. On SYSTEM › SCENE: loads the chosen scene now, after a confirmation."
   },
   {
    "commande": "FX",
@@ -81,11 +81,12 @@
  ],
  "modes": [],
  "a_savoir": [
-  "The four tracks share 12 voices."
+  "The four tracks share 12 voices.",
+  "The ESTAMPIE scene plays a whole dance in Pythagorean tuning (TEMP PYTH); the other scenes stay in equal temperament."
  ],
  "source": {
-  "url": "https://github.com/ocean/estampie/blob/57ea691aae13122cfb59b1f5a6518179ff029cd2/docs/guide/guide.html",
-  "commit": "57ea691aae13122cfb59b1f5a6518179ff029cd2"
+  "url": "https://github.com/ocean/estampie/blob/f336acd57fb14d5877ceb6e78cd7f357a79b540e/docs/guide/guide.html",
+  "commit": "f336acd57fb14d5877ceb6e78cd7f357a79b540e"
  },
  "d_apres_le_code": false
 }

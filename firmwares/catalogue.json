@@ -609,7 +609,7 @@
    "sha256": "6889451585cd623e9d524cb64ef143b75a783b8a7952ea71f1f89d9a46f54c61",
    "taille": 610439,
    "depot": "https://github.com/ocean/estampie",
-   "commit_source": "57ea691aae13122cfb59b1f5a6518179ff029cd2",
+   "commit_source": "f336acd57fb14d5877ceb6e78cd7f357a79b540e",
    "source_c": 211,
    "description": "A groovebox for lively mediæval dance music: hurdy-gurdy, lutes, shawms and frame drums over drones, four tracks with 64-step sequencers, mediæval modes and temperaments, and velocity from the FM-1's own keys. Built on GHOULBOX and Felucca.",
    "emulateur_fm1emu": "vérifié",
