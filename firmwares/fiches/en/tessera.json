@@ -4,31 +4,35 @@
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave down. With EDIT held, undo."
+   "role": "On HOME: octave down. Elsewhere, Back: closes a sheet, list or map. Held: the page's second knobs (on GEN, RANDOM and the generator's second layer). With EDIT held: undo."
   },
   {
    "commande": "OCT+",
-   "role": "Octave up; on some pages, a displayed action. Held on GEN, the generator's second layer. With EDIT held, redo."
+   "role": "On HOME: octave up. Elsewhere, Enter: confirms the row, note or mod under the cursor. Held: the page's sheet (NO SHEET if it has none). With EDIT held: redo."
   },
   {
    "commande": "FX",
-   "role": "Insert and send effects. Held with a turned knob, sets that knob's modulation."
+   "role": "Insert and send effects. Held while turning a knob: sets that knob's modulation."
+  },
+  {
+   "commande": "SEL",
+   "role": "SCALES, SCL, CHORD pages. Held: quick SET, a key sets ROOT, KNOB 1 to 4 set ROOT, SCL, CHRD, VOIC."
   },
   {
    "commande": "ENV",
-   "role": "ENV and ENV DEST pages."
+   "role": "ENV and ENV DEST pages (an FM6 track: EG RATE, EG LVL, PITCH EG, PITCH LV). Held on HOME with OCT- / OCT+: the selected track an octave down / up."
   },
   {
    "commande": "LFO",
-   "role": "MODS, MATRIX, LFO, LFO 2, ORGANIC, LFO DEST pages."
+   "role": "MODS, MATRIX, LFO, LFO 2, ORGANIC, LFO DEST pages (an FM6 track: then FM LFO)."
   },
   {
    "commande": "EDIT",
-   "role": "Sound edit pages; on an edit page, the page map."
+   "role": "The sound's edit pages, with their map (Page map); held with OCT- / OCT+: undo / redo."
   },
   {
    "commande": "GLO",
-   "role": "MIXER, GLOBAL, SYSTEM, MIDI OUT. Held, quick setting: black keys mute T1 to T4, white keys solo, F4 gives the tempo."
+   "role": "MIXER, PERF, PIECE, CHAIN, ENTRIES, LANDSCAPE, SYSTEM, MIDI IN, MIDI OUT. Held: quick set, black keys mute T1 to T4, white keys solo, F4 taps the tempo. With PRESETS: browses the track's sounds."
   },
   {
    "commande": "HOME",
@@ -36,32 +40,38 @@
   },
   {
    "commande": "SAVE",
-   "role": "USER, PROJECT, PRESETS pages; held, saves the project into its slot."
+   "role": "USER, PROJECT, PRESETS pages; held (or SAVE + REC), saves the project into its slot."
   },
   {
    "commande": "ARP",
-   "role": "MODE and the ARP page; a second time, ARP 2. Held with a turned knob, the knob's help card."
+   "role": "How the track's notes are shaped: EVOLVE, FORM, TWEAK, TIMING and the rest, by its MODE. Never changes the track's MODE. Held while turning a knob: that knob's help card."
   },
   {
    "commande": "SEQ",
-   "role": "GEN first (BOUTON 1 = MODE), then the pages of the track's mode. Held, PATTERNS."
+   "role": "GEN first (KNOB 1 = MODE), then what the track's mode plays: NOTES, ARP or PATTERN, TEMPO, PATTERNS, SONG. Held: PATTERNS."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Starts; every generator begins again from the top of its seed."
   },
   {
    "commande": "REC",
-   "role": "Records; held, prints a generator's last bars into STEP."
+   "role": "Records the selected track until the next press. Held: prints or captures the last bars (a generator or ARP into STEP)."
   },
   {
    "commande": "SELECT",
-   "role": "Turns through the pages of the displayed section."
+   "role": "Turns the pages of the section shown; on HOME or MIXER, sets the tempo."
   },
   {
    "commande": "ALGORITHM",
-   "role": "Chooses the track on all pages."
+   "role": "Picks the track on every page."
   }
  ],
  "gestes": [
   "EDIT held + OCT- or OCT+: undo or redo.",
-  "SAVE + REC: saves the project into its slot."
+  "SAVE + REC: saves the project into its slot.",
+  "FX held + a knob turned: sets that knob's modulation.",
+  "REC held: prints the last bars into STEP."
  ],
  "modes": [],
  "a_savoir": [
@@ -69,8 +79,8 @@
   "A new project has no modulation: nothing moves until you patch some in."
  ],
  "source": {
-  "url": "https://github.com/Rastapopolix/tessera/blob/094f53582cc4bc04d62e95537eb2ff22264f4819/MANUAL.md",
-  "commit": "094f53582cc4bc04d62e95537eb2ff22264f4819"
+  "url": "https://github.com/Rastapopolix/tessera/blob/49d0475c307edf4a4686f2c3892f1cb657969bcf/MANUAL.md",
+  "commit": "49d0475c307edf4a4686f2c3892f1cb657969bcf"
  },
  "d_apres_le_code": false
 }

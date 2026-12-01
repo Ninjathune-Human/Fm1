@@ -4,82 +4,84 @@
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave plus bas : la voix de la page, ou tout le morceau ailleurs ; dans le séquenceur, batterie précédente ; dans le menu FX, tout éteindre."
+   "role": "Octave plus bas (jusqu'à -3) : la voix de la page (pad, basse, acid), ou tout le morceau ailleurs ; dans le séquenceur, batterie précédente ; dans le menu FX, éteint tous les effets."
   },
   {
    "commande": "OCT+",
-   "role": "Octave plus haut, de la même façon ; dans le séquenceur, batterie suivante."
+   "role": "Octave plus haut (jusqu'à +3), de la même façon ; dans le séquenceur, batterie suivante."
   },
   {
    "commande": "FX",
-   "role": "Ouvre ou ferme le menu des effets ; deux fois vite, les réglages du dernier effet."
+   "role": "Ouvre ou ferme le menu des effets. Maintenu : les réglages du dernier effet utilisé."
   },
   {
    "commande": "SEL",
-   "role": "Maintenu, sert de majuscule."
+   "role": "Maj : maintenu avec une autre commande. Tapé seul sur Perform ou un visualiseur : le swell (l'ambiance monte en une mesure, redescend en quatre). Avec ARP : l'acid répond à la mesure suivante."
   },
   {
    "commande": "ENV",
-   "role": "Page Pad ; puis Pad env, Pad LFO, Chords."
+   "role": "Page Pad ; puis Pad env, Pad LFO, Chords, Progression. Avec SEL : la voix de l'écran quitte sa partie automatique, on la joue à la main."
   },
   {
    "commande": "LFO",
-   "role": "Page Drone ; puis Drone env, Drone LFO."
+   "role": "Page Bass ; puis Bass env, Bass LFO, Bass line, Bass steps, Bass answer."
   },
   {
    "commande": "EDIT",
-   "role": "Accord suivant, à la mesure suivante."
+   "role": "Accord suivant, à la mesure suivante. Maintenu : la page Progression, vos propres accords."
   },
   {
    "commande": "GLO",
-   "role": "Page Global (tonique, thème, accordage, sortie MIDI). Maintenu, la carte des mutes, solos et scènes."
+   "role": "Page Global (tonique, thème, accordage, genre). Maintenu : la carte des mutes, solos et scènes, l'auto-DJ, le tempo tapé et la charge. Avec SEL : la télécommande."
   },
   {
    "commande": "HOME",
-   "role": "Page Tempo ; puis l'écran Perform ; deux fois vite, les visualiseurs."
+   "role": "Page Tempo ; puis l'écran Perform, puis Tempo ; deux fois vite : les visualiseurs. Maintenu : les réglages."
   },
   {
    "commande": "SAVE",
-   "role": "Cassure à la mesure suivante ; encore une fois, montée de quatre mesures et drop. Sur Global, stocke le morceau."
+   "role": "Cassure à la mesure suivante ; encore une fois, montée puis drop. Maintenu : le drop tout de suite. Sur Global : stocke le morceau."
   },
   {
    "commande": "ARP",
-   "role": "Page Acid ; puis Acid env, Acid line, Pluck."
+   "role": "Page Acid ; puis Acid env, Acid line, Acid answer, Acid steps, Pluck, Pluck 2, Deja vu, Pluck steps."
   },
   {
    "commande": "SEQ",
-   "role": "Page Drums ; maintenu, le séquenceur dont les touches blanches sont les 16 pas."
+   "role": "Page Drums ; puis Links, Kit, Drum drift, Groove, Steps, Feel, Phrase. Maintenu : le séquenceur dont les touches blanches sont les 16 pas. Avec SEL : active ou coupe les liens."
   },
   {
    "commande": "PLAY",
-   "role": "Lance et arrête."
+   "role": "Lance et arrête. Chaque départ est une nouvelle piste avec son code ; sur la page Code, rejoue la piste depuis le début."
   },
   {
    "commande": "REC",
-   "role": "Freeze : l'accord tient et la reverb résonne, jusqu'au nouvel appui."
+   "role": "Freeze : l'accord tient et la reverb résonne, jusqu'au nouvel appui. Sur Jam : enregistreur de phrase (quatre mesures). Avec SEL : Capture, qui écrit la mesure jouée sur Jam dans la ligne acid, la boucle du pluck ou les pas de la basse. Dans le menu FX : enregistreur de geste."
   },
   {
    "commande": "SELECT",
-   "role": "Parcourt les pages dans l'ordre."
+   "role": "Parcourt les pages dans l'ordre. Avec HOME : tempo. Dans le menu FX : choisit la banque (FX, BEAT FX, FLEX BEAT, DJ SNIPS)."
   },
   {
    "commande": "PRESETS",
-   "role": "Choisit le morceau, de 1 à 10."
+   "role": "Choisit le morceau, de 1 à 10. Avec SEL : il change à la mesure suivante. Avec GLO : choisit le genre."
   },
   {
    "commande": "ALGORITHM",
-   "role": "Choisit le mode de la gamme."
+   "role": "Règle l'ambiance ; sur Chords, Progression et Global, le mode de la gamme. Avec SEL : le son de la voix de l'écran (sur les pages de batterie, le kit complet)."
   }
  ],
  "gestes": [
   "GLO maintenu + PRESETS : change de genre.",
   "SEL maintenu + PRESETS : le morceau change à la mesure suivante.",
-  "HOME maintenu + SELECT : tempo."
+  "HOME maintenu + SELECT : tempo.",
+  "SEQ maintenu (0,4 s) : le séquenceur. SAVE maintenu : le drop tout de suite.",
+  "OCT- + OCT+ maintenus 5 s : mode de mise à jour."
  ],
  "modes": [],
  "source": {
-  "url": "https://github.com/deamonSLINKY/PERF-1/blob/d2ed6aa95867dd5b395eee36fb447bcb99b9949b/docs/MANUAL.md",
-  "commit": "d2ed6aa95867dd5b395eee36fb447bcb99b9949b"
+  "url": "https://github.com/deamonSLINKY/PERF-1/blob/81c2c4e8f43bea6510204770d33413ac84262280/docs/MANUAL.md",
+  "commit": "81c2c4e8f43bea6510204770d33413ac84262280"
  },
  "d_apres_le_code": false
 }

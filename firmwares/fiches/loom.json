@@ -4,59 +4,59 @@
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Clavier une octave plus bas ; sur Steps, barre précédente ; en saisie pas à pas, déplace le curseur."
+   "role": "Clavier une octave plus bas. Sur Steps, la barre précédente (avec SEQ maintenu, le motif une octave plus bas ; avec un pas tenu, le décale). En saisie pas à pas, déplace le curseur. Sur Arrange et Song, scènes 1 à 16 sur les touches blanches."
   },
   {
    "commande": "OCT+",
-   "role": "Clavier une octave plus haut ; sur Steps, barre suivante ; en saisie pas à pas, déplace le curseur."
+   "role": "Comme OCT-, vers le haut ; sur Arrange et Song, scènes 17 à 32."
   },
   {
    "commande": "FX",
-   "role": "Character (l'effet de la piste), puis Sends, puis FX I et FX II."
+   "role": "Insert 1, le premier effet de la piste, puis Insert 2, Sends (envois vers FX I et FX II) et Throws. Les deux effets d'envoi sont sur GLO."
   },
   {
    "commande": "SEL",
-   "role": "Liste des réglages et actions de la page ; dans une question, oui."
+   "role": "Liste des réglages et actions de la page ; avec un pas tenu, ses notes. Dans une question, oui. Maintenu en tournant un bouton sur un pas : efface ses verrous."
   },
   {
    "commande": "ENV",
-   "role": "Enveloppe, puis Filter, puis l'enveloppe du filtre."
+   "role": "Envelope, puis Filter, puis l'enveloppe du filtre (acid : les deux premières ; piste MIDI : aucune). Sur une piste de batterie : enveloppe et filtre de la touche, puis Kit env et Kit filter."
   },
   {
    "commande": "LFO",
-   "role": "Page LFO."
+   "role": "Page LFO ; page 2 : les quatrième et cinquième boutons du type."
   },
   {
    "commande": "EDIT",
-   "role": "Engine, puis Play et Play 2 selon la piste."
+   "role": "Engine, puis Play (mode, glide, bend, octave) et Play 2 (low cut, volume) ; selon le moteur, une page Sub, Osc 2, Mod, Levels, Loop… s'intercale."
   },
   {
    "commande": "GLO",
-   "role": "Mix, puis Master EQ, Master color, Master out, LFO et Setup."
+   "role": "Reprend la dernière page ouverte de son groupe (Mix au départ). SELECT : FX I, FX II, Master EQ, Master FX, Master filter, Master out, LFO partagé, Setup."
   },
   {
    "commande": "HOME",
-   "role": "Ouvre Arrange, puis Song. Maintenu, sert de majuscule (annuler, rétablir, tempo fin, scènes). Dans une question, non."
+   "role": "Ouvre Arrange, puis Song. Maintenu, sert de majuscule : annuler, rétablir, scènes sur PRESETS, remet un bouton à sa valeur de départ. Dans une question, non."
   },
   {
    "commande": "SAVE",
-   "role": "Sauve. Maintenu avec une touche blanche, sauve dans un emplacement."
+   "role": "Sauve. Maintenu avec une touche blanche, sauve dans un emplacement ou garde un son."
   },
   {
    "commande": "ARP",
-   "role": "Players (arp, strum, hold). Sur Steps, avec une case tenue, ouvre ses astuces."
+   "role": "Players (arp, strum, hold, random), puis Players 2 et Hold, enfin Weave. Sur Steps avec un pas tenu : ses astuces."
   },
   {
    "commande": "SEQ",
-   "role": "Ouvre Steps ; page 2 : Bar. Maintenu sur Steps, les touches jouent la piste."
+   "role": "Ouvre Steps ; page 2 : Bar. Sur la piste MOD, Lanes. Maintenu sur Steps, les touches jouent la piste et fixent ce qu'un pas écrit ; maintenu sur Bar, touches noires 1 à 4 : saute ou boucle des barres ; avec PLAY : lance depuis la barre affichée."
   },
   {
    "commande": "PLAY",
-   "role": "Lance et arrête ; sur Song, joue depuis l'emplacement choisi."
+   "role": "Lance et arrête, chaque piste repart du pas 1. Sur Song, joue depuis l'emplacement choisi."
   },
   {
    "commande": "REC",
-   "role": "Arme la saisie pas à pas à l'arrêt ; tenu pendant la lecture, enregistre."
+   "role": "Pendant la lecture, maintenu : enregistre tant qu'il est tenu (les boutons tournés aussi). À l'arrêt, un appui lance la saisie pas à pas ; maintenu : réglages (clic, décompte, quantification, mode)."
   },
   {
    "commande": "SELECT",
@@ -64,21 +64,22 @@
   },
   {
    "commande": "PRESETS",
-   "role": "Passe à l'élément suivant de la page : preset, pattern, scène…"
+   "role": "Passe à l'élément suivant de la page : preset, touche de batterie, effet, pattern, scène."
   },
   {
    "commande": "ALGORITHM",
-   "role": "Choisit la piste."
+   "role": "Choisit la piste ; sur Lanes, d'abord la voie ; dans une liste, change la valeur de la ligne."
   }
  ],
  "gestes": [
-  "SEQ maintenu sur Steps : les touches jouent la piste et fixent ce qu'une case écrit.",
-  "Un bouton maintenu une seconde : une carte explique son rôle."
+  "SEQ maintenu sur Steps : les touches jouent la piste et fixent ce qu'un pas écrit.",
+  "HOME maintenu en tournant un bouton : le remet à sa valeur de départ.",
+  "Un bouton (sauf HOME) maintenu une seconde : une carte explique son rôle."
  ],
  "modes": [],
  "source": {
-  "url": "https://github.com/charlesvestal/fm1-loom/blob/faf459d1f9cea3e634b6e2622a1c3e91d58b3452/docs/MANUAL.md",
-  "commit": "faf459d1f9cea3e634b6e2622a1c3e91d58b3452"
+  "url": "https://github.com/charlesvestal/fm1-loom/blob/e50c0d0d4edca6265e5b26bd87dc6ec4d536a616/docs/MANUAL.md",
+  "commit": "e50c0d0d4edca6265e5b26bd87dc6ec4d536a616"
  },
  "d_apres_le_code": false
 }

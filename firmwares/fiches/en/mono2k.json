@@ -4,39 +4,39 @@
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave of the displayed track; in GRID, the step page. In a question, answers no."
+   "role": "The octave of the track in view (each track keeps its own); in GRID, the page of steps; with a step held, its ratchet. In a question, NO. With a knob turned, puts it back to INIT."
   },
   {
    "commande": "OCT+",
-   "role": "Octave of the displayed track; in GRID, the step page. In a question, answers yes."
+   "role": "As OCT-, upward; in a question, YES."
   },
   {
    "commande": "FX",
-   "role": "FX page; held, PERFORM: the bus effects on the black keys."
+   "role": "FX page: EQ, rate reduction, delay, destroy effects, the modulation effect. Held: PERFORM, the bus effects on the black keys."
   },
   {
    "commande": "SEL",
-   "role": "FILT page: the filters."
+   "role": "FILT page: the filters, then the filter's ADSR."
   },
   {
    "commande": "ENV",
-   "role": "AMP page: amplitude envelope, distortion, volume, pan, portamento."
+   "role": "AMP page: the amp's ADSR, then distortion, volume, pan, portamento, then HOLD."
   },
   {
    "commande": "LFO",
-   "role": "Three LFOs, SELECT picks one; held, the knobs return to their value on release."
+   "role": "Three LFOs on one page, SELECT picks which; held, the knobs come back when let go."
   },
   {
    "commande": "EDIT",
-   "role": "SYN page: the track's machine; held, the track's sound."
+   "role": "SYN page: the track's machine, knobs A to H. Held: the sound library; with SEQ, INIT the track's sound."
   },
   {
    "commande": "GLO",
-   "role": "GLO page; held, edit functions (copy, paste, clear, reload, mutes)."
+   "role": "GLO page: tempo, bus, settings, MIDI, load, HELP. Held: the editing functions (copy, paste, clear, reload, mutes, solos, tap tempo)."
   },
   {
    "commande": "HOME",
-   "role": "The pattern in six rows; held, picks patterns and banks."
+   "role": "The pattern in six lanes; again, HOME 2 (TLEN, SPD, PROB, LANE). Held: pick patterns and banks."
   },
   {
    "commande": "SAVE",
@@ -44,11 +44,11 @@
   },
   {
    "commande": "ARP",
-   "role": "The track's arpeggiator."
+   "role": "The track's arpeggiator, then GRIDS and LANES."
   },
   {
    "commande": "SEQ",
-   "role": "GRID: the keys become the steps; held, step tools."
+   "role": "GRID: the keys become the steps; again, notes. Held: the step tools (clear, reverse, shift, random, ×2, cook, half); a second, INIT."
   },
   {
    "commande": "PLAY",
@@ -56,29 +56,30 @@
   },
   {
    "commande": "REC",
-   "role": "Arms recording (live during playback, step by step when stopped); held, FILL."
+   "role": "Arms recording (live while playing, step entry while stopped); held, FILL. With SEQ held: clears the track's steps."
   },
   {
    "commande": "MASTER",
-   "role": "Volume; with a step held in GRID, its trigger type."
+   "role": "Volume; with a step held in GRID, its trig type."
   },
   {
    "commande": "SELECT",
-   "role": "Picks the track (1 to 6), on the LFO pages the LFO (1 to 3); with a step held, its note."
+   "role": "Picks the track (1 to 6), on LFO's pages the LFO (1 to 3); with a step held, its note."
   },
   {
    "commande": "PRESETS",
-   "role": "Picks the pattern (queued until the end of the bar during playback); with a step held, its condition."
+   "role": "On HOME and GLO, the pattern (queued to the end of the bar); elsewhere, the sounds; with a step held, its condition."
   },
   {
    "commande": "ALGORITHM",
-   "role": "On EDIT, changes the track's machine; elsewhere, changes page; with a step held, accent and glissando."
+   "role": "Changes the track's machine, on any page; with a step held, accent and slide."
   }
  ],
  "gestes": [
-  "REC copies, PLAY pastes, SEQ clears; the held button says what (GLO the pattern, HOME the selected patterns, EDIT the track's sound).",
+  "REC copies, PLAY pastes, SEQ clears; the button held says what (GLO the pattern, HOME the picked patterns, EDIT the track's sound).",
   "GLO + OCT- undoes, GLO + OCT+ redoes.",
-  "SEQ held for one second: the pattern is reset to INIT."
+  "SEQ held for a second: the pattern goes back to INIT.",
+  "A button double-tapped keeps its layer without holding it (GLO, SEQ, HOME, FX)."
  ],
  "modes": [],
  "a_savoir": [
@@ -86,8 +87,8 @@
   "It does not read projects, presets or samples from other firmwares, and its first save overwrites whatever another firmware kept in that area."
  ],
  "source": {
-  "url": "https://github.com/InigoHernandez/mono2k/blob/95d5763495d961f3ed225f5e4201328934ca4247/web/manual.html",
-  "commit": "95d5763495d961f3ed225f5e4201328934ca4247"
+  "url": "https://github.com/InigoHernandez/mono2k/blob/e4148c7aaff04cf26836d83e771b364e5fc68b4d/web/manual.html",
+  "commit": "e4148c7aaff04cf26836d83e771b364e5fc68b4d"
  },
  "d_apres_le_code": false
 }

@@ -4,82 +4,84 @@
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave down: the page's voice, or the whole song elsewhere; in the sequencer, previous drum kit; in the FX menu, turn everything off."
+   "role": "Octave down (to -3): the voice of the page (pad, bass, acid), or the whole song elsewhere; in the sequencer, previous drum; in the FX menu, turns every effect off."
   },
   {
    "commande": "OCT+",
-   "role": "Octave up, in the same way; in the sequencer, next drum kit."
+   "role": "Octave up (to +3), in the same way; in the sequencer, next drum."
   },
   {
    "commande": "FX",
-   "role": "Opens or closes the effects menu; twice quickly, the settings of the last effect."
+   "role": "Opens or closes the effects menu. Held: the settings of the effect you used last."
   },
   {
    "commande": "SEL",
-   "role": "Held, acts as shift."
+   "role": "Shift: hold it with another control. Tapped alone on Perform or a visualizer: the swell (the mood lifts over one bar, comes back down over four). With ARP: the acid answers on the next bar."
   },
   {
    "commande": "ENV",
-   "role": "Pad page; then Pad env, Pad LFO, Chords."
+   "role": "Pad page; then Pad env, Pad LFO, Chords, Progression. With SEL: the voice on the screen leaves its automatic part, so you play it by hand."
   },
   {
    "commande": "LFO",
-   "role": "Drone page; then Drone env, Drone LFO."
+   "role": "Bass page; then Bass env, Bass LFO, Bass line, Bass steps, Bass answer."
   },
   {
    "commande": "EDIT",
-   "role": "Next chord, at the next bar."
+   "role": "Next chord, on the next bar. Held: the Progression page, your own chords."
   },
   {
    "commande": "GLO",
-   "role": "Global page (root, theme, tuning, MIDI out). Held, the map of mutes, solos and scenes."
+   "role": "Global page (root, theme, tuning, genre). Held: the map of mutes, solos and scenes, the auto-DJ, tap tempo and the load meter. With SEL: remote."
   },
   {
    "commande": "HOME",
-   "role": "Tempo page; then the Perform screen; twice quickly, the visualizers."
+   "role": "Tempo page; then the Perform screen, then back to Tempo; twice quickly: the visualizers. Held: the settings."
   },
   {
    "commande": "SAVE",
-   "role": "Breakdown at the next bar; once more, a four-bar build and drop. On Global, stores the song."
+   "role": "Breakdown on the next bar; once more, a build and the drop. Held: the drop right away. On Global: stores the song."
   },
   {
    "commande": "ARP",
-   "role": "Acid page; then Acid env, Acid line, Pluck."
+   "role": "Acid page; then Acid env, Acid line, Acid answer, Acid steps, Pluck, Pluck 2, Deja vu, Pluck steps."
   },
   {
    "commande": "SEQ",
-   "role": "Drums page; held, the sequencer whose white keys are the 16 steps."
+   "role": "Drums page; then Links, Kit, Drum drift, Groove, Steps, Feel, Phrase. Held: the sequencer whose white keys are the 16 steps. With SEL: turns the links on and off."
   },
   {
    "commande": "PLAY",
-   "role": "Starts and stops."
+   "role": "Starts and stops. Each start is a new track with its own code; on the Code page, plays the track again from the start."
   },
   {
    "commande": "REC",
-   "role": "Freeze: the chord holds and the reverb rings, until the next press."
+   "role": "Freeze: the chord holds and the reverb rings, until the next press. On Jam: the phrase recorder (four bars). With SEL: Capture, which writes the bar played on Jam into the acid line, the pluck loop or the bass steps. In the FX menu: the gesture recorder."
   },
   {
    "commande": "SELECT",
-   "role": "Goes through the pages in order."
+   "role": "Goes through the pages in order. With HOME: tempo. In the FX menu: selects the bank (FX, BEAT FX, FLEX BEAT, DJ SNIPS)."
   },
   {
    "commande": "PRESETS",
-   "role": "Selects the song, from 1 to 10."
+   "role": "Selects the song, 1 to 10. With SEL: it changes on the next bar. With GLO: selects the genre."
   },
   {
    "commande": "ALGORITHM",
-   "role": "Selects the scale mode."
+   "role": "Sets the mood; on Chords, Progression and Global, the mode of the scale. With SEL: the sound of the voice on the screen (on the drum pages, the full kit)."
   }
  ],
  "gestes": [
   "GLO held + PRESETS: changes genre.",
   "SEL held + PRESETS: the song changes at the next bar.",
-  "HOME held + SELECT: tempo."
+  "HOME held + SELECT: tempo.",
+  "SEQ held (0.4 s): the sequencer. SAVE held: the drop right away.",
+  "OCT- + OCT+ held 5 s: update mode."
  ],
  "modes": [],
  "source": {
-  "url": "https://github.com/deamonSLINKY/PERF-1/blob/d2ed6aa95867dd5b395eee36fb447bcb99b9949b/docs/MANUAL.md",
-  "commit": "d2ed6aa95867dd5b395eee36fb447bcb99b9949b"
+  "url": "https://github.com/deamonSLINKY/PERF-1/blob/81c2c4e8f43bea6510204770d33413ac84262280/docs/MANUAL.md",
+  "commit": "81c2c4e8f43bea6510204770d33413ac84262280"
  },
  "d_apres_le_code": false
 }

@@ -4,31 +4,35 @@
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave plus bas. Avec EDIT maintenu, annule."
+   "role": "Sur HOME : octave plus bas. Ailleurs, Retour : ferme une feuille, une liste ou une carte. Maintenu : les seconds boutons de la page (sur GEN, RANDOM et la seconde couche du générateur). Avec EDIT maintenu : annule."
   },
   {
    "commande": "OCT+",
-   "role": "Octave plus haut ; sur certaines pages, une action affichée. Maintenu sur GEN, la seconde couche du générateur. Avec EDIT maintenu, rétablit."
+   "role": "Sur HOME : octave plus haut. Ailleurs, Entrée : valide la ligne, la note ou la modulation sous le curseur. Maintenu : la feuille de la page (NO SHEET s'il n'y en a pas). Avec EDIT maintenu : rétablit."
   },
   {
    "commande": "FX",
-   "role": "Effets d'insert et d'envoi. Maintenu avec un bouton tourné, règle la modulation de ce bouton."
+   "role": "Effets d'insert et d'envoi. Maintenu avec un bouton tourné : règle la modulation de ce bouton."
+  },
+  {
+   "commande": "SEL",
+   "role": "Pages SCALES, SCL, CHORD. Maintenu : réglage rapide, une touche donne la tonique (ROOT), les boutons 1 à 4 règlent ROOT, SCL, CHRD, VOIC."
   },
   {
    "commande": "ENV",
-   "role": "Pages ENV et ENV DEST."
+   "role": "Pages ENV et ENV DEST (piste FM6 : EG RATE, EG LVL, PITCH EG, PITCH LV). Maintenu sur HOME avec OCT- / OCT+ : la piste choisie une octave plus bas / haut."
   },
   {
    "commande": "LFO",
-   "role": "Pages MODS, MATRIX, LFO, LFO 2, ORGANIC, LFO DEST."
+   "role": "Pages MODS, MATRIX, LFO, LFO 2, ORGANIC, LFO DEST (piste FM6 : puis FM LFO)."
   },
   {
    "commande": "EDIT",
-   "role": "Pages d'édition du son ; sur une page d'édition, le plan des pages."
+   "role": "Pages d'édition du son, avec leur plan (Page map) ; maintenu avec OCT- / OCT+ : annule / rétablit."
   },
   {
    "commande": "GLO",
-   "role": "MIXER, GLOBAL, SYSTEM, MIDI OUT. Maintenu, réglage rapide : touches noires coupent T1 à T4, touches blanches solo, Fa4 donne le tempo."
+   "role": "MIXER, PERF, PIECE, CHAIN, ENTRIES, LANDSCAPE, SYSTEM, MIDI IN, MIDI OUT. Maintenu : réglage rapide, touches noires coupent T1 à T4, touches blanches solo, Fa4 donne le tempo. Avec PRESETS : parcourt les sons de la piste."
   },
   {
    "commande": "HOME",
@@ -36,23 +40,27 @@
   },
   {
    "commande": "SAVE",
-   "role": "Pages USER, PROJECT, PRESETS ; maintenu, sauve le projet dans son emplacement."
+   "role": "Pages USER, PROJECT, PRESETS ; maintenu (ou SAVE + REC), sauve le projet dans son emplacement."
   },
   {
    "commande": "ARP",
-   "role": "MODE et page de l'ARP ; une seconde fois, ARP 2. Maintenu avec un bouton tourné, la carte d'aide du bouton."
+   "role": "Comment les notes de la piste sont façonnées : EVOLVE, FORM, TWEAK, TIMING et les autres, selon son MODE. Ne change jamais le MODE de la piste. Maintenu avec un bouton tourné : la carte d'aide du bouton."
   },
   {
    "commande": "SEQ",
-   "role": "GEN d'abord (BOUTON 1 = MODE), puis les pages du mode de la piste. Maintenu, PATTERNS."
+   "role": "GEN d'abord (BOUTON 1 = MODE), puis ce que joue le mode de la piste : NOTES, ARP ou PATTERN, TEMPO, PATTERNS, SONG. Maintenu : PATTERNS."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Lance ; chaque générateur repart du début de sa graine."
   },
   {
    "commande": "REC",
-   "role": "Enregistre ; maintenu, imprime les dernières mesures d'un générateur dans STEP."
+   "role": "Enregistre la piste choisie jusqu'au nouvel appui. Maintenu : imprime ou capture les dernières mesures (générateur ou ARP vers STEP)."
   },
   {
    "commande": "SELECT",
-   "role": "Tourne les pages de la section affichée."
+   "role": "Tourne les pages de la section affichée ; sur HOME ou MIXER, règle le tempo."
   },
   {
    "commande": "ALGORITHM",
@@ -61,7 +69,9 @@
  ],
  "gestes": [
   "EDIT maintenu + OCT- ou OCT+ : annule ou rétablit.",
-  "SAVE + REC : sauve le projet dans son emplacement."
+  "SAVE + REC : sauve le projet dans son emplacement.",
+  "FX maintenu + un bouton tourné : règle la modulation de ce bouton.",
+  "REC maintenu : imprime les dernières mesures dans STEP."
  ],
  "modes": [],
  "a_savoir": [
@@ -69,8 +79,8 @@
   "Un nouveau projet n'a aucune modulation : rien ne bouge tant que vous n'en branchez pas."
  ],
  "source": {
-  "url": "https://github.com/Rastapopolix/tessera/blob/094f53582cc4bc04d62e95537eb2ff22264f4819/MANUAL.md",
-  "commit": "094f53582cc4bc04d62e95537eb2ff22264f4819"
+  "url": "https://github.com/Rastapopolix/tessera/blob/49d0475c307edf4a4686f2c3892f1cb657969bcf/MANUAL.md",
+  "commit": "49d0475c307edf4a4686f2c3892f1cb657969bcf"
  },
  "d_apres_le_code": false
 }

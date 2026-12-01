@@ -2,29 +2,84 @@
  "id": "mono2k",
  "resume": "Petit Monomachine : six machines mono, un séquenceur de 64 pas avec verrouillage de paramètres, conditions de déclenchement et ratchets, et un bus lo-fi qui casse le son. L'écran est en 1 bit.",
  "commandes": [
-  { "commande": "OCT-", "role": "Octave de la track affichée ; en GRID, la page de pas. Dans une question, répond non." },
-  { "commande": "OCT+", "role": "Octave de la track affichée ; en GRID, la page de pas. Dans une question, répond oui." },
-  { "commande": "FX", "role": "Page FX ; maintenu, PERFORM : les effets du bus sur les touches noires." },
-  { "commande": "SEL", "role": "Page FILT : les filtres." },
-  { "commande": "ENV", "role": "Page AMP : enveloppe d'amplitude, distorsion, volume, pan, portamento." },
-  { "commande": "LFO", "role": "Trois LFO, SELECT choisit lequel ; maintenu, les boutons reviennent à leur valeur au relâchement." },
-  { "commande": "EDIT", "role": "Page SYN : la machine de la track ; maintenu, le son de la track." },
-  { "commande": "GLO", "role": "Page GLO ; maintenu, fonctions d'édition (copier, coller, effacer, recharger, mutes)." },
-  { "commande": "HOME", "role": "Le motif en six lignes ; maintenu, choisit les patterns et les banques." },
-  { "commande": "SAVE", "role": "Garde le pattern ; maintenu, garde le projet." },
-  { "commande": "ARP", "role": "Arpégiateur de la track." },
-  { "commande": "SEQ", "role": "GRID : les touches deviennent les pas ; maintenu, outils de pas." },
-  { "commande": "PLAY", "role": "Lance et arrête." },
-  { "commande": "REC", "role": "Arme l'enregistrement (en direct pendant la lecture, pas à pas à l'arrêt) ; maintenu, FILL." },
-  { "commande": "MASTER", "role": "Volume ; avec un pas maintenu en GRID, son type de déclenchement." },
-  { "commande": "SELECT", "role": "Choisit la track (1 à 6), sur les pages LFO le LFO (1 à 3) ; avec un pas maintenu, sa note." },
-  { "commande": "PRESETS", "role": "Choisit le pattern (mis en file jusqu'à la fin de la mesure en lecture) ; avec un pas maintenu, sa condition." },
-  { "commande": "ALGORITHM", "role": "Sur EDIT, change la machine de la track ; ailleurs, change de page ; avec un pas maintenu, accent et glissando." }
+  {
+   "commande": "OCT-",
+   "role": "Octave de la track affichée (chaque track garde la sienne) ; en GRID, la page de pas ; avec un pas maintenu, son ratchet. Dans une question, NON. Avec un bouton tourné, le remet à INIT."
+  },
+  {
+   "commande": "OCT+",
+   "role": "Comme OCT-, vers le haut ; dans une question, OUI."
+  },
+  {
+   "commande": "FX",
+   "role": "Page FX : EQ, réduction de taux, delay, effets destroy, effet de modulation. Maintenu : PERFORM, les effets du bus sur les touches noires."
+  },
+  {
+   "commande": "SEL",
+   "role": "Page FILT : les filtres, puis l'ADSR du filtre."
+  },
+  {
+   "commande": "ENV",
+   "role": "Page AMP : ADSR d'amplitude, puis distorsion, volume, pan, portamento, puis HOLD."
+  },
+  {
+   "commande": "LFO",
+   "role": "Trois LFO sur une page, SELECT choisit lequel ; maintenu, les boutons reviennent à leur valeur au relâchement."
+  },
+  {
+   "commande": "EDIT",
+   "role": "Page SYN : la machine de la track, boutons A à H. Maintenu : la bibliothèque de sons ; avec SEQ, INIT du son de la track."
+  },
+  {
+   "commande": "GLO",
+   "role": "Page GLO : tempo, bus, réglages, MIDI, charge, HELP. Maintenu : fonctions d'édition (copier, coller, effacer, recharger, mutes, solos, tempo tapé)."
+  },
+  {
+   "commande": "HOME",
+   "role": "Le motif en six lignes ; encore une fois, HOME 2 (TLEN, SPD, PROB, LANE). Maintenu : choisit les patterns et les banques."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Garde le pattern ; maintenu, garde le projet."
+  },
+  {
+   "commande": "ARP",
+   "role": "Arpégiateur de la track, puis GRIDS et LANES."
+  },
+  {
+   "commande": "SEQ",
+   "role": "GRID : les touches deviennent les pas ; encore, les notes. Maintenu : les outils de pas (clear, reverse, shift, random, ×2, cook, half) ; une seconde, INIT."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Lance et arrête."
+  },
+  {
+   "commande": "REC",
+   "role": "Arme l'enregistrement (en direct pendant la lecture, pas à pas à l'arrêt) ; maintenu, FILL. Avec SEQ maintenu : efface les pas de la track."
+  },
+  {
+   "commande": "MASTER",
+   "role": "Volume ; avec un pas maintenu en GRID, son type de déclenchement."
+  },
+  {
+   "commande": "SELECT",
+   "role": "Choisit la track (1 à 6), sur les pages LFO le LFO (1 à 3) ; avec un pas maintenu, sa note."
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Sur HOME et GLO, le pattern (mis en file jusqu'à la fin de la mesure) ; ailleurs, les sons ; avec un pas maintenu, sa condition."
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "Change la machine de la track, sur toutes les pages ; avec un pas maintenu, accent et glissando."
+  }
  ],
  "gestes": [
   "REC copie, PLAY colle, SEQ efface ; le bouton maintenu dit quoi (GLO le pattern, HOME les patterns choisis, EDIT le son de la track).",
   "GLO + OCT- annule, GLO + OCT+ rétablit.",
-  "SEQ maintenu une seconde : le pattern est remis à INIT."
+  "SEQ maintenu une seconde : le pattern est remis à INIT.",
+  "Un bouton touché deux fois garde sa couche sans le maintenir (GLO, SEQ, HOME, FX)."
  ],
  "modes": [],
  "a_savoir": [
@@ -32,8 +87,8 @@
   "Il ne lit pas les projets, presets ou échantillons des autres firmwares, et sa première sauvegarde écrase ce qu'un autre firmware gardait dans cette zone."
  ],
  "source": {
-  "url": "https://github.com/InigoHernandez/mono2k/blob/95d5763495d961f3ed225f5e4201328934ca4247/web/manual.html",
-  "commit": "95d5763495d961f3ed225f5e4201328934ca4247"
+  "url": "https://github.com/InigoHernandez/mono2k/blob/e4148c7aaff04cf26836d83e771b364e5fc68b4d/web/manual.html",
+  "commit": "e4148c7aaff04cf26836d83e771b364e5fc68b4d"
  },
  "d_apres_le_code": false
 }

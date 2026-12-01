@@ -66,18 +66,18 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | JIANT FM | juanjiant-bit | GPL-3.0 | [d247fd9](https://github.com/juanjiant-bit/JIANT/tree/d247fd9c311be4b33bde64d8794d6d83ec8a99b4) | fonctionne, natif |
 | KARMA | Ariel Muchnik | GPL-3.0 | [23304e9](https://github.com/eatyourgreensstudio-dotcom/karma-fm1/tree/23304e93d17d12a79546879d60d58c5c3421aac5) | vérifié |
 | Loom FM-1 | Co-oscillator | GPL-3.0 | [ed6f036](https://github.com/Co-oscillator/Loom-FM-1/tree/ed6f036f9e3187ba22f915c3941d23f477159683) | vérifié, bêta, natif |
-| LOOM-8 | Charles Vestal | MPL-2.0 | [ffc0cd1](https://github.com/charlesvestal/fm1-loom/tree/ffc0cd1d8ca7005ef7088257f200e506e4a30a9c) | fonctionne |
+| LOOM-8 | Charles Vestal | MPL-2.0 | [e50c0d0](https://github.com/charlesvestal/fm1-loom/tree/e50c0d0d4edca6265e5b26bd87dc6ec4d536a616) | fonctionne |
 | Makohai | delirioux | GPL-3.0 | [bf6646f](https://github.com/delirioux/makohai/tree/bf6646ff2dbcb6ac10a726724348d5302b37ab17) | vérifié, natif |
 | MAKU | okumurari | GPL-3.0 | [5671198](https://github.com/okumurari2/maku/tree/5671198f1989cbd4a0e674b2059e7f8316faf37d) | fonctionne, natif |
 | MC-1 | dspaudio | GPL-3.0 | [10a2240](https://github.com/dspaudio/mc-1/tree/10a2240d7f3c63e3ed551774a8e17fb24ed002b8) | fonctionne |
 | Melodee | keremimo | GPL-3.0 | [165d177](https://github.com/keremimo/melodee/tree/165d177a425944f3d30b0b669255a6ed0050c3a5) | fonctionne, bêta |
 | Mini-Tone | Stéphane Schmitz | GPL-3.0 | [6803c6c](https://github.com/eldontyrellcorp/Mini-Tone/tree/6803c6c29e3402fcc0c4af7c2050df987d9b66b5) | fonctionne, natif |
 | MNM-1 | Veff | GPL-3.0 | [2c7aee4](https://github.com/galfaroth/mnm1/tree/2c7aee4c277bb642404c4638dbc77a360d36cf55) | vérifié |
-| MONO2K | Iñigo Hernandez | GPL-3.0 | [95d5763](https://github.com/InigoHernandez/mono2k/tree/95d5763495d961f3ed225f5e4201328934ca4247) | vérifié, natif |
+| MONO2K | Iñigo Hernandez | GPL-3.0 | [e4148c7](https://github.com/InigoHernandez/mono2k/tree/e4148c7aaff04cf26836d83e771b364e5fc68b4d) | vérifié, natif |
 | Mutable Dreams | Kid Bunka | GPL-3.0 | [faf56b9](https://github.com/kidbee85-beep/mutable-dreams/tree/faf56b957b42998dbf12b4b20c58f5ba93f62d58) | fonctionne |
 | MYCELIUM | Mandalars | GPL-3.0 | [750eb12](https://github.com/megagott/mycelium-fm1/tree/750eb125e2850acc62a8391cb742246a7c437745) | fonctionne, bêta |
 | ORBIT | dspaudio | GPL-3.0 | [81e4df5](https://github.com/dspaudio/orbit/tree/81e4df5eae55d7a1a53348802079833a97dbe74b) | vérifié |
-| PERF-1 | deamonSLINKY | GPL-3.0 | [c5699ba](https://github.com/deamonSLINKY/PERF-1/tree/c5699ba61dc338b0c65bc5f82d04868c3f1cef0a) | vérifié, bêta, natif |
+| PERF-1 | deamonSLINKY | GPL-3.0 | [81c2c4e](https://github.com/deamonSLINKY/PERF-1/tree/81c2c4e8f43bea6510204770d33413ac84262280) | vérifié, bêta, natif |
 | Pocket GammaWave | ShadowTune (GammaWave Audio) | GPL-3.0 | [8bf1a12](https://github.com/fvalente/GammaWave-FM1/tree/8bf1a12cdb7c70e86eba81e63cb374d14f9d43e2) | fonctionne, natif |
 | Polly | Charles Vestal | GPL-3.0 | [fecf93e](https://github.com/charlesvestal/fm1-polly/tree/fecf93ed5a08d294b6ee2f2bdabf37c30882930e) | fonctionne, bêta, natif |
 | Ravel | De-Pattern | GPL-3.0 | [1ee0b2a](https://github.com/De-Pattern/Ravel_FM1/tree/1ee0b2ab2535d539e120219e27ecda6cd74887e5) | vérifié, natif |
@@ -87,7 +87,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | SLOOP DX7 Banks | majnikool | GPL-3.0 | [c741193](https://github.com/majnikool/sloop-fm1/tree/c741193ba46b20994d70526f92cf160006be513b) | fonctionne, bêta |
 | sloopDX | zvenson | GPL-3.0 | [9870b84](https://github.com/zvenson/dxsloop/tree/9870b846e77a123aafc84786b4bedfd1d53ac0f7) | fonctionne |
 | SPAMPY | Spampy-Droid | GPL-3.0 | [2890828](https://github.com/Spampy-Droid/SPAMPY-0.0-r949/tree/2890828d80fea234b28244ef482b9532f77ef8c7) | vérifié, bêta |
-| Tessera | Theo Dainis (Rastapopolix) | GPL-3.0 | [a4bbd6d](https://github.com/Rastapopolix/tessera/tree/a4bbd6df833edda9a09dda5398b421282e58eace) | fonctionne, natif |
+| Tessera | Theo Dainis (Rastapopolix) | GPL-3.0 | [49d0475](https://github.com/Rastapopolix/tessera/tree/49d0475c307edf4a4686f2c3892f1cb657969bcf) | fonctionne, natif |
 | TRIBE | apiel | GPL-3.0 | [29664b2](https://github.com/apiel/fm1-tribe/tree/29664b28c9d8b8eb043de0739bf9dd64869958c4) | fonctionne, bêta, natif |
 | WaveLoop FM-1 | ELI7VH | GPL-3.0 | [7bce760](https://github.com/ELI7VH/Felucca/tree/7bce76090a076cf488ac03b53c83960b7c14e81e) | fonctionne, natif |
 | winampFM Synth | Hericdk | GPL-3.0 | [54575a4](https://github.com/hericdk/winampFM/tree/54575a4bb81e2769bd3f4ae03d0af5e80785b7cf) | fonctionne, bêta |
