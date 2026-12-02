@@ -175,3 +175,11 @@ Pour chacun des 50 natifs mis à jour, le document source de la fiche a été co
 Document inchangé (fiche toujours juste) : caravel, golanadz, mutable, polly, shineon, spampy.
 
 Sans fiche : aurora, chimeravocal, dinghy, evilgenius, ruido, smileyface.
+
+## Suites (1er et 2 décembre 2026)
+
+**Régression trouvée et corrigée.** Le portage des 50 natifs avait fait reculer deux firmwares : Estampie (57ea691 remplacé par a53ecf4, un commit Felucca 1.6.1 du 15 octobre) et Golana (472914d remplacé par a4d7ca2). Les deux commits d'avant ont été rétablis (b90a7a4). Un contrôle de filiation (l'ancien commit est-il un ancêtre du nouveau ?) sur les 50 mises à jour ne trouve plus aucun recul. Estampie et Golana ont ensuite été passés sur la tête de leur branche (f336acd et dbae464) par un essai CI vérifié (42 natifs démarrent, émulé 44 réussis, 1 ignoré), puis sur main. Estampie compile sa version 0.4.0 (`version_natif`) ; Golana compile la 1.3, déjà celle du catalogue.
+
+**Fiches relues** (FR et EN, source et `commit_source` alignés sur le commit compilé) : PERF-1, Tessera, MONO2K, LOOM-8, Estampie, puis Arctic, Amb, Felucca8 (Argo), Monk, Ravel, Dub, Fmel, Mope1, GR!MM et DelRio. Amb et Monk n'avaient que des reformulations. La fiche Fmel est écrite d'après le code source, sans doc d'utilisation.
+
+**Restent à relire** (le test accepte une fiche en retard) : choralroot, skiff, golana, chipbox, frodhes, fomni, duell, frasil, felucca et les écarts plus petits du tableau ci-dessus, soit 26 fiches dont le `commit_source` du catalogue diffère de celui de la fiche. 14 firmwares n'ont encore aucune fiche (cause des 2 tests en échec, préexistants).
