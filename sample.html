@@ -79,6 +79,20 @@ main { max-width: 1120px; margin: 0 auto; display: grid; gap: 22px; }
 #fw-picker { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 18px; max-width: 100%;
   font: 500 0.9375rem var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--rule); border-radius: 999px; cursor: pointer; }
 #fw-picker:hover { border-color: var(--accent); }
+.picker { position: relative; }
+.sheet { position: absolute; z-index: 30; bottom: calc(100% + 8px); left: 0; width: min(380px, calc(100vw - 32px)); padding: 12px; border-radius: 20px;
+  background: color-mix(in srgb, var(--surface) 84%, transparent); -webkit-backdrop-filter: blur(24px) saturate(1.8); backdrop-filter: blur(24px) saturate(1.8);
+  border: 0.5px solid color-mix(in srgb, var(--ink) 14%, transparent); box-shadow: 0 18px 50px rgb(0 0 0 / 0.28), 0 2px 8px rgb(0 0 0 / 0.1); }
+.sheet[hidden] { display: none; }
+.sheet h3 { margin: 0 4px 8px; font: 600 0.6875rem/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.sheet ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.sheet button { width: 100%; display: flex; flex-direction: column; gap: 6px; padding: 6px 6px 8px; border: 0; border-radius: 14px; background: none; cursor: pointer; text-align: left;
+  font: 600 0.9375rem/1.25 var(--body); color: var(--ink); touch-action: manipulation; }
+.sheet button:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.sheet button[aria-current="true"] { box-shadow: inset 0 0 0 2px var(--accent); }
+.sheet img { display: block; width: 100%; aspect-ratio: 900 / 544; object-fit: cover; border-radius: 10px; background: #111; box-shadow: 0 0 0 0.5px var(--rule); }
+#fw-picker[aria-expanded="true"] { border-color: var(--accent); }
+#fw-picker[aria-expanded="true"] > .notch { transform: translate(-2px, -2px) rotate(45deg); }
 .picker-k { color: var(--muted); }
 #fw-name { font-weight: 600; }
 .notch { flex: none; width: 8px; height: 8px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
@@ -133,7 +147,16 @@ html.embed .swatch span { width: 26px; height: 26px; }
       </div>
     </div>
     <div class="deck">
-      <button id="fw-picker" type="button"><span class="picker-k">Firmware</span><span id="fw-name" data-t="name">Module sample</span><span class="notch" aria-hidden="true"></span></button>
+      <div class="picker" id="fw-box">
+        <button id="fw-picker" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="fw-sheet"><span class="picker-k">Firmware</span><span id="fw-name" data-t="name">Module sample</span><span class="notch" aria-hidden="true"></span></button>
+        <div class="sheet" id="fw-sheet" role="dialog" aria-label="Appareil" hidden>
+          <h3 data-t="device">Appareil</h3>
+          <ul>
+            <li><button type="button" id="dev-fm1"><img src="assets/appareil-fm1.png" alt=""><span>FM-1</span></button></li>
+            <li><button type="button" id="dev-sample" aria-current="true"><img src="assets/module-sample.png" alt=""><span data-t="sampler">Sampleur</span></button></li>
+          </ul>
+        </div>
+      </div>
       <div class="skins"><div class="swatches" id="swatches" role="radiogroup" data-t-label="skins"></div><span class="skin-name" id="skin-name"></span></div>
       <div class="bar">
         <span id="status" role="status" aria-live="polite"></span>
@@ -509,8 +532,8 @@ const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(
 // ---------------------------------------------------------------- la langue de la page (l'écran reste en anglais)
 const LANG = (() => { try { return localStorage.getItem("fm1.lang") === "en" ? "en" : "fr"; } catch { return "fr"; } })();
 const TXT = {
-  fr: { name: "Module sample", on: "Allumer", screen: "L'écran du module", skins: "Coloris", power: "Marche / arrêt", pads: "Pad", platter: "Platine", xy: "Zone XY du filtre et de l'écho" },
-  en: { name: "Sample module", on: "Switch on", screen: "The module's screen", skins: "Colourway", power: "On / off", pads: "Pad", platter: "Platter", xy: "Filter and echo XY pad" },
+  fr: { device: "Appareil", sampler: "Sampleur", name: "Module sample", on: "Allumer", screen: "L'écran du module", skins: "Coloris", power: "Marche / arrêt", pads: "Pad", platter: "Platine", xy: "Zone XY du filtre et de l'écho" },
+  en: { device: "Device", sampler: "Sampler", name: "Sample module", on: "Switch on", screen: "The module's screen", skins: "Colourway", power: "On / off", pads: "Pad", platter: "Platter", xy: "Filter and echo XY pad" },
 };
 const t = (k) => TXT[LANG][k];
 document.documentElement.lang = LANG;
@@ -961,7 +984,15 @@ for (const k of Object.values(panel.knobs)) {
 S.turn = (name, n, v = 0) => turn(panel.knobs[name], n, v);   // pour les tests et le clavier
 
 // ---------------------------------------------------------------- le sélecteur de firmware (le Duo le branche)
-$("fw-picker").addEventListener("click", () => { if (S.onPicker) S.onPicker(); else location.href = "index.html"; });
+{ // le bouton ouvre la liste (FM-1 | Sampleur) : le choix du FM-1 se fait ensuite, jamais à l'ouverture
+  const pk = $("fw-picker"), sheet = $("fw-sheet"), box = $("fw-box");
+  const shut = () => { sheet.hidden = true; pk.setAttribute("aria-expanded", "false"); };
+  pk.addEventListener("click", () => { sheet.hidden = !sheet.hidden; pk.setAttribute("aria-expanded", String(!sheet.hidden)); });
+  $("dev-sample").addEventListener("click", shut);
+  $("dev-fm1").addEventListener("click", () => { shut(); if (S.onPicker) S.onPicker(); else location.href = "index.html"; });
+  document.addEventListener("pointerdown", (e) => { if (!sheet.hidden && !box.contains(e.target)) shut(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !sheet.hidden) { shut(); pk.focus(); } });
+}
 try { if (FM1_ID && parent.__duo && parent.__duo.useB) S.onPicker = () => parent.__duo.useB("fm1", { choisir: true }); } catch { /* hors du Duo */ }
 
 chooseSkin(SKINS[keep("skin")] ? keep("skin") : "mint");

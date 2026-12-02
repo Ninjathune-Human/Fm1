@@ -171,7 +171,10 @@ def test_sampleur_grise_dans_fm1_a(page):
 
 def test_revenir_a_un_fm1(page):
     a, b = open_duo_with(page, "sample")
-    page.frame(name="b").click("#fw-picker")
+    fb = page.frame(name="b")
+    fb.click("#fw-picker")
+    assert "sample.html" in frame_b_url(page)      # l'ouverture du menu ne change rien
+    fb.click("#dev-fm1")
     page.wait_for_function("window.__duo.frames.b.contentWindow.__fw && !window.__duo.frames.b.contentWindow.document.getElementById('fw-sheet').hidden")
     assert "choisir" in frame_b_url(page) and "sample.html" not in frame_b_url(page)
     assert page.evaluate("localStorage.getItem('fm1.duo.b')") == "fm1"
@@ -1176,3 +1179,11 @@ def test_scratch_suit_la_vitesse_de_la_main(page, tmp_path):
     m = sum(vs) / len(vs)
     assert abs(m - 1.25) < 0.1, m                                           # 250 °/s : 1,25 s du sample par seconde
     assert statistics.pstdev(vs) / m < 0.15, (min(vs), max(vs))             # sans à-coups (un relevé isolé ne compte pas)
+
+
+def test_menu_du_sampleur_en_solo(page):
+    open_sample(page)
+    page.click("#fw-picker")
+    assert page.is_visible("#fw-sheet") and page.url.endswith("sample.html")
+    page.click("#dev-fm1")
+    page.wait_for_url("**/index.html")
