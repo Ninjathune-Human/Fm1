@@ -599,6 +599,7 @@
    "id": "estampie",
    "nom": "ESTAMPIE",
    "version": "0.3.8",
+   "version_natif": "0.4.0",
    "auteur": "Drew Robinson",
    "categories": [
     "Groovebox"
