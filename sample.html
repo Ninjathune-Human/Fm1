@@ -169,6 +169,7 @@ html.embed .swatch span { width: 26px; height: 26px; }
 <script id="sample-lib">
 // Module sample et scratch : les fonctions pures, partagées par la page et son worklet (sans DOM).
 "use strict";
+const SCRATCH_DELAY = 0.02;             // le retard de la tête sur la main : le temps qu'il faut pour que le chemin soit connu (une image, un bloc)
 const TURN_SECONDS = 1.8;              // un tour de platine : 1,8 s de son, comme un 33 tours
 const MAX_SECONDS = 16;                // une capture, au plus
 const BARS = [1, 2, 4, 8];             // les longueurs de boucle, en mesures de quatre temps
@@ -295,6 +296,7 @@ class SampleProc extends AudioWorkletProcessor {
     this.mode = "loop";                               // loop, scratch, spin (relâchée : le moteur relance), fling (lancée)
     this.target = null; this.lastTarget = null; this.slip = 0;
     this.grab = 0; this.handPos = 0; this.handVel = 0; this.handT = 0; this.handIn = 0;   // la main : sa saisie, sa position, sa vitesse, sa date (horloge audio), l'arrivée de son message
+    this.path = []; this.off = null; this.legacy = false;   // le chemin de la main : ses points datés (le temps du moteur) ; off : l'écart entre l'horloge de la page et la sienne
     this.xfLeft = 0; this.xfLen = 1; this.xfHead = 0; this.xfVel = 0;   // le fondu d'un saut de la tête (6 ms)
     this.voices = [];                                 // les pads et les répétitions : { buf, rate, at, end, speed, gain, age }
     this.roll = null;                                 // { i, next }
@@ -320,13 +322,14 @@ class SampleProc extends AudioWorkletProcessor {
       case "pad": if (m.on) this.trigger(m.i, null); break;
       case "roll": this.roll = m.on ? { i: m.i, next: currentFrame } : null; break;
       case "scratch":                                 // grab : la main saisit le disque là où il est ; delta (+ vel) : elle le mène
-        if (m.grab) { this.mode = "scratch"; this.grab = this.handPos = this.target = this.head; this.handVel = 0; this.handT = this.handIn = currentTime; }
+        if (m.grab) { this.mode = "scratch"; this.grab = this.handPos = this.target = this.head; this.handVel = 0; this.handT = this.handIn = currentTime; this.path = []; this.off = null; this.legacy = false; }
+        else if (m.pts) this.handPath(m.pts);
         else if (m.delta != null) {
-          this.mode = "scratch"; this.handPos = this.grab + m.delta; this.handVel = m.vel || 0; this.handIn = currentTime;
+          this.mode = "scratch"; this.legacy = true; this.handPos = this.grab + m.delta; this.handVel = m.vel || 0; this.handIn = currentTime;
           this.handT = m.at != null ? Math.min(currentTime, Math.max(m.at, currentTime - 0.08)) : currentTime;
         }
         else if (m.pos == null) this.release();
-        else { this.mode = "scratch"; this.handPos = this.target = m.pos; this.handVel = 0; this.handT = this.handIn = currentTime; }
+        else { this.mode = "scratch"; this.legacy = true; this.handPos = this.target = m.pos; this.handVel = 0; this.handT = this.handIn = currentTime; }
         break;
       case "fling": this.target = null; this.vel = m.vel; this.mode = "fling"; break;   // lancée en arrière : elle part à la vitesse de la main
       case "cut": this.cutTo = m.on ? 1 : 0; break;
@@ -341,10 +344,39 @@ class SampleProc extends AudioWorkletProcessor {
   dur() { return this.frames / this.rate; }
   loopBeats() { return this.bars ? this.bars * 4 : Math.max(1e-3, (this.dur() * this.bpm) / 60); }
   secPerBeat() { return this.dur() / this.loopBeats(); }   // secondes du sample par temps de boucle
+  // les points de la main (instant sur l'horloge de la page, position en secondes du sample depuis la saisie) : mis bout à bout sur l'horloge du moteur.
+  // L'écart d'horloge est le plus petit relevé (un point sans âge) ; il ne suit que très lentement la dérive.
+  handPath(pts) {
+    this.mode = "scratch"; this.handIn = currentTime;
+    const cand = currentTime - pts[pts.length - 1][0];
+    this.off = this.off === null || cand < this.off ? cand : this.off + (cand - this.off) * 0.01;
+    for (const [t, pos] of pts) this.path.push({ t: t + this.off, pos: this.grab + pos });
+    const old = currentTime - 0.5;
+    while (this.path.length > 2 && this.path[1].t < old) this.path.shift();
+  }
+  // la position de la main à l'instant t : le chemin parcouru, sans rien deviner ; au-delà du dernier point, sa lancée sur 12 ms au plus
+  pathAt(t) {
+    const P = this.path, n = P.length;
+    if (!n) return null;
+    if (t <= P[0].t) return P[0].pos;
+    if (t >= P[n - 1].t) {
+      if (n < 2) return P[0].pos;
+      const a = P[n - 2], b = P[n - 1], v = b.t > a.t ? (b.pos - a.pos) / (b.t - a.t) : 0;
+      return b.pos + v * Math.min(t - b.t, 0.012);
+    }
+    let i = n - 1; while (i > 0 && P[i - 1].t > t) i--;
+    const a = P[i - 1], b = P[i], h = b.t - a.t;
+    if (!(h > 0)) return b.pos;
+    // une courbe cubique (Hermite, pentes de Catmull-Rom) : la vitesse de la tête varie sans à-coups d'un point à l'autre
+    const slope = (p0, p1) => (p1.t > p0.t ? (p1.pos - p0.pos) / (p1.t - p0.t) : 0);
+    const m0 = i >= 2 ? slope(P[i - 2], b) : slope(a, b), m1 = i + 1 < n ? slope(a, P[i + 1]) : slope(a, b);
+    const u = (t - a.t) / h, u2 = u * u, u3 = u2 * u;
+    return (2 * u3 - 3 * u2 + 1) * a.pos + (u3 - 2 * u2 + u) * h * m0 + (-2 * u3 + 3 * u2) * b.pos + (u3 - u2) * h * m1;
+  }
   // la main se lève : en lecture, la tête rejoint aussitôt sa place dans la boucle ; sinon (arrêt, sample joué une fois)
   // le moteur la relance ou la laisse s'arrêter
   release() {
-    this.target = null;
+    this.target = null; this.path = [];
     if (this.mode !== "scratch") return;
     if (this.playing && this.ch && this.bars) { this.slipTo(); this.mode = "loop"; } else this.mode = "spin";
   }
@@ -390,7 +422,17 @@ class SampleProc extends AudioWorkletProcessor {
     // la tête qui sonne : sa vitesse visée dépend du mode ; un sample sans boucle se joue à sa vitesse, une fois
     const spb = has ? this.secPerBeat() : 0, D = has ? this.dur() : 1, nominal = oneShot ? 1 : beatsPerSec * spb;
     let targetVel;
-    if (this.mode === "scratch") {
+    if (this.mode === "scratch" && !this.legacy && this.path.length) {
+      // la tête rejoint, à la fin du bloc, la place qu'avait la main 20 ms plus tôt : le chemin lui-même, sans extrapolation, donc sans rebond aux demi-tours
+      const w0 = this.pathAt(currentTime - SCRATCH_DELAY), w1 = this.pathAt(currentTime + n * dt - SCRATCH_DELAY);
+      let d = w0 - this.head;
+      if (has) d -= D * Math.round(d / D);
+      this.target = w1;
+      targetVel = Math.max(-40, Math.min(40, (w1 - w0) / (n * dt) + d / 0.012));   // la vitesse du chemin, et le retard qui reste rattrapé en ~12 ms
+    } else if (this.mode === "scratch" && !this.legacy) {
+      targetVel = 0;                                   // la main est posée, rien n'est encore venu : le disque est tenu
+      this.target = this.head;
+    } else if (this.mode === "scratch") {
       // la main est datée sur l'horloge audio : la cible est là où sera la main quand ce bloc s'entendra, sur sa lancée
       // (80 ms au plus, la latence de sortie comprise) ; une main dont rien n'arrive depuis 50 ms est immobile
       const hv = currentTime - this.handIn < 0.05 ? this.handVel : 0;
@@ -400,7 +442,7 @@ class SampleProc extends AudioWorkletProcessor {
       targetVel = hv + d / 0.015;                      // la tête suit la vitesse de la main, et rattrape son retard en ~15 ms
     } else targetVel = this.playing ? nominal : 0;
     // le moteur : ~200 ms pour reprendre sa vitesse ; lancée en arrière, c'est l'inertie du disque qui freine, plus lentement
-    const k = this.mode === "scratch" ? 0.5 : 1 - Math.exp(-(n * dt) / (this.mode === "fling" ? 0.45 : 0.06));
+    const k = this.mode === "scratch" ? (!this.legacy ? 1 : 0.5) : 1 - Math.exp(-(n * dt) / (this.mode === "fling" ? 0.45 : 0.06));
     let ended = false;
     for (let i = 0; i < n; i++) {
       // les rampes douces
@@ -1737,12 +1779,11 @@ function platterDown(e) {
   e.preventDefault();
   try { panel.platter.setPointerCapture(e.pointerId); } catch { /* un pointeur déjà levé */ }
   const [x, y] = devXY(e);
-  plat.set(e.pointerId, { last: angleOf(x, y), turned: 0, hist: [[e.timeStamp, 0]], at: e.timeStamp, vel: 0 });
+  plat.set(e.pointerId, { last: angleOf(x, y), turned: 0, hist: [[e.timeStamp, 0]], at: e.timeStamp, vel: 0, f: {} });
   S.touch.platter = plat.size;
   if (plat.size === 1) {                               // la main sur le disque : il s'arrête sous elle
     scratchFrom = 0; S.touch.pos = 0;                 // (le moteur saisit le disque là où il est vraiment)
     eng.send({ t: "scratch", grab: true });
-    cancelAnimationFrame(still); still = requestAnimationFrame(watchStill);
   } else if (plat.size === 2) { S.touch.cut = true; eng.send({ t: "cut", on: true }); }
 }
 // l'instant d'un événement sur l'horloge audio (getOutputTimestamp quand le navigateur l'a, sinon l'heure du contexte)
@@ -1759,28 +1800,34 @@ function handVel(h) {
   const [t0, a0] = h[k];
   return t1 - t0 >= 4 ? ((a1 - a0) / (t1 - t0)) * 1000 / (2 * Math.PI) * TURN_SECONDS : 0;
 }
-// la main posée mais immobile n'envoie plus rien : à chaque image, une main muette depuis 25 ms est dite arrêtée
-let still = 0;
-function watchStill() {
-  if (!plat.size) return;
-  const p = plat.get([...plat.keys()][0]);
-  if (p && p.vel && performance.now() - p.at > 25) { p.vel = 0; eng.send({ t: "scratch", delta: S.touch.pos, vel: 0, at: audioTime(performance.now()) }); }
-  still = requestAnimationFrame(watchStill);
+// le filtre « One Euro » : le tremblement du doigt est lissé quand la main est lente, et presque pas quand elle est vive (pas de retard au scratch)
+const EURO = { minCut: 6, beta: 6, dCut: 30 };       // Hz ; Hz par (seconde de sample par seconde) ; Hz
+const euroAlpha = (fc, dt) => 1 / (1 + 1 / (2 * Math.PI * fc) / dt);
+function euro(f, t, x) {                              // t en s ; f : { x, dx, t } ou rien (le premier point)
+  if (!f.t) { f.x = x; f.dx = 0; f.t = t; return x; }
+  const dt = Math.max(1e-4, t - f.t); f.t = t;
+  const dx = (x - f.x) / dt; f.dx += (dx - f.dx) * euroAlpha(EURO.dCut, dt);
+  f.x += (x - f.x) * euroAlpha(EURO.minCut + EURO.beta * Math.abs(f.dx), dt);
+  return f.x;
 }
+const HUB = 40;                                       // près du centre, un pixel fait tourner l'angle d'un coup : sous ce rayon, la rotation compte de moins en moins
 function platterMove(e) {
   const p = plat.get(e.pointerId);
   if (!p || [...plat.keys()][0] !== e.pointerId) return;   // seul le premier doigt scratche
   const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [];   // (tous les points de la main, pas un par image)
+  const pts = [];
   for (const c of evs.length ? evs : [e]) {
-    const [x, y] = devXY(c), a = angleOf(x, y);
+    const [x, y] = devXY(c), a = angleOf(x, y), r = Math.hypot(x - panel.center.platter[0], y - panel.center.platter[1]);
     let d = a - p.last;
     if (d > Math.PI) d -= 2 * Math.PI; else if (d < -Math.PI) d += 2 * Math.PI;
-    p.last = a; p.turned += d;
+    p.last = a; p.turned += d * Math.min(1, r / HUB);
     p.hist.push([c.timeStamp, p.turned]); if (p.hist.length > 12) p.hist.shift();
+    const pos = euro(p.f, c.timeStamp / 1000, scratchFrom + (p.turned / (2 * Math.PI)) * TURN_SECONDS);
+    pts.push([audioTime(c.timeStamp), pos]);
   }
   S.touch.pos = scratchFrom + (p.turned / (2 * Math.PI)) * TURN_SECONDS;
   p.at = e.timeStamp; p.vel = handVel(p.hist);
-  eng.send({ t: "scratch", delta: S.touch.pos, vel: p.vel, at: audioTime(e.timeStamp) });
+  eng.send({ t: "scratch", pts });
 }
 function platterUp(e) {
   const p = plat.get(e.pointerId);
@@ -1791,7 +1838,7 @@ function platterUp(e) {
   if (S.touch.cut && plat.size < 2) { S.touch.cut = false; eng.send({ t: "cut", on: false }); }
   if (first && plat.size) {                            // le premier levé, l'autre reste : il prend le scratch
     const [id, q] = [...plat.entries()][0];
-    plat.delete(id); plat.set(id, { ...q, turned: 0, hist: [[e.timeStamp, 0]], at: e.timeStamp, vel: 0 }); scratchFrom = S.touch.pos;
+    plat.delete(id); plat.set(id, { ...q, turned: 0, hist: [[e.timeStamp, 0]], at: e.timeStamp, vel: 0, f: {} }); scratchFrom = S.touch.pos;
     return;
   }
   if (plat.size) return;
