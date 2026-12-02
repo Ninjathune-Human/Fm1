@@ -1548,16 +1548,42 @@ function battery(T) {
   sctx.strokeStyle = T.mute; sctx.lineWidth = 1.4; sctx.strokeRect(LW - 36, 214, 24, 12); sctx.fillStyle = T.mute; sctx.fillRect(LW - 11.5, 218, 2, 4);
   for (let i = 0; i < 3; i++) sctx.fillRect(LW - 33 + i * 7, 217, 5, 6);
 }
-// la forme d'onde d'une partie du sample (de, à : fractions), en barres miroir
-function wave(s, x0, y0, w, h, from, to, colorAt) {
-  const x = s.ch[0], n = x.length, a = Math.floor(from * n), b = Math.ceil(to * n), cols = Math.max(1, Math.floor(w / 1.6)), mid = y0 + h / 2;
+// la forme d'onde d'une partie du sample (de, à : fractions) : par colonne, le min et le max exacts de tous les échantillons (l'enveloppe, plus claire)
+// et le RMS (l'énergie, plus dense, au centre) ; à fort zoom (moins de deux échantillons par colonne), la courbe elle-même
+const waveCache = new WeakMap();
+function waveCols(x, a, b, cols) {
+  let m = waveCache.get(x); if (!m) waveCache.set(x, (m = new Map()));
+  const key = a + ":" + b + ":" + cols;
+  let r = m.get(key); if (r) return r;
+  const mn = new Float32Array(cols), mx = new Float32Array(cols), rms = new Float32Array(cols);
   for (let i = 0; i < cols; i++) {
-    const i0 = a + Math.floor(((b - a) * i) / cols), i1 = a + Math.floor(((b - a) * (i + 1)) / cols);
-    let pk = 0;
-    for (let j = i0; j < i1; j += Math.max(1, ((i1 - i0) / 64) | 0)) { const v = Math.abs(x[j]); if (v > pk) pk = v; }
-    const hh = Math.max(1, Math.min(1, pk) * (h / 2 - 2));
-    sctx.fillStyle = colorAt((i0 + i1) / 2 / n); sctx.fillRect(x0 + i * 1.6, mid - hh, 1, hh * 2);
+    const i0 = a + Math.floor(((b - a) * i) / cols), i1 = Math.max(i0 + 1, a + Math.floor(((b - a) * (i + 1)) / cols));
+    let lo = 1, hi = -1, sq = 0;
+    for (let j = i0; j < i1; j++) { const v = x[j] || 0; if (v < lo) lo = v; if (v > hi) hi = v; sq += v * v; }
+    mn[i] = lo; mx[i] = hi; rms[i] = Math.sqrt(sq / (i1 - i0));
   }
+  if (m.size > 48) m.clear();
+  m.set(key, (r = { mn, mx, rms }));
+  return r;
+}
+function wave(s, x0, y0, w, h, from, to, colorAt) {
+  const x = s.ch[0], n = x.length, a = Math.floor(from * n), b = Math.max(a + 1, Math.ceil(to * n)), cols = Math.max(1, Math.floor(w / 1.6)), mid = y0 + h / 2, k = h / 2 - 2;
+  if ((b - a) / cols < 2) {                                         // assez de zoom : la courbe, échantillon par échantillon
+    sctx.lineWidth = 1.2; let col = null; sctx.beginPath();
+    for (let j = a; j < b; j++) {
+      const px = x0 + ((j - a + 0.5) / (b - a)) * w, py = mid - clamp(x[j] || 0, -1, 1) * k;
+      if (j === a) sctx.moveTo(px, py); else sctx.lineTo(px, py);
+      col = colorAt((j + 0.5) / n);
+    }
+    sctx.strokeStyle = col || "#ffffff"; sctx.stroke(); return;
+  }
+  const { mn, mx, rms } = waveCols(x, a, b, cols);
+  for (let i = 0; i < cols; i++) {
+    const c = colorAt((a + ((b - a) * (i + 0.5)) / cols) / n), top = mid - clamp(mx[i], -1, 1) * k, bot = mid - clamp(mn[i], -1, 1) * k, r = Math.min(1, rms[i]) * k;
+    sctx.fillStyle = c; sctx.globalAlpha = 0.5; sctx.fillRect(x0 + i * 1.6, top, 1, Math.max(1, bot - top));     // l'enveloppe : du min au max
+    sctx.globalAlpha = 1; sctx.fillRect(x0 + i * 1.6, mid - Math.max(0.5, r), 1, Math.max(1, r * 2));          // l'énergie
+  }
+  sctx.globalAlpha = 1;
 }
 // TRANCHE ou SON : la tranche au milieu de l'écran, en grand (une demi-largeur de marge de chaque côté) ; sinon tout le sample
 function sliceZoom(s) {
