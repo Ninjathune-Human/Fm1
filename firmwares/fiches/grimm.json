@@ -1,27 +1,87 @@
 {
  "id": "grimm",
- "resume": "GR!MM, pour l'ambient sombre et le dungeon synth : quatre pistes qui se partagent six voix, sept sources sonores (VA, FM à six opérateurs, SAMPLE, VOICE, WHEEL, PHYS, PHASE), des effets longs (TAPE, GRAIN, DELAY, SPACE), un séquenceur de 64 pas par piste et un mode morceau.",
+ "resume": "GR!MM 3.0, pour l'ambient sombre et le dungeon synth : quatre pistes qui se partagent six voix, sept sources sonores (VA, FM à six opérateurs, SAMPLE, VOICE, WHEEL, PHYS, PHASE), des effets longs (TAPE, GRAIN, DELAY, SPACE, MASTER, DRIVE), un séquenceur de 64 pas par piste, un mode morceau et trois thèmes d'écran (EYE, BRUTAL, MINIMAL).",
  "commandes": [
-  { "commande": "OCT-", "role": "Descend d'une octave. Dans les menus de sauvegarde, retour. Maintenu avec EDIT, annule la dernière modification." },
-  { "commande": "OCT+", "role": "Monte d'une octave. Dans les menus de sauvegarde, confirme. Maintenu avec EDIT, rétablit." },
-  { "commande": "FX", "role": "Passe en revue TAPE, GRAIN, DELAY, SPACE. Maintenu, ouvre l'écran PERFORM." },
-  { "commande": "SEL", "role": "Ouvre SCALE puis CHORD. Maintenu puis relâché seul, allume ou éteint le mode accord de la piste. Sur les pages du séquenceur, maintenu, les quatre boutons règlent le son du pas." },
-  { "commande": "ENV", "role": "Enveloppe de la piste : ATTACK, DECAY, SUSTAIN, RELEASE." },
-  { "commande": "LFO", "role": "LFO de la piste : RATE, DEPTH, DESTINATION, SHAPE. Il tourne en continu et ne repart pas à chaque note." },
-  { "commande": "EDIT", "role": "Ouvre le son de la piste : SOUND puis SOURCE (sur une piste FM, aussi FM ALGO et FM OP)." },
-  { "commande": "GLO", "role": "Ouvre la page SONG (mode morceau). Maintenu avec une touche blanche, coupe ou isole une piste." },
-  { "commande": "HOME", "role": "Écran principal ; un nouvel appui ouvre les pages de mixage. Maintenu, ouvre SYSTEM, puis SYSTEM 2." },
-  { "commande": "SAVE", "role": "Ouvre PROJECTS puis SOUNDS. Maintenu avec une touche, enregistre ou rappelle un emplacement A à D." },
-  { "commande": "ARP", "role": "Ouvre l'arpégiateur (MODE, RATE, OCTAVES, GATE). Maintenu, l'allume ou l'éteint pour la piste." },
-  { "commande": "SEQ", "role": "Ouvre GRID puis PATTERN SETTINGS. Maintenu avec une touche blanche, outils du séquenceur ; maintenu en tournant SELECT, longueur du motif." },
-  { "commande": "PLAY", "role": "Lance et arrête le séquenceur. En mode morceau, joue la chaîne." },
-  { "commande": "REC", "role": "Arrêté, chaque touche écrit sa note dans le pas choisi et passe au suivant. En lecture, ce que tu joues tombe sur le pas le plus proche. Sur la page SONG, enregistre l'ordre des emplacements." },
-  { "commande": "MASTER", "role": "Volume." },
-  { "commande": "SELECT", "role": "Sur HOME, le tempo. Sur le séquenceur, déplace le curseur." },
-  { "commande": "PRESETS", "role": "Charge le son suivant ou précédent dans la piste choisie. Sur les pages du séquenceur, règle le tempo." },
-  { "commande": "ALGORITHM", "role": "Choisit la piste T1 à T4 ; chaque page montre cette piste." },
-  { "commande": "Touches", "role": "Jouent la piste choisie. Pour les gestes à touches blanches, voir ci-dessous." },
-  { "commande": "Touches blanches", "role": "Avec FX maintenu : FREEZE (Fa3), REV THROW (Sol3), ECHO THROW (La3), TAPE STOP (Si3), REVERSE (Do4), FILTER DOWN (Ré4), FILTER UP (Mi4), STUTTER (Fa4). Avec SEQ maintenu : CLEAR, RANDOM, SHIFT gauche, SHIFT droite, COPY, PASTE, DOUBLE, MUTATE (même ordre, de Fa3 à Fa4). Avec SAVE maintenu : Fa3 à Si3 rappellent A à D, Do4 à Fa4 enregistrent A à D. Avec GLO maintenu : Fa3 à Si3 coupent T1 à T4, Do4 à Fa4 isolent T1 à T4." }
+  {
+   "commande": "OCT-",
+   "role": "Descend d'une octave. Dans les menus de sauvegarde, retour. Maintenu avec EDIT, annule la dernière modification."
+  },
+  {
+   "commande": "OCT+",
+   "role": "Monte d'une octave. Dans les menus de sauvegarde, confirme. Maintenu avec EDIT, rétablit."
+  },
+  {
+   "commande": "FX",
+   "role": "Passe en revue TAPE, GRAIN, DELAY, SPACE, MASTER (un filtre stéréo sur tout) et DRIVE. Maintenu, ouvre l'écran PERFORM ; FX maintenu + OCT- garde cette couche ouverte (FX LOCK)."
+  },
+  {
+   "commande": "SEL",
+   "role": "Ouvre SCALE puis CHORD. Maintenu puis relâché seul, allume ou éteint le mode accord de la piste. Sur les pages du séquenceur, maintenu, les quatre boutons règlent le son du pas."
+  },
+  {
+   "commande": "ENV",
+   "role": "Enveloppe de la piste : ATTACK, DECAY, SUSTAIN, RELEASE."
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO de la piste : RATE, DEPTH, DESTINATION, SHAPE. Il tourne en continu et ne repart pas à chaque note."
+  },
+  {
+   "commande": "EDIT",
+   "role": "Ouvre le son de la piste : SOUND puis SOURCE (sur une piste FM, aussi FM ALGO et FM OP)."
+  },
+  {
+   "commande": "GLO",
+   "role": "Ouvre la page SONG (mode morceau). Maintenu avec une touche blanche, coupe ou isole une piste."
+  },
+  {
+   "commande": "HOME",
+   "role": "Écran principal (VOLUME, CUTOFF, RESONANCE, FX de la piste) ; encore : MIXER 1 (six tuiles : LEVEL, DELAY, REVERB, TAPE, GRAIN, DRIVE), MIXER 2 (PAN, TYPE du filtre, POS), puis LEVELS (le niveau des quatre pistes sur les quatre potards). Maintenu, ouvre SYSTEM, puis SYSTEM 2 et 3."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Ouvre PROJECTS, SOUNDS, puis GENERATE (quatre emplacements génératifs A à D). Maintenu avec une touche, enregistre ou rappelle un emplacement A à D."
+  },
+  {
+   "commande": "ARP",
+   "role": "Ouvre l'arpégiateur (MODE, RATE, OCTAVES, GATE). Maintenu, l'allume ou l'éteint pour la piste."
+  },
+  {
+   "commande": "SEQ",
+   "role": "Ouvre GRID puis PATTERN SETTINGS. Maintenu avec une touche blanche, outils du séquenceur ; maintenu en tournant SELECT, longueur du motif ; maintenu + Fa#3 : métronome (CLICK)."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Lance et arrête le séquenceur. En mode morceau, joue la chaîne."
+  },
+  {
+   "commande": "REC",
+   "role": "Arrêté, chaque touche écrit sa note dans le pas choisi et passe au suivant. En lecture, ce que tu joues tombe sur le pas le plus proche. Sur la page SONG, enregistre l'ordre des emplacements. Maintenu environ 1 s : efface le motif de la piste (EDIT + OCT- le rend)."
+  },
+  {
+   "commande": "MASTER",
+   "role": "Volume."
+  },
+  {
+   "commande": "SELECT",
+   "role": "Sur HOME, le tempo. Sur le séquenceur, déplace le curseur."
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Charge le son suivant ou précédent dans la piste choisie. Sur les pages du séquenceur, règle le tempo."
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "Choisit la piste T1 à T4 ; chaque page montre cette piste."
+  },
+  {
+   "commande": "Touches",
+   "role": "Jouent la piste choisie. Pour les gestes à touches blanches, voir ci-dessous."
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "Avec FX maintenu : FREEZE (Fa3), REV THROW (Sol3), ECHO THROW (La3), TAPE STOP (Si3), REVERSE (Do4), FILTER DOWN (Ré4), FILTER UP (Mi4), STUTTER (Fa4). Avec SEQ maintenu : CLEAR, RANDOM, SHIFT gauche, SHIFT droite, COPY, PASTE, DOUBLE, MUTATE (même ordre, de Fa3 à Fa4). Avec SAVE maintenu : Fa3 à Si3 rappellent A à D, Do4 à Fa4 enregistrent A à D. Avec GLO maintenu : Fa3 à Si3 coupent T1 à T4, Do4 à Fa4 isolent T1 à T4."
+  }
  ],
  "gestes": [
   "Un bouton : un appui ouvre sa première page, un nouvel appui la suivante.",
@@ -59,11 +119,14 @@
   "La sauvegarde est automatique : séquenceur arrêté et sans geste pendant 2,5 secondes. Rien à faire avant d'éteindre.",
   "Six voix pour les quatre pistes : une note de plus prend la plus ancienne.",
   "L'écriture en mémoire (sons, échantillons) n'a lieu que séquenceur arrêté et son éteint.",
-  "SYSTEM : COLOUR, MIDI CHANNEL, TUNE, SCREEN OFF. SYSTEM 2 : MIDI LEARN, SEQ MIDI OUT, SAMPLES."
+  "SYSTEM : COLOUR, MIDI CHANNEL, TUNE, SCREEN OFF. SYSTEM 2 : MIDI LEARN, SEQ MIDI OUT, SAMPLES.",
+  "Depuis la 3.0, DRIVE est un effet d'envoi comme GRAIN, DELAY et SPACE : les projets de la 2.0 se chargent mais DRIVE y sonne autrement.",
+  "SYSTEM 3 : THEME (EYE, BRUTAL, MINIMAL), LATCH, VELOCITY. SCALE MODE MIX ou SOLO : en SOLO, chaque piste a sa tonique et sa gamme.",
+  "Une FM-1 récente (puce UC25HQ80) est prise en charge ; sur une FM-1 récente qui tourne sous GR!MM 1.0 à 2.0.2, l'installation normale ne marche pas : voir la section d'installation du manuel."
  ],
  "source": {
-  "url": "https://github.com/GRiMMBIENT/grimm/blob/815ca6be81d973445851238dbaf12b4536d1e6d8/MANUAL.md",
-  "commit": "815ca6be81d973445851238dbaf12b4536d1e6d8"
+  "url": "https://github.com/GRiMMBIENT/grimm/blob/2f516c3de64ca6fe433d2b8d9a37134f9489e8a1/MANUAL.md",
+  "commit": "2f516c3de64ca6fe433d2b8d9a37134f9489e8a1"
  },
  "d_apres_le_code": false
 }

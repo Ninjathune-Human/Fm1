@@ -1,6 +1,6 @@
 {
  "id": "ravel",
- "resume": "Groovebox de huit pistes pour la conception sonore : FM, modélisation physique, percussions modélisées, WAVE, un synthé à tables d'ondes d'après les PPG et Waldorf, et WEFT, un patcheur modulaire qui relie les sons et leurs modulations.",
+ "resume": "Groovebox de huit pistes pour la conception sonore : quinze moteurs de synthé (VA, CZ, PIANO, PHYS, FORMANT, WAVE, GUITAR, HARMONIC…), percussions modélisées, WAVE, un synthé à tables d'ondes d'après les PPG et Waldorf, et WEFT, un patcheur modulaire qui relie les sons et leurs modulations. Les pistes jouent en pas, en graphe ou en CHANCE.",
  "commandes": [
   {
    "commande": "OCT-",
@@ -28,11 +28,11 @@
   },
   {
    "commande": "EDIT",
-   "role": "Le son de la piste : moteur, hauteur, filtre, mix, envois."
+   "role": "Le son de la piste : moteur, hauteur, filtre, mix, envois. Sur WEFT, maintenu en tournant TYPE (KNOB 2) : choisit un bloc dans une liste."
   },
   {
    "commande": "GLO",
-   "role": "Morceau : mixeurs, scènes, arrangement, horloge. Maintenu + touches blanches 1 à 8 / 9 à 16 : mute / solo ; + touche noire 1 : tempo par tapotement."
+   "role": "Morceau : mixeurs, scènes, arrangement, horloge. Maintenu + touches blanches 1 à 8 / 9 à 16 : mute / solo ; + touche noire 1 : tempo par tapotement. PANEL : START WITH LAST (rouvre le dernier projet à l'allumage) ou BLANK."
   },
   {
    "commande": "HOME",
@@ -48,7 +48,7 @@
   },
   {
    "commande": "SEQ",
-   "role": "Pas, tempo, graphe. Maintenu : les touches blanches deviennent les pas, depuis n'importe quelle page."
+   "role": "Pas, tempo, graphe. Maintenu : les touches blanches deviennent les pas, depuis n'importe quelle page. Sur la page STEPS, un appui bascule en vue ANALOG (16 pas, potards de hauteur et de porte)."
   },
   {
    "commande": "PLAY",
@@ -56,7 +56,7 @@
   },
   {
    "commande": "REC",
-   "role": "Arme l'enregistrement sur la piste courante ; puis PLAY. Les notes jouées et les potards tournés s'écrivent dans les pas."
+   "role": "Arme l'enregistrement sur la piste courante ; puis PLAY. Les notes jouées et les potards tournés s'écrivent dans les pas. Sur une page CHANCE : verrouille la phrase. Maintenu : REC + SEQ laisse les touches jouer sans enregistrer, REC + SAVE (TAKE) garde ce que vous venez de jouer, REC + OCT-/OCT+ en CHANCE : nouvelle phrase, mutation."
   },
   {
    "commande": "MASTER",
@@ -83,14 +83,25 @@
   "Un appui court sur un bouton de section ouvre sa page ; le maintenir en utilisant touches et potards en fait une couche (SEQ maintenu : pas ; LFO maintenu : macros ; FX maintenu : punch-ins), et relâcher ne change pas la page.",
   "Enregistrer : toucher REC, puis PLAY ; sur les pages SEQ les touches jouent alors des notes, SEQ maintenu les remet en pas."
  ],
- "modes": [],
+ "modes": [
+  {
+   "nom": "CHANCE",
+   "texte": "SEQ > TRACK > MODE : la piste invente sa mélodie en jouant, dans la tonalité du morceau (d'après Marbles de Mutable Instruments). DENS donne le nombre de notes, RANGE l'étendue, DRIFT et MEMORY la part de changement. Les pages CHANCE remplacent les pages de pas."
+  },
+  {
+   "nom": "CHAIN (kit)",
+   "texte": "Le MODE d'un kit : les percussions se déclenchent entre elles. Chaque voie a trois liens vers d'autres voies (ou elle-même), chacun avec sa probabilité : une grosse caisse qui lance les charleys 85 % du temps, une caisse claire qui roule parfois."
+  }
+ ],
  "a_savoir": [
   "Le moteur WAVE balaye ses tables d'ondes avec le caractère des PPG et du Microwave ; il ne contient aucune ROM d'origine PPG ou Waldorf.",
-  "La version 1.27.0 ajoute des blocs WEFT ; un patch complexe demande plus au processeur."
+  "WEFT compte trente-six patches d'usine, et un patch complexe demande plus au processeur.",
+  "LFO > MATRIX peut moduler LENGTH, HITS et ROTATE d'une piste, et les réglages de CHANCE, sans réécrire les pas.",
+  "Après un plantage, la FM-1 démarre à vide pour pouvoir toujours démarrer. Avant d'installer un autre firmware, revenez au firmware d'origine depuis la page d'installation."
  ],
  "source": {
-  "url": "https://github.com/De-Pattern/Ravel_FM1/blob/407276ca17e8b2941967d21981542f4001f9d32a/README.md",
-  "commit": "407276ca17e8b2941967d21981542f4001f9d32a"
+  "url": "https://github.com/De-Pattern/Ravel_FM1/blob/a04f2362be745d032782fd1d580336abff3e9d62/README.md",
+  "commit": "a04f2362be745d032782fd1d580336abff3e9d62"
  },
  "d_apres_le_code": false
 }

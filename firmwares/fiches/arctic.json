@@ -1,22 +1,46 @@
 {
  "id": "arctic",
- "resume": "Firmware de drones sombres basé sur GR!MM : quatre pistes, un séquenceur de 64 pas, des accords et un arpégiateur, avec la source Holvut (boucle de rétroaction qui hurle) et une page DRONE qui évolue seule.",
+ "resume": "Arctic Scream p0larpatch : firmware de drones sombres basé sur GR!MM, avec quatre pistes, six voix partagées, un séquenceur de 64 pas, des accords et un arpégiateur. Sa source Holvut est une boucle de rétroaction qui hurle ; la page DRONE fait évoluer un son tenu, seule et jamais deux fois pareil.",
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave plus bas. Dans les menus de sauvegarde, revient en arrière."
+   "role": "Octave plus bas. Dans les menus de sauvegarde, revient en arrière. Avec EDIT maintenu : annule."
   },
   {
    "commande": "OCT+",
-   "role": "Octave plus haut. Dans les menus de sauvegarde, confirme."
+   "role": "Octave plus haut. Dans les menus de sauvegarde, confirme. Avec EDIT maintenu : rétablit ; avec SEL maintenu : LATCH de la piste, activé ou coupé."
+  },
+  {
+   "commande": "FX",
+   "role": "Enchaîne TAPE, GRAIN, DELAY, SPACE, MASTER, DRIVE, AIR. Maintenu : PERFORM, des effets de jeu sur les touches (FREEZE à STUTTER) ; les touches noires lancent GENERATE."
   },
   {
    "commande": "SEL",
    "role": "Ouvre SCALE puis CHORD ; maintenu puis relâché, active ou coupe le mode accord de la piste."
   },
   {
+   "commande": "ENV",
+   "role": "Enveloppe de la piste."
+  },
+  {
    "commande": "LFO",
    "role": "Ouvre les pages LFO ; appuyé deux fois, ouvre DRONE (BORGA, STOARBMA, GOHCCAT)."
+  },
+  {
+   "commande": "EDIT",
+   "role": "Page SOUND (les quatre réglages de la source), puis SOURCE ; selon la source, des pages en plus (FM, LOOP). Maintenu avec OCT-/OCT+ : annule / rétablit."
+  },
+  {
+   "commande": "GLO",
+   "role": "Page SONG : une chaîne de 16 pas, chacun un emplacement et ses répétitions. Maintenu : touches 1 à 4 coupent T1 à T4, touches 5 à 8 les mettent en solo ; les autres touches lancent des sons uniques."
+  },
+  {
+   "commande": "HOME",
+   "role": "Accueil : l'onde de chaque piste, le son et le tempo. Maintenu : SYSTEM, puis SYSTEM 2 à 4 et NETWORK en appuyant encore."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Pages de sauvegarde (PROJECTS, SOUNDS). Maintenu avec les touches 1 à 4 : rappelle les emplacements A à D ; avec 5 à 8 : les sauve."
   },
   {
    "commande": "ARP",
@@ -24,7 +48,7 @@
   },
   {
    "commande": "SEQ",
-   "role": "Ouvre la grille de 64 pas puis les réglages du pattern ; SELECT déplace le curseur."
+   "role": "Ouvre la grille de 64 pas puis les réglages du pattern ; SELECT déplace le curseur. Maintenu, les touches blanches 1 à 8 sont les outils de pas."
   },
   {
    "commande": "PLAY",
@@ -32,7 +56,7 @@
   },
   {
    "commande": "REC",
-   "role": "À l'arrêt, chaque touche écrit sa note dans le pas choisi ; en lecture, ce que vous jouez tombe sur le pas le plus proche."
+   "role": "À l'arrêt, chaque touche écrit sa note dans le pas choisi ; en lecture, ce que vous jouez tombe sur le pas le plus proche. Maintenu en tournant un bouton : MOTION, le geste est enregistré puis bouclé ; maintenu une seconde seul : efface le pattern de la piste."
   },
   {
    "commande": "MASTER",
@@ -44,7 +68,7 @@
   },
   {
    "commande": "PRESETS",
-   "role": "Charge le son suivant ou précédent dans la piste choisie ; sur le séquenceur, règle le tempo."
+   "role": "Charge le son suivant ou précédent dans la piste choisie, les 38 sons d'usine par catégorie puis les vôtres ; sur le séquenceur, règle le tempo."
   },
   {
    "commande": "ALGORITHM",
@@ -57,8 +81,10 @@
  ],
  "gestes": [
   "Appuyer deux fois sur LFO : page DRONE.",
-  "SEL maintenu : mode accord.",
-  "ARP maintenu : arpégiateur."
+  "SEL maintenu puis relâché : mode accord.",
+  "ARP maintenu : arpégiateur.",
+  "SEL maintenu en tournant un bouton du séquenceur : verrouille la valeur sur le pas.",
+  "EDIT maintenu + OCT- : annule, même toute une exploration de sons avec PRESETS."
  ],
  "modes": [
   {
@@ -68,11 +94,14 @@
  ],
  "a_savoir": [
   "Aucun échantillon n'est fourni : les quatre emplacements sont à remplir depuis l'éditeur.",
-  "Les sauvegardes sont séparées de celles de GR!MM : on repart de projets vides."
+  "Les sauvegardes sont séparées de celles de GR!MM : on repart de projets vides.",
+  "Le travail se sauve tout seul quand le séquenceur est arrêté et que tout est silencieux ; un drone tenu retarde la sauvegarde, et l'en-tête dit SAVES WHEN SILENT.",
+  "Quand la FM-1 est très sollicitée, une nouvelle note prend la place de la plus faible en train de s'éteindre ; en dernier recours, une note est lâchée (CPU FULL: NOTE DROPPED).",
+  "Le clavier démarre à Fa 2 : tout est une octave plus bas, pour les drones."
  ],
  "source": {
-  "url": "https://github.com/PolarPatch/Arctic-scream-FM-1/blob/7b5b8b261bf8ea4d5d64485c082636c5b1579854/MANUAL.md",
-  "commit": "7b5b8b261bf8ea4d5d64485c082636c5b1579854"
+  "url": "https://github.com/PolarPatch/Arctic-scream-FM-1/blob/23af2a6e154821e72e135ed5fffb7233a6e1b23c/MANUAL.md",
+  "commit": "23af2a6e154821e72e135ed5fffb7233a6e1b23c"
  },
  "d_apres_le_code": false
 }

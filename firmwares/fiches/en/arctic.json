@@ -1,22 +1,46 @@
 {
  "id": "arctic",
- "resume": "Dark drone firmware based on GR!MM: four tracks, a 64-step sequencer, chords and an arpeggiator, with the Holvut source (a screaming feedback loop) and a DRONE page that evolves on its own.",
+ "resume": "Arctic Scream p0larpatch: a dark-drone firmware based on GR!MM, with four tracks sharing six voices, a 64-step sequencer, chords and an arpeggiator. Its Holvut source is a howling feedback loop; the DRONE page makes a held sound move by itself, never the same way twice.",
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave down. In the save menus, steps back."
+   "role": "Octave down. In save menus, back. With EDIT held: undo."
   },
   {
    "commande": "OCT+",
-   "role": "Octave up. In the save menus, confirms."
+   "role": "Octave up. In save menus, confirm. With EDIT held: redo; with SEL held: the track's LATCH on or off."
+  },
+  {
+   "commande": "FX",
+   "role": "Steps through TAPE, GRAIN, DELAY, SPACE, MASTER, DRIVE, AIR. Held: PERFORM, play effects on the keys (FREEZE to STUTTER); the black keys start GENERATE."
   },
   {
    "commande": "SEL",
    "role": "Opens SCALE then CHORD; held then released, turns the track's chord mode on or off."
   },
   {
+   "commande": "ENV",
+   "role": "The track's envelope."
+  },
+  {
    "commande": "LFO",
    "role": "Opens the LFO pages; pressed twice, opens DRONE (BORGA, STOARBMA, GOHCCAT)."
+  },
+  {
+   "commande": "EDIT",
+   "role": "SOUND page (the source's four knobs), then SOURCE; depending on the source, extra pages (FM, LOOP). Held with OCT-/OCT+: undo / redo."
+  },
+  {
+   "commande": "GLO",
+   "role": "SONG page: a chain of 16 steps, each a slot and its repeats. Held: keys 1 to 4 mute T1 to T4, keys 5 to 8 solo them; the other keys play one-shots."
+  },
+  {
+   "commande": "HOME",
+   "role": "Home: each track's wave, its sound and the tempo. Held: SYSTEM, then SYSTEM 2 to 4 and NETWORK by pressing again."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Save pages (PROJECTS, SOUNDS). Held with keys 1 to 4: recalls slots A to D; with 5 to 8: saves them."
   },
   {
    "commande": "ARP",
@@ -24,7 +48,7 @@
   },
   {
    "commande": "SEQ",
-   "role": "Opens the 64-step grid then the pattern settings; SELECT moves the cursor."
+   "role": "Opens the 64-step grid then the pattern settings; SELECT moves the cursor. Held, white keys 1 to 8 are the step tools."
   },
   {
    "commande": "PLAY",
@@ -32,7 +56,7 @@
   },
   {
    "commande": "REC",
-   "role": "When stopped, each key writes its note into the selected step; during playback, what you play lands on the nearest step."
+   "role": "Stopped, each key writes its note on the chosen step; playing, what you play lands on the nearest step. Held while turning a knob: MOTION, the move is recorded then looped; held alone for a second: clears the track's pattern."
   },
   {
    "commande": "MASTER",
@@ -44,7 +68,7 @@
   },
   {
    "commande": "PRESETS",
-   "role": "Loads the next or previous sound in the selected track; on the sequencer, sets the tempo."
+   "role": "Loads the next or previous sound into the chosen track, the 38 factory sounds by category then your own; on the sequencer, sets the tempo."
   },
   {
    "commande": "ALGORITHM",
@@ -57,8 +81,10 @@
  ],
  "gestes": [
   "Press LFO twice: DRONE page.",
-  "SEL held: chord mode.",
-  "ARP held: arpeggiator."
+  "SEL held then released: chord mode.",
+  "ARP held: arpeggiator.",
+  "SEL held while turning a sequencer knob: locks that value to the step.",
+  "EDIT held + OCT-: undo, even a whole browse through sounds with PRESETS."
  ],
  "modes": [
   {
@@ -68,11 +94,14 @@
  ],
  "a_savoir": [
   "No samples are supplied: the four slots are to be filled from the editor.",
-  "Saves are separate from those of GR!MM: you start again with empty projects."
+  "Saves are separate from those of GR!MM: you start again with empty projects.",
+  "Your work saves itself when the sequencer is stopped and everything is silent; a held drone delays the save, and the header says SAVES WHEN SILENT.",
+  "When the FM-1 is working hard, a new note takes over the quietest fading one; as a last resort a note is dropped (CPU FULL: NOTE DROPPED).",
+  "The keyboard starts at F2: everything sits an octave down, for drones."
  ],
  "source": {
-  "url": "https://github.com/PolarPatch/Arctic-scream-FM-1/blob/7b5b8b261bf8ea4d5d64485c082636c5b1579854/MANUAL.md",
-  "commit": "7b5b8b261bf8ea4d5d64485c082636c5b1579854"
+  "url": "https://github.com/PolarPatch/Arctic-scream-FM-1/blob/23af2a6e154821e72e135ed5fffb7233a6e1b23c/MANUAL.md",
+  "commit": "23af2a6e154821e72e135ed5fffb7233a6e1b23c"
  },
  "d_apres_le_code": false
 }

@@ -63,8 +63,8 @@
   "Une seule voix : la touche tenue la plus récente sonne ; relâchée, la précédente reprend, et passer de l'une à l'autre glisse (GLIDE)."
  ],
  "source": {
-  "url": "https://github.com/charlesvestal/fm1-monk/blob/7f4de9c94ee4cffc5671babd01adefd1c62ed1a2/docs/MANUAL.md",
-  "commit": "7f4de9c94ee4cffc5671babd01adefd1c62ed1a2"
+  "url": "https://github.com/charlesvestal/fm1-monk/blob/dfb4daa089da741fdf8d226594493e9d6d691ad6/docs/MANUAL.md",
+  "commit": "dfb4daa089da741fdf8d226594493e9d6d691ad6"
  },
  "d_apres_le_code": false
 }

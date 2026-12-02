@@ -2,24 +2,78 @@
  "id": "amb",
  "resume": "AMB-1 est une machine ambient générative inspirée de Brian Eno : elle joue seule dès l'allumage (voix, cloches sur boucles de longueurs inégales, basse, pulsation) à travers écho à bande et réverbération. On ne la joue pas, on la soigne : on choisit une pièce et une gamme, on retire ou on remet des notes.",
  "commandes": [
-  { "commande": "OCT-", "role": "Octave des cloches, de deux en dessous à deux au-dessus, depuis n'importe quelle page." },
-  { "commande": "OCT+", "role": "Octave des cloches, de deux en dessous à deux au-dessus, depuis n'importe quelle page." },
-  { "commande": "FX", "role": "Page Space : écho et réverbération." },
-  { "commande": "ENV", "role": "Page Pad : les quatre voix qui respirent." },
-  { "commande": "LFO", "role": "Page Bass : la basse." },
-  { "commande": "EDIT", "role": "Passe à l'accord suivant, au début de la mesure suivante." },
-  { "commande": "GLO", "role": "Page Setup." },
-  { "commande": "HOME", "role": "Page Garden, le jardin entier. Maintenu avec SELECT, règle le tempo depuis n'importe quelle page." },
-  { "commande": "SAVE", "role": "Enregistre les huit pièces ; maintenu 1,5 s, remet la pièce à sa recette." },
-  { "commande": "ARP", "role": "Page Bells : les cloches." },
-  { "commande": "SEQ", "role": "Page Pulse : la pulsation." },
-  { "commande": "PLAY", "role": "Pousse ou repose : le jardin cesse de croître et les sons s'effacent lentement ; une nouvelle pression le relance." },
-  { "commande": "REC", "role": "Gèle l'accord : il tient et la réverbération sonne sans fin ; une nouvelle pression relâche." },
-  { "commande": "MASTER", "role": "Volume." },
-  { "commande": "SELECT", "role": "Page précédente ou suivante." },
-  { "commande": "PRESETS", "role": "Choisit la pièce, parmi huit." },
-  { "commande": "ALGORITHM", "role": "Choisit le mode (Ionien, Dorien, Phrygien, Lydien, Mixolydien, Éolien, pentatoniques majeure et mineure) et charge sa gamme." },
-  { "commande": "Touches", "role": "La gamme : chaque touche ajoute sa note ou la retire (la fondamentale reste, trois notes minimum). Les touches allumées sont les notes de la gamme." }
+  {
+   "commande": "OCT-",
+   "role": "Octave des cloches, de deux en dessous à deux au-dessus, depuis n'importe quelle page."
+  },
+  {
+   "commande": "OCT+",
+   "role": "Octave des cloches, de deux en dessous à deux au-dessus, depuis n'importe quelle page."
+  },
+  {
+   "commande": "FX",
+   "role": "Page Space : écho et réverbération."
+  },
+  {
+   "commande": "ENV",
+   "role": "Page Pad : les quatre voix qui respirent."
+  },
+  {
+   "commande": "LFO",
+   "role": "Page Bass : la basse."
+  },
+  {
+   "commande": "EDIT",
+   "role": "Passe à l'accord suivant, au début de la mesure suivante, ou tout de suite si le jardin se repose."
+  },
+  {
+   "commande": "GLO",
+   "role": "Page Setup."
+  },
+  {
+   "commande": "HOME",
+   "role": "Page Garden, le jardin entier. Maintenu avec SELECT, règle le tempo depuis n'importe quelle page."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Enregistre les huit pièces tout de suite ; maintenu 1,5 s, remet la pièce à sa recette (pas enregistré avant la sauvegarde suivante)."
+  },
+  {
+   "commande": "ARP",
+   "role": "Page Bells : les cloches."
+  },
+  {
+   "commande": "SEQ",
+   "role": "Page Pulse : la pulsation."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Pousse ou repose le jardin : il cesse de croître, les sons s'effacent lentement et la réverbération s'éteint ; une nouvelle pression le relance. Vert tant qu'il pousse."
+  },
+  {
+   "commande": "REC",
+   "role": "Gèle l'accord : il tient et la réverbération sonne sans fin ; une nouvelle pression relâche."
+  },
+  {
+   "commande": "MASTER",
+   "role": "Volume."
+  },
+  {
+   "commande": "SELECT",
+   "role": "Page précédente ou suivante."
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Choisit la pièce, parmi huit."
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "Choisit le mode (Ionien, Dorien, Phrygien, Lydien, Mixolydien, Éolien, pentatoniques majeure et mineure) et charge sa gamme."
+  },
+  {
+   "commande": "Touches",
+   "role": "La gamme : chaque touche ajoute sa note ou la retire (la fondamentale reste, trois notes minimum). Les touches allumées sont les notes de la gamme."
+  }
  ],
  "gestes": [
   "HOME maintenu + SELECT : règle le tempo.",
@@ -27,11 +81,13 @@
  ],
  "modes": [],
  "a_savoir": [
-  "KNOB 1 à 4 règlent les quatre valeurs de la page ; le niveau d'une couche est toujours sur KNOB 1."
+  "KNOB 1 à 4 règlent les quatre valeurs de la page ; le niveau d'une couche est toujours sur KNOB 1.",
+  "Il se sauve tout seul quelques secondes après un changement, mais seulement quand le jardin se repose ; un point en haut de l'écran signale ce qui n'est pas encore sauvé.",
+  "MIDI entre par l'USB et la prise TRS : une note sur le canal 1 ajoute ou retire sa note de la gamme, l'horloge MIDI est suivie (EXT à l'écran). La sortie MIDI est active par défaut (pad canal 1, cloches 2, basse 3, pulsation 10)."
  ],
  "source": {
-  "url": "https://github.com/charlesvestal/fm1-amb/blob/7c538516d6c52216ff4c8a4881cf2f0dcb07c44b/docs/MANUAL.md",
-  "commit": "7c538516d6c52216ff4c8a4881cf2f0dcb07c44b"
+  "url": "https://github.com/charlesvestal/fm1-amb/blob/b552bd0b62843894b737e43c90c63b323fb409ca/docs/MANUAL.md",
+  "commit": "b552bd0b62843894b737e43c90c63b323fb409ca"
  },
  "d_apres_le_code": false
 }

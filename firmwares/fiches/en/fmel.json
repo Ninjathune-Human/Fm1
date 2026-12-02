@@ -1,6 +1,6 @@
 {
  "id": "fmel",
- "resume": "Tape keyboard in the style of the Mellotron M400: each key has its own tape that runs while you press and that a spring returns on release. It plays real Mellotron tapes (flute, choir, cello, vibraphone) and a piano, with old-tape lo-fi effects. Two sounds can be blended.",
+ "resume": "A tape keyboard in the style of the Mellotron M400: every key has its tape that runs past when you press and that a spring pulls back when you let go. It plays real Mellotron tapes (flute, choir, cello, vibraphone), a saxophone and a piano, with lo-fi old-tape effects; two sounds can be blended.",
  "commandes": [
   {
    "commande": "OCT-",
@@ -24,11 +24,11 @@
   },
   {
    "commande": "LFO",
-   "role": "LOFI page (TAPE and WEAR: tape wear). Held 0.6 s, switches lo-fi in or out of the circuit."
+   "role": "LOFI page (TAPE: wow, flutter, drive, hiss; WEAR: the tape's wear). Held 0.6 s, puts the lo-fi in or out of the circuit."
   },
   {
    "commande": "EDIT",
-   "role": "Speaker equalizer page. Held 0.6 s, sets it flat (FLAT), and again to restore it."
+   "role": "The speaker's equaliser page, with the screen's look (old tape or clean) and its colour; held 0.6 s, sets it flat (FLAT), and again to restore it."
   },
   {
    "commande": "GLO",
@@ -56,7 +56,7 @@
   },
   {
    "commande": "REC",
-   "role": "Records into the sequencer. When stopped, step recording."
+   "role": "Records into the sequencer. When stopped, step recording. Held 1 s: clears the pattern."
   },
   {
    "commande": "SELECT",
@@ -64,7 +64,7 @@
   },
   {
    "commande": "PRESETS",
-   "role": "Chooses the sound: A FLUTE, B CHOIR, C CELLO, D VIBES, E PIANO."
+   "role": "Chooses the sound: A FLUTE, B CHOIR, C CELLO, D VIBES, E SAX, F PIANO."
   },
   {
    "commande": "ALGORITHM",
@@ -72,17 +72,19 @@
   }
  ],
  "gestes": [
-  "LFO, FX, EDIT or ENV held 0.6 s: the button's alternate action.",
-  "SEL held 1 s in step recording: clears the pattern."
+  "LFO, FX, EDIT or ENV held 0.6 s: the button's alternative action.",
+  "REC held 1 s: clears the pattern."
  ],
  "modes": [],
  "a_savoir": [
   "The Mellotron tapes are those by Bernie Kornowicz (Taijiguy), free to use but not for commercial software.",
-  "The piano is not a Mellotron tape."
+  "The piano is not a Mellotron tape.",
+  "The mod wheel sets the vibrato's depth and pitch bend the motor's speed (± 2 semitones); USB-MIDI takes notes on any channel and the sustain pedal.",
+  "On the SMK-37 board (37 velocity keys, pads, faders), a VELOCITY setting says how much how hard you play changes the level."
  ],
  "source": {
-  "url": "https://github.com/AntonioAltea/fmel-1/blob/2d69b3892a2eac2ed6f4eef1d82cf5d6de9c87a8/firmware/src/mel.c",
-  "commit": "2d69b3892a2eac2ed6f4eef1d82cf5d6de9c87a8"
+  "url": "https://github.com/AntonioAltea/fmel-1/blob/cb21b680568a1239c0705c5e6b33730241c50d97/firmware/src/mel.c",
+  "commit": "cb21b680568a1239c0705c5e6b33730241c50d97"
  },
  "d_apres_le_code": true
 }

@@ -1,10 +1,10 @@
 {
  "id": "mope1",
- "resume": "Synthé à tables d'ondes et boîte à rythmes triste : pas de menus ni de chiffres, un blob qui est le son et change quand on tourne les potentiomètres. 8 tables d'ondes, 6 voix, 21 presets et 13 styles de batterie.",
+ "resume": "Synthé à tables d'ondes triste avec un groupe de fond façon clavier-jouet qui ne joue que des rythmes déprimants : pas de menus ni de chiffres, un blob qui est le son et change quand on tourne les potentiomètres. 16 tables d'ondes, 6 voix, 65 presets et 13 styles de batterie. Statut bêta.",
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave plus bas ; en SEQ, va à une autre mesure."
+   "role": "Octave plus bas (27 touches, de Fa 3 à Sol 5) ; en SEQ, va à une autre mesure."
   },
   {
    "commande": "OCT+",
@@ -12,35 +12,35 @@
   },
   {
    "commande": "FX",
-   "role": "Page Tears : chorus, delay, temps, feedback."
+   "role": "Page Punch. Maintenu (ou appuyé deux fois pour garder) : les touches noires lancent des punchs tant qu'elles sont tenues ; deux potards règlent le dernier punch."
   },
   {
    "commande": "SEL",
-   "role": "Page Walls : reverb, taille, fry, tape."
+   "role": "Page Walls (reverb, taille, ton, pluie) ; à chaque appui : Tears (delay), Copies (chorus), Dust (tape, crépitement), Swirl (phaser), Burn (fuzz), Mumble (filtre qui bouge)."
   },
   {
    "commande": "ENV",
-   "role": "Page Mouth : attaque, decay, sustain, release."
+   "role": "Page Mouth : attaque, decay, sustain, release ; encore, Sigh, une seconde enveloppe qui balaie la table et ouvre le filtre."
   },
   {
    "commande": "LFO",
-   "role": "Page Vibe : vitesse, profondeur, forme, destination."
+   "role": "Page Vibe : vitesse, profondeur, forme, destination ; encore, Tremble, un second LFO."
   },
   {
    "commande": "EDIT",
-   "role": "Page Eyes : cutoff, résonance, quantité d'enveloppe, decay de modulation."
+   "role": "Page Eyes : cutoff, résonance, type de filtre (passe-bas, passe-bande, passe-haut, notch, peigne, voyelle), drive."
   },
   {
    "commande": "GLO",
-   "role": "Page Mixer (voix, batterie, basse, gunk) ; une seconde fois, Setup."
+   "role": "Page Mixer (tempo, voix, batterie, basse) ; une seconde fois, Setup (voix, glide, MIDI, aftertouch, accordage…)."
   },
   {
    "commande": "HOME",
-   "role": "Revient à la page Body (table, position, detune, sub)."
+   "role": "Page Macros (Eyes, Bite, Nerves, Room) ; encore, Body (table, position, detune, sub), puis Shadow (une seconde table). Sur le Tape deck ou le Mixer, tapoter HOME règle le tempo."
   },
   {
    "commande": "SAVE",
-   "role": "Sauvegarde ; maintenu 1,5 s puis SAVE encore : remise à zéro."
+   "role": "Ouvre SAVE AS : garde le son comme preset à vous (seize places). Le reste se sauve seul au calme ; maintenu 1,5 s puis SAVE encore : remise à zéro."
   },
   {
    "commande": "ARP",
@@ -48,7 +48,7 @@
   },
   {
    "commande": "SEQ",
-   "role": "Boucle en piano roll ; une seconde fois, le Tape deck. Les 16 touches blanches sont alors les pas d'une mesure."
+   "role": "Boucle en piano roll ; une seconde fois, le Tape deck (style, tempo, swing, Human). Les 16 touches blanches sont les pas d'une mesure ; les quatre premières noires choisissent un des quatre patterns, les trois suivantes coupent batterie, basse et boucle."
   },
   {
    "commande": "PLAY",
@@ -64,7 +64,7 @@
   },
   {
    "commande": "PRESETS",
-   "role": "Charge un son complet parmi huit ; sa carte s'ouvre dans le tiroir."
+   "role": "Charge un son complet parmi 65, en sept familles ; sa carte s'ouvre dans le tiroir."
   },
   {
    "commande": "ALGORITHM",
@@ -87,11 +87,13 @@
   }
  ],
  "a_savoir": [
-  "MOPE-1 range son son et sa boucle dans le même emplacement de flash que FiMba-1 et FoMni : il ne lit pas leurs projets et les écrase en sauvegardant."
+  "MOPE-1 range son son et sa boucle dans le même emplacement de flash que FiMba-1 et FoMni : il ne lit pas leurs projets et les écrase en sauvegardant.",
+  "La basse automatique joue toujours en mineur naturel : sur un accord majeur, elle joue le relatif mineur.",
+  "MIDI entre par l'USB et la prise TRS (notes, vélocité, pitch bend, quelques CC, aftertouch) ; la sortie MIDI est réglable (Off, Keys, Notes, All avec batterie sur le canal 10)."
  ],
  "source": {
-  "url": "https://github.com/slothpallas/mope-1/blob/59be1e7a5d01b94ba039f4c1c50d32cb734fc1c1/README.md",
-  "commit": "59be1e7a5d01b94ba039f4c1c50d32cb734fc1c1"
+  "url": "https://github.com/slothpallas/mope-1/blob/36b0d9fa3e77fd10207988e587b1cddbb0549936/README.md",
+  "commit": "36b0d9fa3e77fd10207988e587b1cddbb0549936"
  },
  "d_apres_le_code": false
 }

@@ -1,10 +1,18 @@
 {
  "id": "felucca8",
- "resume": "Felucca 1.6.1 avec huit séquences par piste, entre lesquelles on bascule ou que l'on enchaîne ; les échantillons utilisateur sont retirés pour faire de la place. Le mode GEN de l'arpégiateur joue de la musique générative, et la page SCL > CHORD ajoute des accords à gratter ou à façonner avec les touches noires.",
+ "resume": "Argo (ex Felucca 8 Patterns) : le Felucca 1.6.1 avec huit séquences par piste, entre lesquelles on bascule ou que l'on enchaîne, un changement de son par pas, un arpégiateur génératif, des accords à jouer et de nouveaux moteurs (LEAD, SH-DRUM, SWARM, FM-TONE, WAVETONE, DRUM-X). Les échantillons sont retirés pour faire de la place.",
  "commandes": [
   {
    "commande": "OCT+",
    "role": "Sur SAVE > CHORDS, enregistre dans le pack utilisateur choisi ce que font les touches noires."
+  },
+  {
+   "commande": "FX",
+   "role": "Le SLICER a un motif USER (PAT 17) : sur la page SLICER 2, les touches blanches en basculent les 16 pas. En mode live, la touche 15 active le looper DJFX, qui boucle ou accélère et ralentit la boucle en direct. Les effets d'insert gagnent GRAIN, COMB et TAPE."
+  },
+  {
+   "commande": "EDIT",
+   "role": "Dans le séquenceur, supprime un pas ; un rappel s'affiche à l'ouverture du séquenceur."
   },
   {
    "commande": "SAVE",
@@ -36,15 +44,26 @@
   {
    "nom": "SCL > CHORD : STR3, STR7, PLAY",
    "texte": "Avec STR3 ou STR7, les touches noires choisissent l'accord sans sonner et les touches blanches sont ses cordes à gratter. Avec PLAY, chaque touche blanche joue un accord que les touches noires tenues façonnent."
+  },
+  {
+   "nom": "Changement de son par pas",
+   "texte": "Chaque pas peut changer le son de la piste, dans le même moteur, et cela varie selon la séquence : SEQ puis DETAIL 2, PRESETS parcourt les pas et KNOB 1 choisit le son. Le changement ne vaut que pour son pas, avec 64 changements au plus par séquence ; la 4e page de SEQ les liste."
+  },
+  {
+   "nom": "Moteurs",
+   "texte": "En plus d'ANALOG, FM6, PHASE, LOFI, VOCAL, TRIO, WHEEL et PHYS : SWARM, FM-TONE, WAVETONE (de Mini-Tone), DRUM-X (de Jiant), et deux moteurs propres à Argo, LEAD (deux oscillateurs, sub, FM, sync, filtres) et SH-DRUM (batterie à deux oscillateurs)."
   }
  ],
  "a_savoir": [
   "Anciennement Felucca 8 Patterns : le projet s'appelle Argo depuis le 5 novembre 2026.",
-  "Les séquences occupent la flash des emplacements d'échantillons utilisateur : cette branche n'a pas d'échantillons utilisateur."
+  "Les séquences occupent la flash des emplacements d'échantillons utilisateur : cette branche n'a pas d'échantillons utilisateur.",
+  "Il y a 48 presets utilisateur ; les 16 derniers ne peuvent pas contenir de sons FM6.",
+  "Les touches de page SELECT font défiler les pages par défaut (réglable dans le menu).",
+  "Thème saumon propre à Argo."
  ],
  "source": {
-  "url": "https://github.com/echoe/argo_fm1/blob/21fc592dab76907b6bea34d97950dfe129ad9fd8/README.md",
-  "commit": "21fc592dab76907b6bea34d97950dfe129ad9fd8"
+  "url": "https://github.com/echoe/argo_fm1/blob/c2dd688ed41e03cefbfda4b9738481bbc7d02dfa/README.md",
+  "commit": "c2dd688ed41e03cefbfda4b9738481bbc7d02dfa"
  },
  "d_apres_le_code": false
 }

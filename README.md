@@ -45,11 +45,11 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 
 | Firmware | Auteur | Licence | Source | État |
 |---|---|---|---|---|
-| Argo | echoe | GPL-3.0 | [21fc592](https://github.com/echoe/argo_fm1/tree/21fc592dab76907b6bea34d97950dfe129ad9fd8) | fonctionne, natif |
+| Argo | echoe | GPL-3.0 | [c2dd688](https://github.com/echoe/argo_fm1/tree/c2dd688ed41e03cefbfda4b9738481bbc7d02dfa) | fonctionne, natif |
 | Bigorna | Nuno Zimas | GPL-3.0 | [3d937bf](https://github.com/nzimas/bigorna/tree/3d937bf9dae6157fb6f61dc01fb52eaf46ea1df7) | vérifié |
 | Chipbox | Pasquale Barilla | GPL-3.0 | [8b3e67e](https://github.com/pbarilla/chipbox/tree/8b3e67e30443b2336c769af2481e1e997f1fa253) | fonctionne, natif |
 | DARK-1 | Polystellarflow | GPL-3.0 | [3f7cd63](https://github.com/sparky480v/Dark-1/tree/3f7cd6323a168c4880a82eacdcf453389a5347d0) | vérifié |
-| DUB-1 | sbegueria | GPL-3.0 | [e89138a](https://github.com/sbegueria/fm1-dub/tree/e89138a3de7d11f97c941ef467d166eb0763d160) | fonctionne, natif |
+| DUB-1 | sbegueria | GPL-3.0 | [05b992a](https://github.com/sbegueria/fm1-dub/tree/05b992a37f7dc7d11f49c22403966dec3ee20ba1) | fonctionne, natif |
 | Dungeon Tracker | BourbonWX | GPL-3.0-only | [4e43c2f](https://github.com/BourbonWX/Dungeon-Tracker/tree/4e43c2f34899237f685a10999b00213644aef394) | non évalué, natif |
 | ESTAMPIE | Drew Robinson | GPL-3.0 | [f336acd](https://github.com/ocean/estampie/tree/f336acd57fb14d5877ceb6e78cd7f357a79b540e) | vérifié, bêta, natif |
 | EVILGENIUS | Michael P Jones (Quixotic7) | MPL-2.0 | [4441c86](https://github.com/Quixotic7/evilgenius/tree/4441c86417db88ae6eb3d601fe149457157b0d6f) | non évalué, natif |
@@ -59,7 +59,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | FM1-GM | jartificer | GPL-3.0 | [fcc7655](https://github.com/jartificer/fm1-gm/tree/fcc7655dd0bfe5a29440f99dbcadba417cf1dbc7) | fonctionne |
 | GHOULBOX | Jason Persinger | GPL-3.0 | [9f2b9a2](https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/tree/9f2b9a22e456d7fe9552b40f7a1d0c13200913bb) | fonctionne, natif |
 | Golana DZ Edition | dzwerg | GPL-3.0 | [858e3f2](https://github.com/dzwerg/Golana-DZ/tree/858e3f2f9e018f01a1c87451c712193869f0324b) | fonctionne, bêta, natif |
-| GR!MM | GRiMMBIENT | GPL-3.0 | [b519acb](https://github.com/GRiMMBIENT/grimm/tree/b519acbee7dbdb3e0fb82b15b86a913898c6f8f5) | fonctionne, natif |
+| GR!MM | GRiMMBIENT | GPL-3.0 | [2f516c3](https://github.com/GRiMMBIENT/grimm/tree/2f516c3de64ca6fe433d2b8d9a37134f9489e8a1) | fonctionne, natif |
 | HERA | Ben Badio | GPL-3.0 | [2c99af2](https://github.com/benbadio/hera-fm1/tree/2c99af2141217e1e0083da39049ace432efa1cd1) | fonctionne, natif |
 | HYP-1 | RedtailWorks | GPL-3.0 | [824316e](https://github.com/RustyPawz/fm1-HYP1/tree/824316eed62a877cb0d9554ad0a80714830f51e4) | fonctionne, natif |
 | Jangada | zednaked | GPL-3.0 | [46e6c2c](https://github.com/zednaked/jangada/tree/46e6c2c2ed94b609918aa6f5f7381fac915ffc45) | fonctionne |
@@ -80,7 +80,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | PERF-1 | deamonSLINKY | GPL-3.0 | [81c2c4e](https://github.com/deamonSLINKY/PERF-1/tree/81c2c4e8f43bea6510204770d33413ac84262280) | vérifié, bêta, natif |
 | Pocket GammaWave | ShadowTune (GammaWave Audio) | GPL-3.0 | [8bf1a12](https://github.com/fvalente/GammaWave-FM1/tree/8bf1a12cdb7c70e86eba81e63cb374d14f9d43e2) | fonctionne, natif |
 | Polly | Charles Vestal | GPL-3.0 | [fecf93e](https://github.com/charlesvestal/fm1-polly/tree/fecf93ed5a08d294b6ee2f2bdabf37c30882930e) | fonctionne, bêta, natif |
-| Ravel | De-Pattern | GPL-3.0 | [1ee0b2a](https://github.com/De-Pattern/Ravel_FM1/tree/1ee0b2ab2535d539e120219e27ecda6cd74887e5) | vérifié, natif |
+| Ravel | De-Pattern | GPL-3.0 | [a04f236](https://github.com/De-Pattern/Ravel_FM1/tree/a04f2362be745d032782fd1d580336abff3e9d62) | vérifié, natif |
 | Skiff | illuminus5 | GPL-3.0 | [0ea3682](https://github.com/illuminus5/skiff/tree/0ea36820a548dadcb67d9ed29e03e80b32cf6034) | fonctionne, natif |
 | SLOOP | isod89 | GPL-3.0 | [bac9c05](https://github.com/isod89/sloop-fm1/tree/bac9c05ea7627449405aa10e48da21d75b6c8c56) | vérifié |
 | SLOOP 3 | isod89 | GPL-3.0 | [2228313](https://github.com/isod89/sloop3-fm1/tree/2228313f3abe0ad6c8f28ef0cd9b9d8167c01330) | non évalué, natif |
@@ -102,8 +102,8 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | Firmware | Auteur | Licence | Source | État |
 |---|---|---|---|---|
 | AISLING | CU_STE | GPL-3.0 | [4529b34](https://github.com/stephencummins/fm1-aisling/tree/4529b34e3977343ed6199171b523443f76f102a9) | vérifié |
-| AMB-1 | Charles Vestal | MPL-2.0 | [7c53851](https://github.com/charlesvestal/fm1-amb/tree/7c538516d6c52216ff4c8a4881cf2f0dcb07c44b) | fonctionne |
-| Arctic Scream | p0larpatch | GPL-3.0 | [e7d301f](https://github.com/PolarPatch/Arctic-scream-FM-1/tree/e7d301f0e0bbe8ecb918e2a6d979ef6cd2932694) | vérifié, natif |
+| AMB-1 | Charles Vestal | MPL-2.0 | [b552bd0](https://github.com/charlesvestal/fm1-amb/tree/b552bd0b62843894b737e43c90c63b323fb409ca) | fonctionne |
+| Arctic Scream | p0larpatch | GPL-3.0 | [23af2a6](https://github.com/PolarPatch/Arctic-scream-FM-1/tree/23af2a6e154821e72e135ed5fffb7233a6e1b23c) | vérifié, natif |
 | Arcturus S6 | Zeptosecond DSP | GPL-3.0 | [7b591b6](https://github.com/zeptosecond-dsp/Arcturus-S6/tree/7b591b657db87343960a73407b6e1da5f0c09bda) | vérifié |
 | ARTIHIVE | KHAV | GPL-3.0 | [ed53f4b](https://github.com/KHAVld/ARTIHIVE/tree/ed53f4b0ee3b33884c8026a64f6c9ef278a0ba6b) | vérifié |
 | AURORA | twochannels | GPL-3.0-only | [45b231a](https://github.com/twochannels/AURORA/tree/45b231a8efaa30b6c20cd8aade5c5e25bca40514) | non évalué, natif |
@@ -123,7 +123,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | FM-1 Chimera Vocal | Shan-Sherif | MPL-2.0 AND MIT | [5a9e5f7](https://github.com/shan-sherif/fm-1-chimera-vocal/tree/5a9e5f7af4ae8ce954ff39735274afe5593b7796) | non évalué, natif |
 | FM-1 SID | joakimeriksson | GPL-3.0 | [2260253](https://github.com/joakimeriksson/fm1-sid/tree/2260253df0c614e507cd7d346d9771f4d353a820) | fonctionne |
 | FM-106 | PatttF | GPL-3.0 | [b795c3d](https://github.com/PatttF/fm-106/tree/b795c3d9431c4cd552d5951f70b549eeff5c288d) | fonctionne, bêta, natif |
-| FMEL-1 | Antonio Altea | GPL-3.0 | [2d69b38](https://github.com/AntonioAltea/fmel-1/tree/2d69b3892a2eac2ed6f4eef1d82cf5d6de9c87a8) | fonctionne, natif |
+| FMEL-1 | Antonio Altea | GPL-3.0 | [cb21b68](https://github.com/AntonioAltea/fmel-1/tree/cb21b680568a1239c0705c5e6b33730241c50d97) | fonctionne, natif |
 | FMini-1 | Ruppert | GPL-3.0 | [be48549](https://github.com/ruppert/fmini-1/tree/be48549213d9177336007d2df477aeb0bbad96f6) | fonctionne, natif |
 | FRASIL | Styves Goupil | MPL-2.0 | [e7a8fb2](https://github.com/styvesgoupil/frasil/tree/e7a8fb2f5398a48992d8659cf9361878f8acb839) | fonctionne |
 | Frodhes | Leonardo Mirabal | GPL-3.0 | [279a7af](https://github.com/leonardoMirabal/frodhes/tree/279a7aff4e65fa32f188e177393a640d9f635c80) | fonctionne, bêta, natif |
@@ -135,9 +135,9 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | K-WASUB | Omnipotard (Guizmoh) | GPL-3.0 | [69d1713](https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/tree/69d17131187ea9681ab2e0fb1c96e2c02248dfe7) | vérifié |
 | Matryoshka | glvno | GPL-3.0 | [e3145af](https://github.com/glvno/matryoshka/tree/e3145af6c7327e0c988ac08b079cc319bb428bc0) | vérifié |
 | MODELAR | Hirakos | MPL-2.0 | [89475ca](https://github.com/hirakos999/MODELAR/tree/89475ca2586d6861cc35cd62ea2e1f23a574d9cc) | fonctionne, bêta |
-| MONK-1 | Charles Vestal | GPL-3.0 | [7f4de9c](https://github.com/charlesvestal/fm1-monk/tree/7f4de9c94ee4cffc5671babd01adefd1c62ed1a2) | fonctionne, bêta, natif |
+| MONK-1 | Charles Vestal | GPL-3.0 | [dfb4daa](https://github.com/charlesvestal/fm1-monk/tree/dfb4daa089da741fdf8d226594493e9d6d691ad6) | fonctionne, bêta, natif |
 | Monohull | Mark White | GPL-3.0 | [8590e27](https://github.com/markterm/monohull/tree/8590e27dc9d4e080d1d4f585036c97df44940a71) | vérifié, bêta |
-| MOPE-1 | slothpallas | GPL-3.0-only | [59be1e7](https://github.com/slothpallas/mope-1/tree/59be1e7a5d01b94ba039f4c1c50d32cb734fc1c1) | vérifié, bêta, natif |
+| MOPE-1 | slothpallas | GPL-3.0-only | [36b0d9f](https://github.com/slothpallas/mope-1/tree/36b0d9fa3e77fd10207988e587b1cddbb0549936) | vérifié, bêta, natif |
 | NACHTFAHRT | FartyPants (Cranky Man) | GPL-3.0 | [ba07283](https://github.com/fartypants/fm1-nachtfahrt/tree/ba0728378f9a9aa5ef1f69027c42d03319f7ef8e) | fonctionne |
 | Niagara Drift | evanyerburgh | GPL-3.0 | [1635475](https://github.com/evanyerburgh/niagara-drift/tree/1635475af6bf36c7b3657ffe612a966e5bf4aa84) | fonctionne, bêta, natif |
 | NOIZ DEMONS | SPIKE the Percussionist | GPL-3.0 | [4fe0f1a](https://github.com/SPIKE-the-Percussionist/noiz_demons/tree/4fe0f1afb4d97f56dfb763c176679fe6e059ecec) | fonctionne, natif |
@@ -182,7 +182,7 @@ Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, 
 | Firmware | Auteur | Licence | Source | État |
 |---|---|---|---|---|
 | Cut-A-Dor | Kid Bunka | GPL-3.0 | [d9799ab](https://github.com/kidbee85-beep/cut-a-dor-release/tree/d9799abb84fef0cc59deb05e2f6a4c41032c32f1) | fonctionne |
-| Del Rio | Jess Del Rio | MPL-2.0 | [f452e5d](https://github.com/jsopdebeeck/fm1-delrio/tree/f452e5dff61e8cb153aaf9d7f2faf96ae121f614) | fonctionne, bêta |
+| Del Rio | Jess Del Rio | MPL-2.0 | [dcfeff1](https://github.com/jsopdebeeck/fm1-delrio/tree/dcfeff1fec695ed13ff63f50863927618f867dea) | fonctionne, bêta |
 | Elixir | dmajka | GPL-3.0 | [c072bf2](https://github.com/dmajka/elixir/tree/c072bf2a3e75f73c7e4879776e463a8704251d6a) | non évalué, natif |
 | FOMAJAM | konsumer | GPL-3.0 | [ee10326](https://github.com/konsumer/fomajam/tree/ee103264944aba303fb3b478fce7b96183f566eb) | vérifié |
 | Hortator | DEADACTIVE | GPL-3.0 | [c8cca2c](https://github.com/deadactive/hortator/tree/c8cca2ce9a6a1ba5a055ef3bd4aadc9ef5237bb4) | vérifié |

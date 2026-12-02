@@ -1,22 +1,26 @@
 {
  "id": "delrio",
- "resume": "Ceremonial percussion drum machine: djembe, cajón, udu, claves, maracas and triangle, with their real strokes on the black keys and a step sequencer on the white keys. 39 rhythms, and in solo a berimbau, a tanpura and a shruti box.",
+ "resume": "A ceremony percussion rhythm box: djembe, cajon, udu, clapsticks, maracas and triangle, with their real strokes on the black keys and a step sequencer on the white keys. 32 rhythms, plus your own; apart, the capoeira bateria (three berimbaus, caxixi, pandeiro, atabaque, agogô, reco-reco), a tanpura and a shruti box.",
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Lowers the tempo by 5 BPM per press, 10 when held."
+   "role": "Lowers the tempo by 5 BPM a press, 10 held; keeps the tempo reached during a rise."
   },
   {
    "commande": "OCT+",
-   "role": "Raises the tempo by 5 BPM per press, 10 when held."
+   "role": "Raises the tempo by 5 BPM a press, 10 held; keeps the tempo reached during a rise."
   },
   {
    "commande": "FX",
-   "role": "Picks the kit, the berimbau, the tanpura or the shruti box."
+   "role": "Chooses the kit, the bateria (berimbau), the tanpura or the shruti box."
   },
   {
    "commande": "SEL",
    "role": "Mutes or unmutes the instrument."
+  },
+  {
+   "commande": "ENV",
+   "role": "The instrument's SOUND page: only what really changes for it (tuning, decay, cabaça, viradas…)."
   },
   {
    "commande": "LFO",
@@ -27,8 +31,16 @@
    "role": "Two presses: clears."
   },
   {
+   "commande": "GLO",
+   "role": "SETUP page: click, count-in, the keys' lights, velocity."
+  },
+  {
+   "commande": "HOME",
+   "role": "The steps; KNOB 1 the tempo, KNOB 2 the steps a beat, KNOB 3 the swing, KNOB 4 the human feel. From a drone's page, goes back to the kit without stopping it."
+  },
+  {
    "commande": "SAVE",
-   "role": "Saves everything."
+   "role": "Keeps the tempo and the sounds, and a changed rhythm in the FREE place you choose (7 for the kit, 2 for the berimbau); KNOB 3 goes through them."
   },
   {
    "commande": "ARP",
@@ -36,11 +48,11 @@
   },
   {
    "commande": "SEQ",
-   "role": "Tap tempo."
+   "role": "Tap tempo. Held while playing: the tempo rises slowly and evenly, a BPM every 12 beats."
   },
   {
    "commande": "PLAY",
-   "role": "Plays the rhythm in a loop."
+   "role": "Loops the rhythm. While playing, a press stops on the next bar's first beat; a second stops at once. On a drone's page, stops the drone if it sounds."
   },
   {
    "commande": "REC",
@@ -52,11 +64,11 @@
   },
   {
    "commande": "PRESETS",
-   "role": "Steps through the rhythms with the same beats; for the tanpura, its character; for the shruti box, the chord."
+   "role": "Goes round the rhythms with the same beats, then yours; for the tanpura, its character; for the shruti box, the chord."
   },
   {
    "commande": "ALGORITHM",
-   "role": "Picks the number of beats (2 to 8); on the tanpura, tunes the first string."
+   "role": "Chooses the number of beats (2 to 8); on the tanpura, tunes the first string."
   },
   {
    "commande": "Touches blanches",
@@ -70,17 +82,18 @@
  "gestes": [],
  "modes": [
   {
-   "nom": "Berimbau, tanpura, shruti box",
-   "texte": "These three instruments are played alone, from FX. On the berimbau, the black keys give DOM, DIM, TSCH and then the caxixi, and ten toques are offered. On the tanpura, a key sets Sa. On the shruti box, PRESETS picks the chord or the NOTES mode."
+   "nom": "Bateria, tanpura, shruti box",
+   "texte": "These instruments are played from FX. The bateria: three berimbaus (gunga, medio, viola), caxixi, pandeiro, atabaque, agogô and reco-reco, with eleven toques, the cabaça (the roda's \"wah\"), viradas and the ladainha (ARP + VIRADA opens the roda angola). On the tanpura, a key sets Sa. On the shruti box, PRESETS picks the chord or the NOTES mode. The two drones can sound under the rhythm."
   }
  ],
  "a_savoir": [
-  "Each beat count has a FREE rhythm for you.",
+  "Everything changes on the bar: a rhythm chosen while one plays comes in on the next bar's first beat, and a set tempo glides there over a bar.",
+  "Each rhythm keeps its tempo.",
   "Does not read projects or samples from other firmwares."
  ],
  "source": {
-  "url": "https://github.com/jsopdebeeck/fm1-delrio/blob/c604e5659b4505c98788b30982364289a8348178/README.md",
-  "commit": "c604e5659b4505c98788b30982364289a8348178"
+  "url": "https://github.com/jsopdebeeck/fm1-delrio/blob/dcfeff1fec695ed13ff63f50863927618f867dea/README.md",
+  "commit": "dcfeff1fec695ed13ff63f50863927618f867dea"
  },
  "d_apres_le_code": false
 }

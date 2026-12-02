@@ -24,7 +24,7 @@
   },
   {
    "commande": "EDIT",
-   "role": "Moves to the next chord, at the start of the next bar."
+   "role": "Moves to the next chord at the start of the next bar, or at once while the garden rests."
   },
   {
    "commande": "GLO",
@@ -36,7 +36,7 @@
   },
   {
    "commande": "SAVE",
-   "role": "Saves the eight rooms; held 1.5 s, resets the room to its recipe."
+   "role": "Saves all eight pieces at once; held for 1.5 s, puts the piece back to its recipe (not saved until the next save)."
   },
   {
    "commande": "ARP",
@@ -48,7 +48,7 @@
   },
   {
    "commande": "PLAY",
-   "role": "Pushes or lays down: the garden stops growing and the sounds fade slowly; press again to restart it."
+   "role": "Grows or rests the garden: it stops growing, the sounds fade out slowly and the reverb rings away; another press starts it again. Lit green while it grows."
   },
   {
    "commande": "REC",
@@ -81,11 +81,13 @@
  ],
  "modes": [],
  "a_savoir": [
-  "KNOB 1 to 4 set the four values of the page; a layer's level is always on KNOB 1."
+  "KNOB 1 to 4 set the page's four values; a layer's level is always on KNOB 1.",
+  "It saves itself a few seconds after a change, but only while the garden rests; a dot at the top of the screen means unsaved changes.",
+  "MIDI comes in over USB and the TRS jack: a note on channel 1 adds or removes its note from the scale, and MIDI clock is followed (EXT on screen). MIDI out is on by default (pad channel 1, bells 2, bass 3, pulse 10)."
  ],
  "source": {
-  "url": "https://github.com/charlesvestal/fm1-amb/blob/7c538516d6c52216ff4c8a4881cf2f0dcb07c44b/docs/MANUAL.md",
-  "commit": "7c538516d6c52216ff4c8a4881cf2f0dcb07c44b"
+  "url": "https://github.com/charlesvestal/fm1-amb/blob/b552bd0b62843894b737e43c90c63b323fb409ca/docs/MANUAL.md",
+  "commit": "b552bd0b62843894b737e43c90c63b323fb409ca"
  },
  "d_apres_le_code": false
 }

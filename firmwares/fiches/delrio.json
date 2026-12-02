@@ -1,22 +1,26 @@
 {
  "id": "delrio",
- "resume": "Boîte à rythmes de percussions de cérémonie : djembé, cajón, udu, claves, maracas et triangle, avec leurs vrais coups sur les touches noires et un séquenceur pas à pas sur les touches blanches. 39 rythmes, et en solo un berimbau, un tanpura et une shruti box.",
+ "resume": "Boîte à rythmes de percussions de cérémonie : djembé, cajón, udu, claves, maracas et triangle, avec leurs vrais coups sur les touches noires et un séquenceur pas à pas sur les touches blanches. 32 rythmes, plus les vôtres ; à part, la bateria de capoeira (trois berimbaus, caxixi, pandeiro, atabaque, agogô, reco-reco), un tanpura et une shruti box.",
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Baisse le tempo de 5 BPM par appui, 10 en maintenant."
+   "role": "Baisse le tempo de 5 BPM par appui, 10 en maintenant ; garde le tempo atteint pendant une montée."
   },
   {
    "commande": "OCT+",
-   "role": "Monte le tempo de 5 BPM par appui, 10 en maintenant."
+   "role": "Monte le tempo de 5 BPM par appui, 10 en maintenant ; garde le tempo atteint pendant une montée."
   },
   {
    "commande": "FX",
-   "role": "Choisit le kit, le berimbau, le tanpura ou la shruti box."
+   "role": "Choisit le kit, la bateria (berimbau), le tanpura ou la shruti box."
   },
   {
    "commande": "SEL",
    "role": "Coupe ou rétablit l'instrument (mute)."
+  },
+  {
+   "commande": "ENV",
+   "role": "Page SOUND de l'instrument : seulement ce qui change vraiment pour lui (accordage, déclin, cabaça, viradas…)."
   },
   {
    "commande": "LFO",
@@ -27,8 +31,16 @@
    "role": "Deux appuis : efface."
   },
   {
+   "commande": "GLO",
+   "role": "Page SETUP : clic, décompte, lumières des touches, vélocité."
+  },
+  {
+   "commande": "HOME",
+   "role": "Les pas ; KNOB 1 le tempo, KNOB 2 les pas par temps, KNOB 3 le swing, KNOB 4 le jeu humain. Depuis une page de bourdon, revient au kit sans l'arrêter."
+  },
+  {
    "commande": "SAVE",
-   "role": "Garde tout."
+   "role": "Garde le tempo et les sons, et un rythme modifié dans la place LIBRE de votre choix (7 pour le kit, 2 pour le berimbau) ; KNOB 3 les parcourt."
   },
   {
    "commande": "ARP",
@@ -36,11 +48,11 @@
   },
   {
    "commande": "SEQ",
-   "role": "Tempo par tapotement."
+   "role": "Tempo par tapotement. Maintenu pendant la lecture : le tempo monte doucement et régulièrement, d'un BPM tous les 12 temps."
   },
   {
    "commande": "PLAY",
-   "role": "Joue le rythme en boucle."
+   "role": "Joue le rythme en boucle. En lecture, un appui arrête à la première pulsation de la mesure suivante ; un second arrête tout de suite. Sur une page de bourdon, arrête le bourdon qui sonne."
   },
   {
    "commande": "REC",
@@ -52,7 +64,7 @@
   },
   {
    "commande": "PRESETS",
-   "role": "Parcourt les rythmes ayant les mêmes temps ; pour le tanpura, son caractère ; pour la shruti box, l'accord."
+   "role": "Parcourt les rythmes ayant les mêmes temps, puis les vôtres ; pour le tanpura, son caractère ; pour la shruti box, l'accord."
   },
   {
    "commande": "ALGORITHM",
@@ -70,17 +82,18 @@
  "gestes": [],
  "modes": [
   {
-   "nom": "Berimbau, tanpura, shruti box",
-   "texte": "Ces trois instruments se jouent seuls, depuis FX. Au berimbau, les touches noires donnent DOM, DIM, TSCH puis le caxixi, et dix toques sont proposées. Au tanpura, une touche règle Sa. À la shruti box, PRESETS choisit l'accord ou le mode NOTES."
+   "nom": "Bateria, tanpura, shruti box",
+   "texte": "Ces instruments se jouent depuis FX. La bateria : trois berimbaus (gunga, medio, viola), caxixi, pandeiro, atabaque, agogô et reco-reco, avec onze toques, la cabaça (le « wah » de la roda), des viradas et la ladainha (ARP + VIRADA ouvre la roda angola). Au tanpura, une touche règle Sa. À la shruti box, PRESETS choisit l'accord ou le mode NOTES. Les deux bourdons peuvent sonner sous le rythme."
   }
  ],
  "a_savoir": [
-  "Chaque nombre de temps a un rythme LIBRE à vous.",
+  "Tout change sur la mesure : un rythme choisi pendant la lecture entre à la première pulsation de la mesure suivante, et un tempo réglé glisse vers sa valeur sur une mesure.",
+  "Chaque rythme garde son tempo.",
   "Ne lit pas les projets ni les échantillons des autres firmwares."
  ],
  "source": {
-  "url": "https://github.com/jsopdebeeck/fm1-delrio/blob/c604e5659b4505c98788b30982364289a8348178/README.md",
-  "commit": "c604e5659b4505c98788b30982364289a8348178"
+  "url": "https://github.com/jsopdebeeck/fm1-delrio/blob/dcfeff1fec695ed13ff63f50863927618f867dea/README.md",
+  "commit": "dcfeff1fec695ed13ff63f50863927618f867dea"
  },
  "d_apres_le_code": false
 }

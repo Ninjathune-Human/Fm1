@@ -1,6 +1,6 @@
 {
  "id": "ravel",
- "resume": "Eight-track sound-design groovebox with FM, physical modeling, modeled percussion, a PPG/Waldorf-inspired WAVE wavetable synthesizer, and a modular WEFT patcher for interlinked sounds and modulations.",
+ "resume": "An eight-track groovebox for sound design: fifteen synth engines (VA, CZ, PIANO, PHYS, FORMANT, WAVE, GUITAR, HARMONIC…), modelled percussion, WAVE, a wavetable synth after the PPG and Waldorf, and WEFT, a modular patcher that wires sounds and modulations together. Tracks play in steps, graph or CHANCE.",
  "commandes": [
   {
    "commande": "OCT-",
@@ -28,11 +28,11 @@
   },
   {
    "commande": "EDIT",
-   "role": "The track's sound: engine, pitch, filter, mix, sends."
+   "role": "The track's sound: engine, pitch, filter, mix, sends. On WEFT, held while turning TYPE (KNOB 2): picks a block from a list."
   },
   {
    "commande": "GLO",
-   "role": "Song: mixers, scenes, arrangement, clock. Held + white keys 1 to 8 / 9 to 16: mute / solo; + black key 1: tap tempo."
+   "role": "Song: mixers, scenes, arrangement, clock. Held + white keys 1 to 8 / 9 to 16: mute / solo; + black key 1: tap tempo. PANEL: START WITH LAST (reopens the last project at power-on) or BLANK."
   },
   {
    "commande": "HOME",
@@ -48,7 +48,7 @@
   },
   {
    "commande": "SEQ",
-   "role": "Steps, tempo, graph. Held: the white keys become the steps, from any page."
+   "role": "Steps, tempo, graph. Held: the white keys become the steps, from any page. On the STEPS page, a tap switches to the ANALOG view (16 steps, pitch and gate faders)."
   },
   {
    "commande": "PLAY",
@@ -56,7 +56,7 @@
   },
   {
    "commande": "REC",
-   "role": "Arms recording on the current track; then PLAY. Notes played and knobs turned are written into the steps."
+   "role": "Arms recording on the current track; then PLAY. Notes played and knobs turned are written into the steps. On a CHANCE page: locks the phrase. Held: REC + SEQ lets the keys play without recording, REC + SAVE (TAKE) keeps what you just played, REC + OCT-/OCT+ in CHANCE: new phrase, mutate."
   },
   {
    "commande": "MASTER",
@@ -83,14 +83,25 @@
   "A short press on a section button opens its page; holding it while using keys and knobs makes it a layer (SEQ held: steps; LFO held: macros; FX held: punch-ins), and releasing does not change the page.",
   "Recording: touch REC, then PLAY; on the SEQ pages the keys then play notes, SEQ held turns them back into steps."
  ],
- "modes": [],
+ "modes": [
+  {
+   "nom": "CHANCE",
+   "texte": "SEQ > TRACK > MODE: the track makes up its own melody as it plays, in the song's key (after Mutable Instruments' Marbles). DENS sets how many notes, RANGE how far they wander, DRIFT and MEMORY how much it changes. The CHANCE pages take the place of the step pages."
+  },
+  {
+   "nom": "CHAIN (kit)",
+   "texte": "A kit's MODE: the drums set each other off. Each lane has three cords to other lanes (or itself), each with a chance: a kick that sets off the hats 85 % of the time, a snare that sometimes rolls."
+  }
+ ],
  "a_savoir": [
-  "The WAVE synthesis engine has scanning wavetables and PPG/Microwave-inspired character; it does not distribute original PPG or Waldorf ROMs.",
-  "The 1.27.0 release adds new WEFT blocks. CPU load may increase with complex patches."
+  "The WAVE engine has scanning wavetables and PPG/Microwave-inspired character; it does not distribute original PPG or Waldorf ROMs.",
+  "WEFT has thirty-six factory patches, and a complex patch asks more of the processor.",
+  "LFO > MATRIX can modulate a track's LENGTH, HITS and ROTATE, and CHANCE's settings, without rewriting the steps.",
+  "After a crash the FM-1 starts blank so it can always start. Before installing another firmware, go back to the stock firmware from the install page."
  ],
  "source": {
-  "url": "https://github.com/De-Pattern/Ravel_FM1/blob/407276ca17e8b2941967d21981542f4001f9d32a/README.md",
-  "commit": "407276ca17e8b2941967d21981542f4001f9d32a"
+  "url": "https://github.com/De-Pattern/Ravel_FM1/blob/a04f2362be745d032782fd1d580336abff3e9d62/README.md",
+  "commit": "a04f2362be745d032782fd1d580336abff3e9d62"
  },
  "d_apres_le_code": false
 }

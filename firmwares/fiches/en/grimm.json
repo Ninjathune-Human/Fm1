@@ -1,6 +1,6 @@
 {
  "id": "grimm",
- "resume": "GR!MM, for dark ambient and dungeon synth: four tracks sharing six voices, seven sound sources (VA, 6-operator FM, SAMPLE, VOICE, WHEEL, PHYS, PHASE), long effects (TAPE, GRAIN, DELAY, SPACE), a 64-step sequencer per track and a song mode.",
+ "resume": "GR!MM 3.0, for dark ambient and dungeon synth: four tracks sharing six voices, seven sound sources (VA, six-operator FM, SAMPLE, VOICE, WHEEL, PHYS, PHASE), long effects (TAPE, GRAIN, DELAY, SPACE, MASTER, DRIVE), a 64-step sequencer per track, a song mode and three screen themes (EYE, BRUTAL, MINIMAL).",
  "commandes": [
   {
    "commande": "OCT-",
@@ -12,7 +12,7 @@
   },
   {
    "commande": "FX",
-   "role": "Cycles through TAPE, GRAIN, DELAY, SPACE. Held, opens the PERFORM screen."
+   "role": "Cycles through TAPE, GRAIN, DELAY, SPACE, MASTER (a stereo filter over everything) and DRIVE. Held, opens the PERFORM screen; FX held + OCT- keeps that layer open (FX LOCK)."
   },
   {
    "commande": "SEL",
@@ -36,11 +36,11 @@
   },
   {
    "commande": "HOME",
-   "role": "Main screen; a new press opens the mixing pages. Held, opens SYSTEM, then SYSTEM 2."
+   "role": "Main screen (the track's VOLUME, CUTOFF, RESONANCE, FX); again: MIXER 1 (six tiles: LEVEL, DELAY, REVERB, TAPE, GRAIN, DRIVE), MIXER 2 (PAN, the filter's TYPE, POS), then LEVELS (the four tracks' level on the four knobs). Held, opens SYSTEM, then SYSTEM 2 and 3."
   },
   {
    "commande": "SAVE",
-   "role": "Opens PROJECTS then SOUNDS. Held with a key, saves or recalls a slot A to D."
+   "role": "Opens PROJECTS, SOUNDS, then GENERATE (four generative slots A to D). Held with a key, saves or recalls a slot A to D."
   },
   {
    "commande": "ARP",
@@ -48,7 +48,7 @@
   },
   {
    "commande": "SEQ",
-   "role": "Opens GRID then PATTERN SETTINGS. Held with a white key, sequencer tools; held while turning SELECT, pattern length."
+   "role": "Opens GRID then PATTERN SETTINGS. Held with a white key, sequencer tools; held while turning SELECT, pattern length; held + F#3: metronome (CLICK)."
   },
   {
    "commande": "PLAY",
@@ -56,7 +56,7 @@
   },
   {
    "commande": "REC",
-   "role": "Stopped, each key writes its note into the chosen step and moves to the next. During playback, what you play lands on the nearest step. On the SONG page, records the order of the slots."
+   "role": "Stopped, each key writes its note into the chosen step and moves to the next. During playback, what you play lands on the nearest step. On the SONG page, records the order of the slots. Held for about 1 s: clears the track's pattern (EDIT + OCT- brings it back)."
   },
   {
    "commande": "MASTER",
@@ -119,11 +119,14 @@
   "Saving is automatic: sequencer stopped and no gesture for 2.5 seconds. Nothing to do before powering off.",
   "Six voices for the four tracks: one more note takes the oldest.",
   "Writing to memory (sounds, samples) only happens with the sequencer stopped and the sound off.",
-  "SYSTEM: COLOUR, MIDI CHANNEL, TUNE, SCREEN OFF. SYSTEM 2: MIDI LEARN, SEQ MIDI OUT, SAMPLES."
+  "SYSTEM: COLOUR, MIDI CHANNEL, TUNE, SCREEN OFF. SYSTEM 2: MIDI LEARN, SEQ MIDI OUT, SAMPLES.",
+  "Since 3.0, DRIVE is a send effect like GRAIN, DELAY and SPACE: 2.0 projects load but DRIVE sounds different in them.",
+  "SYSTEM 3: THEME (EYE, BRUTAL, MINIMAL), LATCH, VELOCITY. SCALE MODE MIX or SOLO: in SOLO every track has its own root and scale.",
+  "The newer FM-1 flash chip (UC25HQ80) is supported; on a newer FM-1 running GR!MM 1.0 to 2.0.2 the normal install doesn't work: see the manual's install section."
  ],
  "source": {
-  "url": "https://github.com/GRiMMBIENT/grimm/blob/815ca6be81d973445851238dbaf12b4536d1e6d8/MANUAL.md",
-  "commit": "815ca6be81d973445851238dbaf12b4536d1e6d8"
+  "url": "https://github.com/GRiMMBIENT/grimm/blob/2f516c3de64ca6fe433d2b8d9a37134f9489e8a1/MANUAL.md",
+  "commit": "2f516c3de64ca6fe433d2b8d9a37134f9489e8a1"
  },
  "d_apres_le_code": false
 }

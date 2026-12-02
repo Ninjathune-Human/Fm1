@@ -1,10 +1,18 @@
 {
  "id": "felucca8",
- "resume": "Felucca 1.6.1 with eight sequences per track, which you can switch between or chain. User samples are removed to make room. The arpeggiator's GEN mode plays generative music, and the SCL > CHORD page adds chords to strum or to shape with the black keys.",
+ "resume": "Argo (formerly Felucca 8 Patterns): Felucca 1.6.1 with eight sequences per track, which you can switch between or chain, a sound change per step, a generative arpeggiator, playable chords and new engines (LEAD, SH-DRUM, SWARM, FM-TONE, WAVETONE, DRUM-X). Samples are removed to make room.",
  "commandes": [
   {
    "commande": "OCT+",
    "role": "On SAVE > CHORDS, saves to the chosen user pack what the black keys do."
+  },
+  {
+   "commande": "FX",
+   "role": "The SLICER has a USER pattern (PAT 17): on the SLICER 2 page the white keys toggle its 16 steps. In live mode, key 15 turns on the DJFX looper, which loops or speeds up and slows down the loop live. The insert effects gain GRAIN, COMB and TAPE."
+  },
+  {
+   "commande": "EDIT",
+   "role": "In the sequencer, deletes a step; a reminder shows when the sequencer opens."
   },
   {
    "commande": "SAVE",
@@ -36,15 +44,26 @@
   {
    "nom": "SCL > CHORD: STR3, STR7, PLAY",
    "texte": "With STR3 or STR7, the black keys choose the chord without sounding and the white keys are its strings to strum. With PLAY, each white key plays a chord that the held black keys shape."
+  },
+  {
+   "nom": "Sound change per step",
+   "texte": "Each step can change the track's sound, within the same engine, and this varies by sequence: SEQ then DETAIL 2, PRESETS scrolls the steps and KNOB 1 picks the sound. The change only holds for its step, with up to 64 changes per sequence; SEQ's 4th page lists them."
+  },
+  {
+   "nom": "Engines",
+   "texte": "Besides ANALOG, FM6, PHASE, LOFI, VOCAL, TRIO, WHEEL and PHYS: SWARM, FM-TONE, WAVETONE (from Mini-Tone), DRUM-X (from Jiant), and two engines of Argo's own, LEAD (two oscillators, sub, FM, sync, filters) and SH-DRUM (a two-oscillator drum engine)."
   }
  ],
  "a_savoir": [
   "Formerly Felucca 8 Patterns: the project has been called Argo since 5 November 2026.",
-  "The sequences occupy the flash of the user sample slots: this branch has no user samples."
+  "The sequences occupy the flash of the user sample slots: this branch has no user samples.",
+  "There are 48 user presets; the last 16 can't hold FM6 sounds.",
+  "The SELECT controls page through the pages by default (changeable in the menu).",
+  "A salmon theme of Argo's own."
  ],
  "source": {
-  "url": "https://github.com/echoe/argo_fm1/blob/21fc592dab76907b6bea34d97950dfe129ad9fd8/README.md",
-  "commit": "21fc592dab76907b6bea34d97950dfe129ad9fd8"
+  "url": "https://github.com/echoe/argo_fm1/blob/c2dd688ed41e03cefbfda4b9738481bbc7d02dfa/README.md",
+  "commit": "c2dd688ed41e03cefbfda4b9738481bbc7d02dfa"
  },
  "d_apres_le_code": false
 }

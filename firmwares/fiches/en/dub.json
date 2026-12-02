@@ -12,15 +12,15 @@
   },
   {
    "commande": "FX",
-   "role": "Space page (echo, time, feedback, reverb); again, Echo page."
+   "role": "Dub page: the echo and the plate; again, the Echo page (the echo's blur and tone, the plate's size and cloud). Held: a nudge to the space; held 1.5 s: a shake (a new echo time)."
   },
   {
    "commande": "SEL",
-   "role": "Tapped, opens PERFORM: the knobs become Filter, Wet, Energy, Duck, and the keys mute or solo layers. Held: turns Lock on or off."
+   "role": "Tapped, opens the Arrangement page (the dub desk): the knobs are Width, Wet and Duck, and the keys mute and solo the parts, make the dub moves, play four grid effects and the sirens. Held for half a second, on any page: Lock on or off."
   },
   {
    "commande": "ENV",
-   "role": "Chord layer page; again, its sound page."
+   "role": "The Chord layer's page; again: its voice page, then Chord filter (Cutoff, Reso, Env, Env decay), its FM page and Chord LFO."
   },
   {
    "commande": "LFO",
@@ -28,19 +28,19 @@
   },
   {
    "commande": "EDIT",
-   "role": "Opens the Chords page (eight upcoming chords); held, launches the next chord."
+   "role": "Tapped, opens the Chords page (the eight chords coming); again, the Walk page (the circle of fifths). Held: the next chord, at the start of the next bar; held 1.5 s: new chords."
   },
   {
    "commande": "GLO",
-   "role": "Setup page; held, saves the eight pieces."
+   "role": "Setup page; again, the Set page (the eight pieces, the Endless, Song or Set mode, and Store / Load for sets). Held for half a second: saves all eight pieces; held 1.5 s: the piece back to its recipe."
   },
   {
    "commande": "HOME",
-   "role": "Dub page (filter, movement); again, Key page (tempo, root, mode, swing). Held + SELECT: tempo."
+   "role": "Form page (Energy, Vary, Motion, Drift); again, the Song page (intro, main, outro), then Key (tempo, root, mode, swing). Held 1.5 s: a shake of everything (SHAKE ALL). Held + SELECT: tempo."
   },
   {
    "commande": "SAVE",
-   "role": "Noise page (the crackle); again, Noise space."
+   "role": "Noise page (the crackle); again, Noise voice, then Noise LFO. Held: a nudge to the noise; held 1.5 s: another noise character."
   },
   {
    "commande": "ARP",
@@ -56,7 +56,7 @@
   },
   {
    "commande": "REC",
-   "role": "Tapped, dub hold: the echo repeats what it holds forever; again to release. Held, opens the effects grid."
+   "role": "Tapped, dub hold: the echo and the reverb stop listening and repeat what they hold for ever, the chord doesn't move; again to let go. Held: the effects grid."
   },
   {
    "commande": "MASTER",
@@ -64,7 +64,7 @@
   },
   {
    "commande": "SELECT",
-   "role": "Previous or next page, in the order of the panel buttons."
+   "role": "The DJ filter, on every page: left shuts it (a low-pass), right opens it (a high-pass), off in the middle."
   },
   {
    "commande": "PRESETS",
@@ -72,7 +72,7 @@
   },
   {
    "commande": "ALGORITHM",
-   "role": "On a layer's page, changes its voice; on Noise, its character; elsewhere, the center screen (ripples, scope, spectrum)."
+   "role": "On a layer's page, changes its voice; on Noise, its character; on the LFO pages, the target; on Chords, the walk's character (Home, Wander, Free); elsewhere, the middle of the screen."
   },
   {
    "commande": "Touches",
@@ -82,12 +82,19 @@
  "gestes": [
   "REC held: effects grid (sixteen effects on the white keys).",
   "SEL held: Lock, each phrase keeps the kick, percussion and bass plan.",
-  "A layer button held: small variation of the layer's sound; held 1.5 s: new draw."
+  "A layer's button held: a small variation of the layer's sound; held 1.5 s: a new draw.",
+  "HOME held 1.5 s: SHAKE ALL, all the layers shaken at once.",
+  "GLO held: saves all eight pieces."
  ],
- "modes": [],
+ "modes": [
+  {
+   "nom": "Song and Set",
+   "texte": "GLO twice opens the Set page: in Song or Set mode, PLAY starts a song from its intro, which stops by itself at its end. A set's transitions (LP, Segue, Mix) are set there, and Store / Load keep sets in the FM-1."
+  }
+ ],
  "source": {
-  "url": "https://github.com/sbegueria/fm1-dub/blob/e6fe7b8f8f3114019bb36b5b536ad458eacd2c2d/docs/MANUAL.md",
-  "commit": "e6fe7b8f8f3114019bb36b5b536ad458eacd2c2d"
+  "url": "https://github.com/sbegueria/fm1-dub/blob/05b992a37f7dc7d11f49c22403966dec3ee20ba1/docs/MANUAL.md",
+  "commit": "05b992a37f7dc7d11f49c22403966dec3ee20ba1"
  },
  "d_apres_le_code": false
 }

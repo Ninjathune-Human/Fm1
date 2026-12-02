@@ -1,10 +1,10 @@
 {
  "id": "mope1",
- "resume": "A sad wavetable synth and drum machine: no menus or numbers, a blob that is the sound and changes as you turn the knobs. 8 wavetables, 6 voices, 21 presets and 13 drum styles.",
+ "resume": "A sad wavetable synth with an old-toy-keyboard backing band that only plays depressing beats: no menus or numbers, a blob that is the sound and changes as you turn the knobs. 16 wavetables, 6 voices, 65 presets and 13 drum styles. Beta status.",
  "commandes": [
   {
    "commande": "OCT-",
-   "role": "Octave down; in SEQ, goes to another bar."
+   "role": "Octave down (27 keys, F3 to G5); in SEQ, goes to another bar."
   },
   {
    "commande": "OCT+",
@@ -12,35 +12,35 @@
   },
   {
    "commande": "FX",
-   "role": "Tears page: chorus, delay, time, feedback."
+   "role": "Punch page. Held (or pressed twice to keep them): the black keys fire punches while held; two knobs set the last punch."
   },
   {
    "commande": "SEL",
-   "role": "Walls page: reverb, size, fry, tape."
+   "role": "Walls page (reverb, size, tone, rain); each press: Tears (delay), Copies (chorus), Dust (tape, crackle), Swirl (phaser), Burn (fuzz), Mumble (a moving filter)."
   },
   {
    "commande": "ENV",
-   "role": "Mouth page: attack, decay, sustain, release."
+   "role": "Mouth page: attack, decay, sustain, release; again, Sigh, a second envelope that sweeps the table and opens the filter."
   },
   {
    "commande": "LFO",
-   "role": "Vibe page: speed, depth, shape, destination."
+   "role": "Vibe page: rate, depth, shape, destination; again, Tremble, a second LFO."
   },
   {
    "commande": "EDIT",
-   "role": "Eyes page: cutoff, resonance, envelope amount, modulation decay."
+   "role": "Eyes page: cutoff, resonance, filter kind (low-pass, band-pass, high-pass, notch, comb, vowel), drive."
   },
   {
    "commande": "GLO",
-   "role": "Mixer page (voice, drums, bass, gunk); a second time, Setup."
+   "role": "Mixer page (tempo, voice, drums, bass); a second time, Setup (voices, glide, MIDI, aftertouch, tune…)."
   },
   {
    "commande": "HOME",
-   "role": "Returns to the Body page (table, position, detune, sub)."
+   "role": "Macros page (Eyes, Bite, Nerves, Room); again, Body (table, position, detune, sub), then Shadow (a second table). On the Tape deck or Mixer, tapping HOME sets the tempo."
   },
   {
    "commande": "SAVE",
-   "role": "Saves; held 1.5 s then SAVE again: reset."
+   "role": "Opens SAVE AS: keeps the sound as a preset of yours (sixteen places). The rest saves itself when quiet; held 1.5 s then SAVE again: reset."
   },
   {
    "commande": "ARP",
@@ -48,7 +48,7 @@
   },
   {
    "commande": "SEQ",
-   "role": "Piano roll loop; a second time, the Tape deck. The 16 white keys are then the steps of one bar."
+   "role": "Loop as a piano roll; a second time, the Tape deck (style, tempo, swing, Human). The 16 white keys are the steps of a bar; the first four black keys pick one of four patterns, the next three mute drums, bass and loop."
   },
   {
    "commande": "PLAY",
@@ -64,7 +64,7 @@
   },
   {
    "commande": "PRESETS",
-   "role": "Loads a complete sound from eight; its card opens in the drawer."
+   "role": "Loads a whole sound among 65, in seven kinds; its card opens in the drawer."
   },
   {
    "commande": "ALGORITHM",
@@ -87,11 +87,13 @@
   }
  ],
  "a_savoir": [
-  "MOPE-1 stores its sound and loop in the same flash slot as FiMba-1 and FoMni: it does not read their projects and overwrites them when saving."
+  "MOPE-1 stores its sound and loop in the same flash slot as FiMba-1 and FoMni: it does not read their projects and overwrites them when saving.",
+  "The auto-bass always plays natural minor: over a major chord it plays the relative minor.",
+  "MIDI comes in over USB and the TRS jack (notes, velocity, pitch bend, some CCs, aftertouch); MIDI out is settable (Off, Keys, Notes, All with drums on channel 10)."
  ],
  "source": {
-  "url": "https://github.com/slothpallas/mope-1/blob/59be1e7a5d01b94ba039f4c1c50d32cb734fc1c1/README.md",
-  "commit": "59be1e7a5d01b94ba039f4c1c50d32cb734fc1c1"
+  "url": "https://github.com/slothpallas/mope-1/blob/36b0d9fa3e77fd10207988e587b1cddbb0549936/README.md",
+  "commit": "36b0d9fa3e77fd10207988e587b1cddbb0549936"
  },
  "d_apres_le_code": false
 }
