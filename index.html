@@ -210,6 +210,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .file:focus-within
 .fw-thumb img.ok { opacity: 1; }
 .fw-thumb img.fade { transition: opacity 160ms ease-out; }
 @media (prefers-reduced-motion: reduce) { .fw-thumb img.fade { transition: none; } }
+.fw-appareils { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fw-thumb.fw-wide { aspect-ratio: 900 / 544; background: #111; }
+.fw-thumb.fw-wide img { object-fit: cover; }
 .fw-n { font-weight: 600; overflow-wrap: anywhere; }
 .fw-item[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
 .fw-item[aria-current="true"] { box-shadow: inset 0 0 0 2px var(--accent); }
@@ -6846,17 +6849,28 @@ function buildPanel(fw) {
     const all = entries(), favItems = favs.map((id) => all.find((e) => e.id === id)).filter(Boolean);
     let duoShell = null;
     try { duoShell = FM1_ID === "b" && window.parent.__duo && window.parent.__duo.useB ? window.parent.__duo : null; } catch { /* hors du Duo */ }
-    if (duoShell) {                                 // FM1-B du Duo : le module sample peut prendre sa place
-      const sec = document.createElement("section"), h = document.createElement("h3"), ul = document.createElement("ul"), li = document.createElement("li"), btn = document.createElement("button");
-      sec.className = "fw-sec"; sec.dataset.cat = "Modules";
-      h.className = "fw-tier"; h.textContent = "Modules";
-      ul.className = "fw-items";
-      btn.type = "button"; btn.className = "fw-item"; btn.dataset.id = "sample"; btn.title = "Capter, découper, scratcher et envoyer des samples, sur l'horloge du Duo";
+    {                                               // l'appareil : un FM-1 ou le sampleur, avant la liste des firmwares (Solo, FM1-A, FM1-B)
+      const sec = document.createElement("section"), h = document.createElement("h3"), ul = document.createElement("ul");
+      sec.className = "fw-sec"; sec.dataset.cat = "Appareil"; sec.dataset.tier = "appareil";
+      h.className = "fw-tier"; h.textContent = "Appareil";
+      ul.className = "fw-items fw-appareils";
       const span = (cls, text) => { const x = document.createElement("span"); x.className = cls; x.textContent = text; return x; };
-      const thumb = span("fw-thumb fw-icon", ""); thumb.innerHTML = '<svg viewBox="0 0 64 40" aria-hidden="true"><rect x="2.00" y="15.0" width="2.4" height="10" rx="1.2"/><rect x="5.88" y="11.0" width="2.4" height="18" rx="1.2"/><rect x="9.75" y="6.0" width="2.4" height="28" rx="1.2"/><rect x="13.62" y="12.0" width="2.4" height="16" rx="1.2"/><rect x="17.50" y="4.0" width="2.4" height="32" rx="1.2"/><rect x="21.38" y="9.0" width="2.4" height="22" rx="1.2"/><rect x="25.25" y="14.0" width="2.4" height="12" rx="1.2"/><rect x="29.12" y="7.0" width="2.4" height="26" rx="1.2"/><rect x="33.00" y="2.0" width="2.4" height="36" rx="1.2"/><rect x="36.88" y="10.0" width="2.4" height="20" rx="1.2"/><rect x="40.75" y="13.0" width="2.4" height="14" rx="1.2"/><rect x="44.62" y="5.0" width="2.4" height="30" rx="1.2"/><rect x="48.50" y="8.0" width="2.4" height="24" rx="1.2"/><rect x="52.38" y="14.0" width="2.4" height="12" rx="1.2"/><rect x="56.25" y="11.0" width="2.4" height="18" rx="1.2"/><rect x="60.12" y="16.0" width="2.4" height="8" rx="1.2"/><path d="M17.5 3v34M33 3v34M48.5 3v34" stroke-width="1" stroke-dasharray="2 2.4"/></svg>'; thumb.setAttribute("aria-hidden", "true");
-      btn.append(thumb, span("fw-n", "Module sample"), span("fw-a", ""), span("fw-d", btn.title), span("fw-tags", ""));
-      btn.addEventListener("click", () => { closeSheet(); duoShell.useB("sample"); });
-      li.append(btn); ul.append(li); sec.append(h, ul); notes.push(sec);
+      const tile = (id, nom, desc, img) => {
+        const li = document.createElement("li"), btn = document.createElement("button"), thumb = span("fw-thumb fw-wide", "");
+        btn.type = "button"; btn.className = "fw-item"; btn.dataset.id = id; btn.title = desc;
+        thumb.dataset.id = id; thumb.dataset.v = img; thumb.setAttribute("aria-hidden", "true");
+        btn.append(thumb, span("fw-n", nom), span("fw-d", desc));
+        paintThumb(thumb);
+        li.append(btn); ul.append(li);
+        return btn;
+      };
+      const fm = tile("appareil-fm1", "FM-1", "L'instrument et ses firmwares", "assets/appareil-fm1.png");
+      fm.setAttribute("aria-current", "true");
+      fm.addEventListener("click", closeSheet);
+      const sm = tile("appareil-sample", "Sampleur", "Capter, découper, scratcher et exporter des samples", "assets/module-sample.png");
+      if (FM1_ID === "a") { sm.setAttribute("aria-disabled", "true"); sm.title = "Le sampleur envoie ses sons vers FM1-A : il prend la place de FM1-B"; }
+      else sm.addEventListener("click", () => { closeSheet(); if (duoShell) duoShell.useB("sample"); else location.href = "sample.html"; });
+      sec.append(h, ul); notes.push(sec);
     }
     if (favItems.length) {
       const sec = document.createElement("section"), head = document.createElement("button"), ul = document.createElement("ul");

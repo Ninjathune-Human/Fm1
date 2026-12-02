@@ -120,6 +120,8 @@ def test_optimised_first(page):
     page.wait_for_selector('.fw-item[data-id="x0x"]', state="attached")
     order = page.evaluate("""() => [...document.querySelectorAll('#fw-sections > .fw-tier, #fw-sections > .fw-sec')]
       .map((n) => n.classList.contains('fw-tier') ? 'T:' + n.textContent : n.dataset.tier)""")
+    assert order[0] == "appareil"          # FM-1 | Sampleur, avant la liste des firmwares
+    order = order[1:]
     assert order[0] == "T:Optimisés"
     k = order.index("T:Non optimisés")
     assert set(order[1:k]) == {"optimise"} and set(order[k + 1:]) == {"emule"}

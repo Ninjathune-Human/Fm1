@@ -148,11 +148,25 @@ def frame_b_url(page):
 def test_choisir_le_module_dans_b(page):
     a, b = open_duo_with(page)
     b.click("#fw-picker")
-    b.wait_for_selector("#fw-sections .fw-item[data-id='sample']")
-    b.click("#fw-sections .fw-item[data-id='sample']")
+    b.wait_for_selector("#fw-sections .fw-item[data-id='appareil-sample']")
+    b.click("#fw-sections .fw-item[data-id='appareil-sample']")
     page.wait_for_function("window.__duo.frames.b.contentWindow.location.pathname.endsWith('sample.html') && window.__duo.frames.b.contentWindow.__sample")
     assert page.evaluate("localStorage.getItem('fm1.duo.b')") == "sample"
     assert "fm1=b" in frame_b_url(page)
+
+
+def test_choisir_le_sampleur_en_solo(page):
+    page.goto(page.base + "index.html")
+    page.click("#fw-picker")
+    page.wait_for_selector("#fw-sections .fw-item[data-id='appareil-fm1'][aria-current='true']")
+    page.click("#fw-sections .fw-item[data-id='appareil-sample']")
+    page.wait_for_url("**/sample.html")
+
+
+def test_sampleur_grise_dans_fm1_a(page):
+    a, b = open_duo_with(page)
+    a.click("#fw-picker")
+    a.wait_for_selector("#fw-sections .fw-item[data-id='appareil-sample'][aria-disabled='true']")
 
 
 def test_revenir_a_un_fm1(page):
