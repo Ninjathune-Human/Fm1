@@ -49,3 +49,29 @@ def test_status_dynamique(page):
     page.wait_for_function("document.documentElement.lang === 'en'")
     page.evaluate("document.getElementById('status').textContent = 'Démarrage de Melodee…'")
     page.wait_for_function("document.getElementById('status').textContent === 'Starting Melodee…'")
+
+
+def test_curseur_fr_en_jp(page):
+    """Le curseur : un clic sur la langue choisie l'avance d'un cran (FR, EN, JP, FR) ; on peut aussi le tirer ; le japonais traduit la page."""
+    page.goto(page.base + "index.html")
+    assert page.get_attribute("html", "lang") == "fr"
+    page.click(".mast .lang [data-l=fr]")
+    page.wait_for_function("document.documentElement.lang === 'en'")
+    page.click(".mast .lang [data-l=en]")
+    page.wait_for_function("document.documentElement.lang === 'ja'")
+    page.wait_for_function("document.querySelector('#aide-manuel summary').textContent === 'ユーザーマニュアル'")
+    assert page.inner_text("#go") == "電源オン"
+    assert page.get_attribute(".mast .lang [data-l=ja]", "aria-checked") == "true"
+    page.reload()                                            # le choix est gardé
+    page.wait_for_function("document.querySelector('#aide-manuel summary').textContent === 'ユーザーマニュアル'")
+    page.click(".mast .lang [data-l=ja]")                    # et JP avance vers FR
+    page.wait_for_function("document.documentElement.lang === 'fr'")
+    assert page.inner_text("#go") == "Allumer"
+    box = page.locator(".mast .lang").bounding_box()          # tirer la pastille de FR jusqu'à JP
+    y = box["y"] + box["height"] / 2
+    page.mouse.move(box["x"] + 30, y)
+    page.mouse.down()
+    page.mouse.move(box["x"] + box["width"] - 25, y, steps=8)
+    page.mouse.up()
+    page.wait_for_function("document.documentElement.lang === 'ja'")
+    assert page.inner_text("#go") == "電源オン"

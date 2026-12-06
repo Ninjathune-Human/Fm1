@@ -14,12 +14,12 @@ from serve import serve  # noqa: E402
 
 PAGE = """<!doctype html><meta charset="utf-8"><style>
 html, body { margin: 0; width: 1280px; height: 640px; background: #f5f5f7; overflow: hidden; }
-body { display: grid; grid-template-columns: 430px 1fr; align-items: center; font-family: Inter, system-ui, sans-serif; color: #1d1d1f; }
+body { display: grid; grid-template-columns: 430px 1fr; align-items: center; font-family: Inter, "Noto Sans CJK JP", system-ui, sans-serif; color: #1d1d1f; }
 .text { padding-left: 72px; }
-.eyebrow { font: 600 15px/1.2 Inter; letter-spacing: .08em; text-transform: uppercase; color: #6e6e73; margin: 0 0 14px; }
+.eyebrow { font: 600 15px/1.2 Inter, "Noto Sans CJK JP"; letter-spacing: .08em; text-transform: uppercase; color: #6e6e73; margin: 0 0 14px; }
 h1 { font: 650 112px/0.95 Inter; letter-spacing: -0.035em; margin: 0; }
 h1 span { color: #2b7865; }
-p { font: 400 21px/1.4 Inter; color: #6e6e73; margin: 22px 0 0; max-width: 330px; }
+p { font: 400 21px/1.4 Inter, "Noto Sans CJK JP"; color: #6e6e73; margin: 22px 0 0; max-width: 330px; }
 img { width: 800px; margin-left: -10px; filter: drop-shadow(0 30px 40px rgb(0 0 0 / .18)); }
 </style>
 <div class="text"><p class="eyebrow">{eyebrow}</p><h1>FM-1</h1>
@@ -28,7 +28,8 @@ img { width: 800px; margin-left: -10px; filter: drop-shadow(0 30px 40px rgb(0 0 
 
 
 TEXTES = {"fr": ("banniere.png", "Dans le navigateur", "Émulateur FM-1 avec firmwares open source optimisés."),
-          "en": ("banner-en.png", "In the browser", "FM-1 emulator with optimized open source firmwares.")}
+          "en": ("banner-en.png", "In the browser", "FM-1 emulator with optimized open source firmwares."),
+          "ja": ("banner-ja.png", "ブラウザで動く", "最適化されたオープンソースのファームウェアを備えた FM-1 エミュレーター。")}
 
 
 def main():

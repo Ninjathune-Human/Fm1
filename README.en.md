@@ -2,7 +2,7 @@
 
 # FM-1
 
-FM-1 emulator in the browser, with open source firmwares. · [Français](README.md)
+FM-1 emulator in the browser, with open source firmwares. · [Français](README.md) · [日本語](README.ja.md)
 
 **[ninjathune-human.github.io/Fm1](https://ninjathune-human.github.io/Fm1/)**: computer, iPad, iPhone (mouse, touch, pencil). On iPad, as an app: [FM1.ipa](https://github.com/Ninjathune-Human/Fm1/releases/download/ipad/FM1.ipa) with [Sideloadly](https://sideloadly.io/).
 
@@ -11,13 +11,13 @@ FM-1 emulator in the browser, with open source firmwares. · [Français](README.
 - **Power on**, or pick a firmware: the list opens under the panel, the search forgives typos. **Open a .fwsc…** runs a local package, never uploaded.
 - Each firmware keeps its memory in the browser. **Copies** keeps named versions; **Backup and restore** exports everything to .json, in [Jake Pawlik's fork](https://github.com/jpawlik/Fm1) format.
 - **Duo** (`?duo`): two FM-1s, each with its own firmware. **Linked tempo**: one MIDI clock, one PLAY starts both.
-- **FR / EN** translates the interface, the manual and the sheets.
+- **FR / EN / JP**: a slider you drag, or click to move one notch; it translates the interface and the manual (firmware sheets stay in English in Japanese).
 
 ## Sample module
 
 ![Sample module](assets/module-sample.png)
 
-In the Duo, at the top of FM1-B's list: capture a sound (microphone, the FM-1 next to it, a file, a tab), cut it into 16 slices played on the pads, bend it on the platter and in the XY pad, send it to FM1-A or save it as .wav.
+In Solo or on FM1-B (Duo), Device section at the top of the firmware list, Sampler tile: capture a sound (microphone, the FM-1 next to it, a file, a tab), cut it into 16 slices played on the pads, bend it on the platter and in the XY pad, save it as .wav or, in the Duo, send it to FM1-A.
 
 ## How it works
 

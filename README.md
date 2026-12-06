@@ -2,7 +2,7 @@
 
 # FM-1
 
-Émulateur FM-1 dans le navigateur, avec des firmwares open source. · [English](README.en.md)
+Émulateur FM-1 dans le navigateur, avec des firmwares open source. · [English](README.en.md) · [日本語](README.ja.md)
 
 **[ninjathune-human.github.io/Fm1](https://ninjathune-human.github.io/Fm1/)** : ordinateur, iPad, iPhone (souris, tactile, stylet). Sur iPad, en app : [FM1.ipa](https://github.com/Ninjathune-Human/Fm1/releases/download/ipad/FM1.ipa) avec [Sideloadly](https://sideloadly.io/).
 
@@ -11,13 +11,13 @@
 - **Allumer**, ou choisir un firmware : la liste s'ouvre sous le panneau, la recherche tolère les fautes. **Ouvrir un .fwsc…** lance un paquet local, jamais envoyé.
 - Chaque firmware garde sa mémoire dans le navigateur. **Copies** en garde des versions nommées ; **Sauvegarde et restauration** exporte tout en .json, au format du [fork de Jake Pawlik](https://github.com/jpawlik/Fm1).
 - **Duo** (`?duo`) : deux FM-1, chacun avec son firmware. **Tempo lié** : une même horloge MIDI, un PLAY lance les deux.
-- **FR / EN** traduit l'interface, le manuel et les fiches.
+- **FR / EN / JP** : un curseur qu'on tire ou qu'on clique pour avancer d'un cran ; il traduit l'interface et le manuel (les fiches des firmwares restent en anglais en japonais).
 
 ## Module sample
 
 ![Module sample](assets/module-sample.png)
 
-Dans le Duo, en tête de la liste de FM1-B : capter un son (micro, FM-1 voisin, fichier, onglet), le découper en 16 tranches jouées aux pads, le déformer à la platine et dans la zone XY, l'envoyer à FM1-A ou l'enregistrer en .wav.
+En Solo comme sur FM1-B (Duo), section Appareil en tête de la liste des firmwares, tuile Sampleur : capter un son (micro, FM-1 voisin, fichier, onglet), le découper en 16 tranches jouées aux pads, le déformer à la platine et dans la zone XY, l'enregistrer en .wav ou, en Duo, l'envoyer à FM1-A.
 
 ## Fonctionnement
 

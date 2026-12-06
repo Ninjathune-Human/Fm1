@@ -321,6 +321,13 @@ html.embed .duo-tabs { margin-left: auto; }                              /* FM1-
 .fs { width: 40px; height: 40px; display: inline-grid; place-items: center; border: 0; border-radius: 50%; background: none; color: var(--ink); cursor: pointer; }
 .fs svg { width: 20px; height: 20px; }
 .fs:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.seg.lang { position: relative; touch-action: none; user-select: none; -webkit-user-select: none; }
+.seg.lang button { position: relative; min-width: 46px; justify-content: center; }
+.seg.lang .knob { position: absolute; top: 3px; bottom: 3px; left: 0; width: 0; border-radius: 999px; background: var(--surface); box-shadow: 0 1px 3px rgb(0 0 0 / 0.15);
+  transition: transform 0.28s cubic-bezier(0.3, 0.8, 0.25, 1), width 0.28s; pointer-events: none; }
+.seg.lang.drag .knob { transition: none; }
+.seg.lang.ready button[aria-checked="true"] { background: none; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .seg.lang .knob { transition: none; } }
 .seg.lang button { padding: 0 12px; font-weight: 600; letter-spacing: 0.06em; }
 .fs-tip { position: fixed; z-index: 60; box-sizing: border-box; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface);
   box-shadow: 0 8px 28px rgb(0 0 0 / 0.16); font: 400 0.9375rem/1.4 var(--body); color: var(--ink); }
@@ -365,7 +372,7 @@ html.embed .duo-tabs { margin-left: auto; }                              /* FM1-
   <header class="mast">
     <h1 class="mark">FM-1<span>+VA</span></h1>
     <p class="eyebrow">Émulateur FM-1</p>
-    <div class="mode"><button type="button" class="fs" aria-label="Plein écran" title="Plein écran" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="seg lang" role="radiogroup" aria-label="Langue / Language"><button type="button" role="radio" data-l="fr" lang="fr" aria-checked="true">FR</button><button type="button" role="radio" data-l="en" lang="en" aria-checked="false">EN</button></div><nav class="seg" aria-label="Un ou deux FM-1"><a href="./" aria-current="page">Solo</a><a href="?duo">Duo</a></nav></div>
+    <div class="mode"><button type="button" class="fs" aria-label="Plein écran" title="Plein écran" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="seg lang" role="radiogroup" aria-label="Langue / Language / 言語"><span class="knob" aria-hidden="true"></span><button type="button" role="radio" data-l="fr" lang="fr" aria-checked="true">FR</button><button type="button" role="radio" data-l="en" lang="en" aria-checked="false">EN</button><button type="button" role="radio" data-l="ja" lang="ja" aria-checked="false">JP</button></div><nav class="seg" aria-label="Un ou deux FM-1"><a href="./" aria-current="page">Solo</a><a href="?duo">Duo</a></nav></div>
   </header>
 
   <section class="stage" aria-label="Le FM-1">
@@ -462,7 +469,7 @@ html.embed .duo-tabs { margin-left: auto; }                              /* FM1-
           <dt>Mémoire</dt><dd>Le bouton Mémoire, sous le FM-1. Copies : la mémoire du firmware en cours (presets, patterns, projets) gardée sous un nom, pour y revenir ; charger une copie redémarre le firmware dessus. Disponible pour les firmwares natifs et émulés ; FM-1+VA a ses propres presets. Fichiers : exporter la copie choisie, exporter une sauvegarde de tout le FM-1 (copies comprises), et un seul Importer… qui reconnaît l'une ou l'autre.</dd>
           <dt>Boutons propres à un firmware</dt><dd>Certains firmwares ajoutent un bouton sous le FM-1 : Importer un son DX7 avec FM-1+VA, Échantillons avec Pigeon et zp12, Fichier MIDI avec SLOOP : un fichier .mid dans une de ses pistes, comme « Import MIDI » de son éditeur, après un aperçu de ce qui change en route. Le volet de leurs fonctions l'explique.</dd>
           <dt>Coloris</dt><dd>Les six coloris du FM-1, en pastilles sous le FM-1. Avec FM-1+VA, l'écran prend le thème assorti.</dd>
-          <dt>Solo et Duo</dt><dd>Solo et Duo, en haut de la page. Deux FM-1 à la fois, FM1-A et FM1-B, chacun avec son firmware, sa mémoire et son allumage : l'un au-dessus de l'autre en portrait, l'un ou l'autre en paysage, côte à côte au choix sur un grand écran. Tempo lié : la page donne la même horloge MIDI aux deux FM-1, au BPM choisi à côté, quel que soit leur firmware ; un PLAY seul, sur l'un ou l'autre, les lance et les arrête ensemble. FM-1+VA la suit de lui-même ; un autre firmware la suit s'il est réglé sur une horloge externe (CLK sur USB, ou TRS s'il est émulé : page CLOCK de HOME pour Felucca, GLOBAL de GLO pour Hortator), réglage à défaire ensuite pour qu'il rejoue seul. FM1-B prend FM-1+VA ou un firmware natif. FM1-B peut aussi devenir le module sample, en tête de sa liste de firmwares : il capte un son (le micro, le FM-1 voisin, un fichier, ou un onglet sur PC), le découpe en 16 tranches que jouent ses pads, le déforme à la platine et dans la zone XY, puis l'envoie à Pigeon ou à zp12 lancés dans FM1-A, ou l'enregistre en .wav ; avec le tempo lié, il suit la même horloge, et sa pastille Firmware ramène un FM-1.</dd>
+          <dt>Solo et Duo</dt><dd>Solo et Duo, en haut de la page. Deux FM-1 à la fois, FM1-A et FM1-B, chacun avec son firmware, sa mémoire et son allumage : l'un au-dessus de l'autre en portrait, l'un ou l'autre en paysage, côte à côte au choix sur un grand écran. Tempo lié : la page donne la même horloge MIDI aux deux FM-1, au BPM choisi à côté, quel que soit leur firmware ; un PLAY seul, sur l'un ou l'autre, les lance et les arrête ensemble. FM-1+VA la suit de lui-même ; un autre firmware la suit s'il est réglé sur une horloge externe (CLK sur USB, ou TRS s'il est émulé : page CLOCK de HOME pour Felucca, GLOBAL de GLO pour Hortator), réglage à défaire ensuite pour qu'il rejoue seul. FM1-B prend FM-1+VA ou un firmware natif. Le sampleur se choisit dans la section Appareil, en tête de la liste des firmwares (en Solo comme sur FM1-B) : il capte un son (le micro, le FM-1 voisin, un fichier, ou un onglet sur PC), le découpe en 16 tranches que jouent ses pads, le déforme à la platine et dans la zone XY, puis l'enregistre en .wav ou, en Duo, l'envoie à Pigeon ou à zp12 lancés dans FM1-A ; avec le tempo lié, il suit la même horloge, et sa pastille Firmware rouvre le choix Appareil.</dd>
           <dt>MIDI</dt><dd>Quand le navigateur gère le MIDI, le bouton MIDI choisit l'entrée et le canal, pour tous les firmwares et pour ce FM-1 seul ; son voyant clignote quand des messages arrivent. Un clavier MIDI branché joue le firmware chargé. Associer les potards : touchez un potard du FM-1, puis tournez celui de votre clavier MIDI ; le CC reçu lui est lié (MASTER suit la valeur, les autres tournent du même nombre de crans). Échap termine, Effacer oublie tout.</dd>
           <dt>Plein écran</dt><dd>Le bouton en haut à droite. Là où le navigateur ne le permet pas (iPhone), ajouter la page à l'écran d'accueil, par Partager puis Sur l'écran d'accueil, l'ouvre sans barre.</dd>
           <dt>Ce que le navigateur garde</dt><dd>Les presets, patterns et réglages de chaque firmware, le dernier firmware choisi, le coloris et le choix MIDI, dans ce navigateur seulement. Éteindre efface ceux du firmware actif ; avec FM-1+VA, le coloris revient aussi à Menthe. Une sauvegarde, par le bouton Mémoire, garde le tout dans un fichier.</dd>
@@ -501,15 +508,16 @@ html.embed .duo-tabs { margin-left: auto; }                              /* FM1-
 </main>
 
 <script>
-// la langue : le français est celui de la page ; l'anglais est un dictionnaire (assets/lang-en.json) appliqué au texte déjà
-// là et à tout ce que la page écrit ensuite. Le choix est gardé (fm1.lang) et suit d'un cadre du Duo à l'autre.
+// la langue : le français est celui de la page ; l'anglais et le japonais sont des dictionnaires (assets/lang-en.json, lang-ja.json) appliqués
+// au texte déjà là et à tout ce que la page écrit ensuite. Le choix est gardé (fm1.lang) et suit d'un cadre du Duo à l'autre.
 "use strict";
 (function () {
-  const KEY = "fm1.lang", root = document.documentElement, SKIP = new Set(["SCRIPT", "STYLE", "CANVAS", "TEXTAREA", "INPUT", "NOSCRIPT"]);
+  const KEY = "fm1.lang", NOTCH = ["fr", "en", "ja"], root = document.documentElement, SKIP = new Set(["SCRIPT", "STYLE", "CANVAS", "TEXTAREA", "INPUT", "NOSCRIPT"]);
   const INLINE = new Set(["A", "B", "I", "EM", "STRONG", "KBD", "CODE", "SPAN", "BR", "TSPAN", "SMALL"]);
-  const ATTRS = ["title", "aria-label", "placeholder"], listeners = [], texts = new WeakMap();
-  let lang = "fr", dict = null, subs = [], loading = null, watching = false;
-  try { if (localStorage.getItem(KEY) === "en") lang = "en"; } catch { /* le français */ }
+  const ATTRS = ["title", "aria-label", "placeholder"], listeners = [], texts = new WeakMap(), dicts = {}, pending = {};
+  let lang = "fr", dict = null, subs = [], watching = false;
+  const known = (l) => (NOTCH.includes(l) ? l : "fr");
+  try { lang = known(localStorage.getItem(KEY)); } catch { /* le français */ }
   const norm = (s) => s.replace(/\s+/g, " ").trim();
   function tr(s) {
     const k = norm(s);
@@ -546,48 +554,104 @@ html.embed .duo-tabs { margin-left: auto; }                              /* FM1-
     for (let t = w.nextNode(); t; t = w.nextNode()) if (texts.has(t)) { t.nodeValue = texts.get(t); texts.delete(t); }
   }
   const observer = new MutationObserver((list) => {
-    if (lang !== "en" || !dict) return;
+    if (lang === "fr" || !dict) return;
     for (const m of list) {
       if (m.type === "attributes") { if (m.target.isConnected) attrs(m.target); }
       else if (m.type === "characterData") visit(m.target);
       else { for (const n of m.addedNodes) visit(n); if (m.target.nodeType === 1 && m.target.isConnected) visit(m.target); }
     }
   });
-  function load() {
-    loading ??= fetch("assets/lang-en.json").then((r) => r.json()).then((d) => { dict = d; subs = (d.patterns || []).map(([re, to]) => [new RegExp(re, "u"), to]); }).catch(() => { loading = null; });
-    return loading;
+  function load(l) {
+    pending[l] ??= fetch(`assets/lang-${l}.json`).then((r) => r.json()).then((d) => { dicts[l] = d; }).catch(() => { pending[l] = null; });
+    return pending[l];
+  }
+  // le curseur FR | EN | JP : sa pastille se place sous la langue choisie
+  function place() {
+    for (const g of document.querySelectorAll(".lang")) {
+      const b = g.querySelector('button[aria-checked="true"]'), k = g.querySelector(".knob");
+      if (!b || !k || !b.offsetWidth) continue;
+      k.style.width = b.offsetWidth + "px"; k.style.transform = `translateX(${b.offsetLeft}px)`; g.classList.add("ready");
+    }
   }
   function paint() {
     root.lang = lang;
     for (const b of document.querySelectorAll(".lang button")) b.setAttribute("aria-checked", b.dataset.l === lang);
+    place();
   }
+  const meta = () => document.querySelector('meta[name="description"]');
   async function apply() {
-    if (lang === "en") {
-      await load();
-      if (lang !== "en" || !dict) return;
-      observer.disconnect();
+    const want = lang;
+    if (want !== "fr") await load(want);
+    if (lang !== want) return;                        // (un autre choix est venu pendant le chargement)
+    observer.disconnect();
+    revert();                                         // toujours repartir du français : de l'anglais au japonais aussi
+    const m = meta();
+    if (m && m.hasAttribute("data-fr")) { m.content = m.getAttribute("data-fr"); m.removeAttribute("data-fr"); }
+    if (want !== "fr" && dicts[want]) {
+      dict = dicts[want]; subs = (dict.patterns || []).map(([re, to]) => [new RegExp(re, "u"), to]);
       visit(document.body);
       observer.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS });
-      const meta = document.querySelector('meta[name="description"]');
-      if (meta && tr(meta.content)) { meta.setAttribute("data-fr", meta.content); meta.content = tr(meta.content); }
-    } else {
-      observer.disconnect();
-      revert();
-      const meta = document.querySelector('meta[name="description"][data-fr]');
-      if (meta) { meta.content = meta.getAttribute("data-fr"); meta.removeAttribute("data-fr"); }
-    }
+      if (m && tr(m.content)) { m.setAttribute("data-fr", m.content); m.content = tr(m.content); }
+    } else dict = null;
     paint();
     for (const f of listeners) f(lang);
   }
   async function set(l, save = true) {
-    if (l !== "en" && l !== "fr") return;
+    if (!NOTCH.includes(l)) return;
     lang = l;
     if (save) try { localStorage.setItem(KEY, l); } catch { /* cette session */ }
+    paint();                                          // le curseur glisse tout de suite, le texte suit quand le dictionnaire est là
     await apply();
   }
-  document.addEventListener("click", (e) => { const b = e.target.closest && e.target.closest(".lang button"); if (b) set(b.dataset.l); });
-  addEventListener("storage", (e) => { if (e.key === KEY && (e.newValue === "en" ? "en" : "fr") !== lang) set(e.newValue === "en" ? "en" : "fr", false); });
-  window.FM1LANG = { get: () => lang, set, on: (f) => listeners.push(f), text: (fr) => (lang === "en" && tr(fr)) || fr,
+  // un clic sur la langue choisie fait avancer le curseur d'un cran (FR, EN, JP, FR…) ; sur une autre, il va à elle ; au clavier, la flèche
+  let dragged = false;
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest(".lang button");
+    if (!b) return;
+    if (dragged) { dragged = false; return; }
+    set(b.dataset.l === lang && e.detail > 0 ? NOTCH[(NOTCH.indexOf(lang) + 1) % NOTCH.length] : b.dataset.l);
+  });
+  document.addEventListener("keydown", (e) => {
+    const b = e.target.closest && e.target.closest(".lang button");
+    if (!b || !["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(e.key)) return;
+    e.preventDefault();
+    const to = NOTCH[Math.max(0, Math.min(NOTCH.length - 1, NOTCH.indexOf(lang) + (e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 1)))];
+    set(to); document.querySelector(`.lang button[data-l="${to}"]`)?.focus();
+  });
+  // ou on le tire : la pastille suit le doigt au pixel près, puis se cale sur la langue la plus proche
+  let drag = null;
+  document.addEventListener("pointerdown", (e) => {
+    const g = e.target.closest && e.target.closest(".lang");
+    const k = g && g.querySelector(".knob"), cur = g && g.querySelector('button[aria-checked="true"]');
+    if (!g || !k || !cur || (e.pointerType === "mouse" && e.button)) return;
+    const bs = [...g.querySelectorAll("button[data-l]")];
+    drag = { g, k, bs, id: e.pointerId, x0: e.clientX, from: cur.offsetLeft, lo: bs[0].offsetLeft, hi: bs[bs.length - 1].offsetLeft, x: cur.offsetLeft, on: false };
+  });
+  addEventListener("pointermove", (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = e.clientX - drag.x0;
+    if (!drag.on) {
+      if (Math.abs(dx) < 5) return;
+      drag.on = true; drag.g.classList.add("drag");
+      try { drag.g.setPointerCapture(e.pointerId); } catch { /* sans capture */ }
+    }
+    drag.x = Math.max(drag.lo, Math.min(drag.hi, drag.from + dx));
+    drag.k.style.transform = `translateX(${drag.x}px)`;
+  });
+  const drop = (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const d = drag; drag = null;
+    if (!d.on) return;
+    d.g.classList.remove("drag");
+    dragged = true; setTimeout(() => { dragged = false; }, 60);   // (le clic qui suit le lâcher n'est pas un clic)
+    const near = d.bs.reduce((a, b) => (Math.abs(b.offsetLeft - d.x) < Math.abs(a.offsetLeft - d.x) ? b : a));
+    if (near.dataset.l === lang) place(); else set(near.dataset.l);
+  };
+  addEventListener("pointerup", drop); addEventListener("pointercancel", drop);
+  addEventListener("resize", place);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
+  addEventListener("storage", (e) => { if (e.key === KEY && known(e.newValue) !== lang) set(known(e.newValue), false); });
+  window.FM1LANG = { get: () => lang, set, on: (f) => listeners.push(f), text: (fr) => (lang !== "fr" && tr(fr)) || fr,
     // pour dresser le dictionnaire : les textes que la page montre en ce moment, tels que le traducteur les lit
     keys() {
       const out = new Set();
@@ -602,7 +666,7 @@ html.embed .duo-tabs { margin-left: auto; }                              /* FM1-
       return [...out];
     } };
   paint();
-  if (lang === "en") apply();
+  if (lang !== "fr") apply(); else place();
 })();
 </script>
 <script type="text/worklet" id="engine-src">
@@ -6686,7 +6750,7 @@ function buildPanel(fw) {
     if (!ficheDetails.open) return;
     const loadFiche = (key) => { if (!fiches.has(key)) fiches.set(key, fetch(`firmwares/fiches/${key}.json`).then((r) => { if (r.status === 404) return null; if (!r.ok) throw new Error(r.status); return r.json(); })); return fiches.get(key); };
     let x;
-    try { x = (FM1LANG.get() === "en" && await loadFiche("en/" + id)) || await loadFiche(id); }   // l'anglais des firmwares natifs, sinon la fiche française
+    try { x = (FM1LANG.get() !== "fr" && await loadFiche("en/" + id)) || await loadFiche(id); }   // l'anglais des firmwares natifs (aussi en japonais, faute de fiches japonaises), sinon la fiche française
     catch { fiches.delete(id); fiches.delete("en/" + id); if (my === ficheSeq) ficheMessage("Fiche indisponible pour le moment."); return; }
     if (my !== ficheSeq) return;
     if (x) renderFiche(x); else ficheMessage("Pas de fiche pour ce firmware pour l'instant.");
@@ -7534,7 +7598,7 @@ registerProcessor("duo-horloge", DuoClock);
           <button type="button" role="radio" data-v="one">Un à la fois</button>
         </div>
       </div>
-      <div class="mode"><button type="button" class="fs" aria-label="Plein écran" title="Plein écran" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="seg lang" role="radiogroup" aria-label="Langue / Language"><button type="button" role="radio" data-l="fr" lang="fr" aria-checked="true">FR</button><button type="button" role="radio" data-l="en" lang="en" aria-checked="false">EN</button></div><nav class="seg" aria-label="Un ou deux FM-1"><a href="./">Solo</a><a href="?duo" aria-current="page">Duo</a></nav></div>
+      <div class="mode"><button type="button" class="fs" aria-label="Plein écran" title="Plein écran" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="seg lang" role="radiogroup" aria-label="Langue / Language / 言語"><span class="knob" aria-hidden="true"></span><button type="button" role="radio" data-l="fr" lang="fr" aria-checked="true">FR</button><button type="button" role="radio" data-l="en" lang="en" aria-checked="false">EN</button><button type="button" role="radio" data-l="ja" lang="ja" aria-checked="false">JP</button></div><nav class="seg" aria-label="Un ou deux FM-1"><a href="./">Solo</a><a href="?duo" aria-current="page">Duo</a></nav></div>
     </div>
     <div class="duo-stage"><iframe name="a" title="FM1-A" src="?fm1=a" allow="midi; autoplay; microphone; display-capture"></iframe><iframe name="b" title="FM1-B" src="${keep("b") === "sample" ? "sample.html?fm1=b" : "?fm1=b"}" allow="midi; autoplay; microphone; display-capture"></iframe></div>`;
   document.body.append(root);
