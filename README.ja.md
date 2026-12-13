@@ -21,7 +21,7 @@
 
 ## 仕組み
 
-- **ネイティブ 101 ファームウェア**：GitHub Action がソースから WebAssembly にコンパイルします（[性能](docs/performance.md)）。ソース非公開の Orrery は、作者のビルドを実行します。
+- **ネイティブ 102 ファームウェア**：GitHub Action がソースから WebAssembly にコンパイルします（[性能](docs/performance.md)）。ソース非公開の Orrery は、作者のビルドを実行します。
 - **エミュレート 43**：[fm1-emu](https://github.com/joakimeriksson/fm1-emu)（Joakim Eriksson）上で動作。コミット `12d6b57` に固定しています。
 - **FM-1+VA** は Baud Girl のマニュアルから書き起こしたもので、彼女のファームウェアは再配布していません。
 - `.fwsc` パッケージは各作者のもので、SHA-256 で検証しています（[カタログ](firmwares/catalogue.json)、[検証](docs/verification.md)）。

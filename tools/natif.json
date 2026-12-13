@@ -821,6 +821,15 @@
    "construction": "mkdir -p app/build && cp -r emu app/build/emu && cp licenses/THIRD_PARTY_NOTICES.md LICENSE.txt && python3 \"$HERE/tools/worklets/fm1base_bundle.py\" app/build/emu natif-orrery",
    "wasm": "app/build/emu/app.wasm",
    "dialecte": "base"
+  },
+  {
+   "id": "walzwerk",
+   "depot": "hacha/walzwerk",
+   "commit": "1c7ea117c880d85e1592e18ed0bbf952556b9561",
+   "script": "base/tools/build.py",
+   "construction": "python3 base/tools/build.py app --web && python3 \"$HERE/tools/worklets/fm1base_bundle.py\" app/build/emu natif-walzwerk",
+   "wasm": "app/build/emu/app.wasm",
+   "dialecte": "base"
   }
  ]
 }

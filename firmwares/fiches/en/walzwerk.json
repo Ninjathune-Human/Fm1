@@ -1,0 +1,110 @@
+{
+ "id": "walzwerk",
+ "resume": "A techno groovebox that plays along with you: eleven tracks (kick, bass, percussion, a hypnotic line, chords, atmosphere) on a step sequencer with per-step locks, six styles from minimal to industrial, and three modes, MANUAL, FLOW and AUTO (a set that blends songs one into the next).",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "Previous page of the button; on SEQ it goes round TRIG, STEP and the LOCK pages."
+  },
+  {
+   "commande": "OCT+",
+   "role": "Next page of the button, round and round."
+  },
+  {
+   "commande": "FX",
+   "role": "DELAY, REVERB and MASTER pages (the filter for the whole mix); the black keys mute and unmute the tracks."
+  },
+  {
+   "commande": "SEL",
+   "role": "MIX page: the chosen track's level; its black key mutes or unmutes it."
+  },
+  {
+   "commande": "ENV",
+   "role": "The track's envelopes, ENV 1 to 3."
+  },
+  {
+   "commande": "LFO",
+   "role": "The track's modulation, LFO 1 and 2."
+  },
+  {
+   "commande": "EDIT",
+   "role": "The chosen track's sound, on two pages (EDIT 1 and EDIT 2)."
+  },
+  {
+   "commande": "GLO",
+   "role": "Global settings; SAVE keeps them."
+  },
+  {
+   "commande": "HOME",
+   "role": "The eleven tracks as lanes of steps and four knobs: ENERGY, SPACE, DRIVE, MODE. A second press opens AUTO, then AUTO ARC."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Opens the list to keep the song; on GLO, keeps the settings."
+  },
+  {
+   "commande": "ARP",
+   "role": "Arpeggiator for the melodic tracks (LOW, LOOP, STAB, ATMOS), on two pages."
+  },
+  {
+   "commande": "SEQ",
+   "role": "Sequencer: TRIG, STEP and the LOCK 1 to 4 pages for each step's own value."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Plays or stops, at the next beat; held while it plays, it stops where the phrase ends."
+  },
+  {
+   "commande": "REC",
+   "role": "Writes what you turn into the track."
+  },
+  {
+   "commande": "SELECT",
+   "role": "Moves along the chosen track (the step, the window of 16 steps); on AUTO ARC it chooses the column."
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Shows the songs; a key takes the one chosen."
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "Picks the track, on every page."
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "On HOME: 1 FILL, 2 BREAK, 3 DROP, 4 NEXT (the next song, blended in). Elsewhere they switch the window's steps on and off."
+  },
+  {
+   "commande": "Touches noires",
+   "role": "Pick the track, KICK to ATMOS, left to right; on the FX pages they mute and unmute the tracks."
+  }
+ ],
+ "gestes": [
+  "On HOME, turn MODE (K4) to AUTO while it plays: a set of songs blended one into the next, which you can take back at any moment.",
+  "Hold PLAY while it plays: it stops where the phrase ends.",
+  "ENERGY (K1) turned down in MANUAL silences the tracks that need more energy; in FLOW and AUTO it sets what comes in and drops out."
+ ],
+ "modes": [
+  {
+   "nom": "MANUAL",
+   "texte": "Everything plays as written; nothing is changed for you."
+  },
+  {
+   "nom": "FLOW",
+   "texte": "Walzwerk arranges the song: parts come in and drop out with the phrases, with breaks, fills and the odd effect. The default."
+  },
+  {
+   "nom": "AUTO",
+   "texte": "A DJ-like set: songs blended one into the next, with a length and a seed you set."
+  }
+ ],
+ "a_savoir": [
+  "Walzwerk reads nothing another firmware saved (projects, presets, samples): back up before installing it on an FM-1.",
+  "The panel plays the firmware; the settings and songs kept in the browser do not go to the device."
+ ],
+ "source": {
+  "url": "https://github.com/hacha/walzwerk/blob/1c7ea117c880d85e1592e18ed0bbf952556b9561/app/docs/MANUAL.md",
+  "commit": "1c7ea117c880d85e1592e18ed0bbf952556b9561"
+ },
+ "d_apres_le_code": false
+}

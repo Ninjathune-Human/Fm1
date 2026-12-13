@@ -1,0 +1,110 @@
+{
+ "id": "walzwerk",
+ "resume": "Groovebox techno qui joue avec vous : onze pistes (kick, basse, percussions, ligne hypnotique, accords, atmosphère) sur un séquenceur à pas avec verrous par pas, six styles du minimal à l'industriel, trois modes MANUAL, FLOW et AUTO (un set qui enchaîne les morceaux).",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "Page précédente du bouton ; sur SEQ, elle fait le tour de TRIG, STEP et des pages LOCK."
+  },
+  {
+   "commande": "OCT+",
+   "role": "Page suivante du bouton, en boucle."
+  },
+  {
+   "commande": "FX",
+   "role": "Pages DELAY, REVERB et MASTER (le filtre de tout le mix) ; les touches noires coupent et rétablissent les pistes."
+  },
+  {
+   "commande": "SEL",
+   "role": "Page MIX : niveau de la piste choisie ; sa touche noire la coupe ou la rétablit."
+  },
+  {
+   "commande": "ENV",
+   "role": "Enveloppes ENV 1 à 3 de la piste."
+  },
+  {
+   "commande": "LFO",
+   "role": "Modulations LFO 1 et 2 de la piste."
+  },
+  {
+   "commande": "EDIT",
+   "role": "Le son de la piste choisie, sur deux pages (EDIT 1 et EDIT 2)."
+  },
+  {
+   "commande": "GLO",
+   "role": "Réglages globaux ; SAVE les garde."
+  },
+  {
+   "commande": "HOME",
+   "role": "Les onze pistes en lignes de pas et quatre boutons : ENERGY, SPACE, DRIVE, MODE. Un second appui ouvre AUTO, puis AUTO ARC."
+  },
+  {
+   "commande": "SAVE",
+   "role": "Ouvre la liste pour garder le morceau ; sur GLO, garde les réglages."
+  },
+  {
+   "commande": "ARP",
+   "role": "Arpégiateur des pistes mélodiques (LOW, LOOP, STAB, ATMOS), sur deux pages."
+  },
+  {
+   "commande": "SEQ",
+   "role": "Séquenceur : TRIG, STEP et les pages LOCK 1 à 4 pour la valeur propre à chaque pas."
+  },
+  {
+   "commande": "PLAY",
+   "role": "Lance ou arrête, au prochain temps ; maintenu pendant la lecture, il arrête à la fin de la phrase."
+  },
+  {
+   "commande": "REC",
+   "role": "Écrit dans la piste ce que vous tournez."
+  },
+  {
+   "commande": "SELECT",
+   "role": "Avance le long de la piste choisie (le pas, la fenêtre de 16 pas) ; sur AUTO ARC, choisit la colonne."
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Montre les morceaux ; une touche prend celui qui est choisi."
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "Choisit la piste, sur toutes les pages."
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "Sur HOME : 1 FILL, 2 BREAK, 3 DROP, 4 NEXT (le morceau suivant, fondu). Ailleurs, elles allument et éteignent les pas de la fenêtre."
+  },
+  {
+   "commande": "Touches noires",
+   "role": "Choisissent la piste, de KICK à ATMOS, de gauche à droite ; sur les pages FX, elles coupent et rétablissent les pistes."
+  }
+ ],
+ "gestes": [
+  "Sur HOME, tourner MODE (K4) sur AUTO pendant la lecture : un set de plusieurs morceaux fondus l'un dans l'autre, à reprendre en main à tout moment.",
+  "PLAY maintenu pendant la lecture : l'arrêt se fait à la fin de la phrase.",
+  "ENERGY (K1) vers le bas en MANUAL fait taire les pistes qui demandent plus d'énergie ; en FLOW et AUTO, il règle ce qui entre et sort."
+ ],
+ "modes": [
+  {
+   "nom": "MANUAL",
+   "texte": "Tout joue comme écrit, rien n'est changé pour vous."
+  },
+  {
+   "nom": "FLOW",
+   "texte": "Walzwerk arrange le morceau : des parties entrent et sortent avec les phrases, avec des breaks, des fills et des effets de temps en temps. C'est le mode par défaut."
+  },
+  {
+   "nom": "AUTO",
+   "texte": "Un set à la DJ : les morceaux sont enchaînés en fondu, avec une durée et un tirage réglables."
+  }
+ ],
+ "a_savoir": [
+  "Walzwerk ne lit rien de ce qu'un autre firmware a enregistré (projets, presets, échantillons) : sauvegardez avant de l'installer sur un FM-1.",
+  "Le panneau joue le firmware ; ses réglages et morceaux gardés dans le navigateur ne passent pas sur l'appareil."
+ ],
+ "source": {
+  "url": "https://github.com/hacha/walzwerk/blob/1c7ea117c880d85e1592e18ed0bbf952556b9561/app/docs/MANUAL.md",
+  "commit": "1c7ea117c880d85e1592e18ed0bbf952556b9561"
+ },
+ "d_apres_le_code": false
+}

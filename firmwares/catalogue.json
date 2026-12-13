@@ -3550,6 +3550,29 @@
    "natif_seulement": true,
    "horloge_midi": false,
    "tempo_lie": false
+  },
+  {
+   "id": "walzwerk",
+   "nom": "Walzwerk",
+   "version": "1.0",
+   "auteur": "hacha",
+   "categories": [
+    "Groovebox"
+   ],
+   "licence": "GPL-3.0-only",
+   "beta": false,
+   "fichier": "firmwares/walzwerk.fwsc",
+   "sha256": "b5d964a7ff7d5af2668312234ec21a746adab80a897592c63a6ecb07e7ea4500",
+   "taille": 616003,
+   "depot": "https://github.com/hacha/walzwerk",
+   "commit_source": "1c7ea117c880d85e1592e18ed0bbf952556b9561",
+   "source_c": null,
+   "description": "A techno groovebox that plays along with you: eleven tracks (drums, bass, a hypnotic line, chords and a held atmosphere) on a step sequencer with per-step locks, in six styles from minimal to industrial. It brings parts in and out, marks the phrases, throws effects and can blend songs into a whole set; you can step in at any moment.",
+   "emulateur_fm1emu": "fonctionne selon fm1-emu",
+   "paquet_en_ligne": "https://thefirmwarehub.com/fw/walzwerk-1.0.fwsc",
+   "provenance_paquet": "release download/v1.0/walzwerk-1.0.fwsc",
+   "horloge_midi": false,
+   "tempo_lie": false
   }
  ]
 }
