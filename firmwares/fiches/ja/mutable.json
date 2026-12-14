@@ -1,0 +1,90 @@
+{
+ "id": "mutable",
+ "resume": "自由に割り当てられる 6 トラックと、Mutable Instruments の Plaits、Rings、Elements から一部を取り入れた 12 のサウンドエンジン:224 の工場出荷サウンドと 76 の Biome(自ら展開していく小さなサウンドの世界)、生成されたリズム、グラニュラーバス、共有ディレイとルーム。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤を 1 オクターブ下げます。シーケンスのノートは変わりません。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤を 1 オクターブ上げます。シーケンスのノートは変わりません。"
+  },
+  {
+   "commande": "FX",
+   "role": "GRANULAR BUS、TAPE / MOTION、SHARED SPACE、MARBLES / TIDES / WARPS のページを順に。GRANULAR BUS では:K1 ミックス、K2 グレインの長さ、K3 位置、K4 フィードバック。"
+  },
+  {
+   "commande": "SEL",
+   "role": "選んだトラックをミュートまたは解除します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "最後のバリエーションを取り消します。1 つだけ保持されます。"
+  },
+  {
+   "commande": "LFO",
+   "role": "グラニュラーメモリーをフリーズします:クラウドは鳴り続けます。もう一度押すと、録音が再開します。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "トラックの SOUND、VELVET FILTER、ENVELOPE / BLOOM、MIX / NOTES、GLOBAL MIXER のページを順に。"
+  },
+  {
+   "commande": "GLO",
+   "role": "HARMONY / GLOBAL、QUALITY / SYSTEM、LOOK / STARTUP、MIDI / PERFORMANCE、USER BANKS のページ。"
+  },
+  {
+   "commande": "HOME",
+   "role": "LIVE BIOME ページ:K1 DENSITY(イベントの数)、K2 MOTION(メロディーの動き)、K3 COLOUR(明るさまたは暗さ)、K4 SPACE(グラニュラーのレベル)。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "Biome と設定を保存します。停止中、内部クロックのときだけです。"
+  },
+  {
+   "commande": "ARP",
+   "role": "ランダムシードをロックします:同じシードが繰り返されます。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "RHYTHM、GROOVE / REPEATS、BASS / MOTIFS、PHRASE / NOTES のページ。RHYTHM では:ヒット、長さ、ローテーション、K4 でイベントの確率。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始と停止:停止中は、音が自然に減衰します。もう一度開始すると、シーケンスが最初から始まります。"
+  },
+  {
+   "commande": "REC",
+   "role": "シードとリズムの新しいバリエーション。QUALITY / SYSTEM と MIDI / PERFORMANCE では:パニック、テープも含めてすべてが無音になります。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "6 つのトラックのひとつを選びます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "ページによって、トラックの 224 のサウンドのひとつ、または 76 の Biome(または Blank)のひとつ:下のバーに PRESET: TONE または PRESET: BIOME と表示されます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "選んだトラックのサウンドエンジン(12)を変更し、SOUND ページを開きます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "選んだトラックを演奏します。最初のキーは F3 です。"
+  }
+ ],
+ "gestes": [
+  "ボタンを押し続ける:そのヘルプが表示されるだけで、他の効果はありません。離しても何も起きません。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "グラニュラーのオーディオは保存されません。"
+ ],
+ "source": {
+  "url": "https://github.com/kidbee85-beep/mutable-dreams/blob/04cf468420f4325f6bdbbecfd59695b06c481a8a/Mutable-Dreams-1.1-Source.zip",
+  "commit": "04cf468420f4325f6bdbbecfd59695b06c481a8a"
+ },
+ "d_apres_le_code": true
+}

@@ -1,0 +1,103 @@
+{
+ "id": "cutador",
+ "resume": "Cut-A-Dor はスクラッチ DJ とビートメイカーのためのビート道場です:16 のリズムファミリーにわたるブーンバップ、ローファイ、ブレイクス、8 レーン 32 ステップのシーケンサー、小節ごとにテープへ録音するパンチイン・エフェクト、ベースボイス。鍵盤には DJ、DRUM、BREAK の 3 つのモードがあります。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "前の鍵盤モード(離したとき)。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "次の鍵盤モード(離したとき)。OCT- と OCT+ の同時押しはレスキュー用に予約されています。"
+  },
+  {
+   "commande": "FX",
+   "role": "Punch FX、次に Tape Color。"
+  },
+  {
+   "commande": "SEL",
+   "role": "次の鍵盤モード:DJ、DRUM、BREAK。"
+  },
+  {
+   "commande": "ENV",
+   "role": "FX Tape、録音したエフェクトのテープ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "Sound Crate、サウンド。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "MIX、次に Beat DNA。"
+  },
+  {
+   "commande": "GLO",
+   "role": "SETUP(キーのライト、グロー、モーション、ホーム画面)、次に MIDI Sync。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Live、DJ モード。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "停止中にプロジェクトを保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "タップテンポ。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Step Dojo、次に Parts。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始または停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "FX Tape を開き、パンチをテープに録音します。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ページを順に進みます。ヘルプ画面ではそのカードを切り替えます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "キット。Step Dojo ではステップ、Parts ではパート、MIX ではトラックです。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "次の小節で、新しいグルーヴ(一方向)またはミューテーション(逆方向)。Step Dojo ではトラックをやり直すか取り消し、MIX では取り消します。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "DJ では:Roll、Stutter、Reverse、Brake、Filter、Echo、Crush、Gate、Lock、New、Fill、A、B、Drop、Undo、Clean。Step Dojo では 16 のステップです。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "最初の 8 つが 8 トラックをミュートし、最後の 3 つが Tap、Tape、Undo。Step Dojo では、1〜8 でトラックを選びます。"
+  }
+ ],
+ "gestes": [
+  "ページボタンを 0.7 秒押し続ける:そのヘルプカードが画面に出ます(SELECT または PRESETS で切り替え)。"
+ ],
+ "modes": [
+  {
+   "nom": "ページ",
+   "texte": "Live Dojo、Beat DNA、Punch FX、FX Tape、Parts、Sound Crate、Tape Color、MIDI Sync、Step Dojo、Drum Mix、Setup。4 つのノブは表示されたラベルに従います。"
+  }
+ ],
+ "a_savoir": [
+  "MIDI:USB クロック出力(Start、Stop、Continue 付き)、USB またはジャックから MIDI 入力。"
+ ],
+ "source": {
+  "url": "https://github.com/kidbee85-beep/cut-a-dor-release/blob/d9799abb84fef0cc59deb05e2f6a4c41032c32f1/README.md",
+  "commit": "d9799abb84fef0cc59deb05e2f6a4c41032c32f1"
+ },
+ "d_apres_le_code": true
+}

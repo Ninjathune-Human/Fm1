@@ -1,0 +1,44 @@
+{
+ "id": "fmini",
+ "resume": "ミニモーグ Model D のエミュレーション:3 つのオシレーター、ラダーフィルター、コンター、エフェクト、アルペジエーター、16 ノートのシーケンサー。100 のプリセットと 32 のユーザースロットを備えます。",
+ "commandes": [
+  {
+   "commande": "FX",
+   "role": "エフェクトのページ(リバーブ、ディレイ、コーラス、ドライブ)。EDIT でエフェクトの 4 つのパラメーターが開き、FX をもう一度押すと次のエフェクトへ進みます。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "FX ページで、エフェクトの 4 つのパラメーターを開きます。"
+  },
+  {
+   "commande": "GLO",
+   "role": "グローバル設定:MIDI 入力、チャンネル、ピッチベンド幅、MIDI コントロールの一覧。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "エンコーダーで名前を入力したあと、プリセットをスロット U01〜U32 に保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "1 回押すと、アルペジエーターのオン/オフを切り替えます。押し続けると、HOLD がオンになります。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "シーケンサーを開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "シーケンサーの録音を待機状態にします(最大 16 ノート)。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "a_savoir": [
+  "パネルには複数のページ(CTRL、OSC、MIX、FILT、F.ENV、A.ENV、FX)がありますが、読んだドキュメントには、どのボタンがどれを開くかは書かれていません。"
+ ],
+ "source": {
+  "url": "https://github.com/ruppert/fmini-1/blob/ab0f5c83d9c3b8cf10fd2f9ef3dc760a06c3abb3/docs/index.html",
+  "commit": "ab0f5c83d9c3b8cf10fd2f9ef3dc760a06c3abb3"
+ },
+ "d_apres_le_code": false
+}

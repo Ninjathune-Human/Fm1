@@ -1,0 +1,66 @@
+{
+ "id": "ghoulbox",
+ "resume": "GHOULBOX は、ダークで中世的なファンタジーのダンジョンシンセ・ファームウェアで、Felucca のフォークです:FM-1 は、すぐ演奏できるシーン(ニ短調、72 BPM)で起動し、ハーディガーディを含む 59 のサウンドがあります。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "電源投入時に押し続けると、USB レスキューモードが始まります。"
+  },
+  {
+   "commande": "FX",
+   "role": "TAPE ページ:使い込んだカセット、CRSH、洞窟の残響(AMB)、松明のはぜる音(CRKL)。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "サウンド設定。RING ページ(無音の間も響くドローン)は、DRONE と WHEEL のあとにあります。"
+  },
+  {
+   "commande": "GLO",
+   "role": "押し続ける:ドローンロック(ジェスチャー参照)。SELECT と一緒に:テンポ。"
+  },
+  {
+   "commande": "HOME",
+   "role": "押し続けると、メニュー(SYSTEM、MIDI、CONTROL)が開きます。HOME で押すと、MIXER、CLOCK、KEYS、次に DREAM に進みます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "フレーズ(PHRASES)を開きます。FREEZE のあとに押し続けると、フリーズを取り消します。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサー。押し続けてから F4(FREEZE):最後の DREAM の再生パスを、選んだトラックにフリーズします。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "電源投入時のシーンの音楽を始めます。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "GURDY トラックで COUP が CRANK のとき、クランクになります:速く回すほど、大きく明るくなります。"
+  }
+ ],
+ "gestes": [
+  "GLO を押し続けて F#4、G#4、A#4、C#5:トラック 1〜4 をロックし、弾いたコードが離したあとも鳴り続けます。",
+  "SEQ を押し続けて F4:FREEZE、トラックのステップが、最後の DREAM のパスで演奏された内容になります。",
+  "電源投入時に OCT- を押し続ける:USB レスキューモード。"
+ ],
+ "modes": [
+  {
+   "nom": "DREAM",
+   "texte": "MIXER、CLOCK、KEYS(HOME の押下)のあとのページ。MOOD を選んでキーを押すと、FM-1 がそのキーで 4 つのトラックのための、ゆったりとした曲を作曲します。EVOL で自らどんどん変化し、DENS が密度を、DRFT が変化の頻度を設定します。4 つのトラックのパターンを置き換えます(先に確認があります)。"
+  },
+  {
+   "nom": "シーン",
+   "texte": "MENU > SYSTEM > SCENE で、電源投入時に FM-1 が演奏するものを選びます:DUNGEON(初期設定)、CRYPT、TAVERN、CHAPEL、BLANK。"
+  }
+ ],
+ "a_savoir": [
+  "README には、Felucca から継承した基本のコントロール(シーケンサー、メニュー、エンジン)の説明はなく、Felucca の README を案内しています。",
+  "USB オーディオは 44.1 kHz のみです。"
+ ],
+ "source": {
+  "url": "https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/blob/9f2b9a22e456d7fe9552b40f7a1d0c13200913bb/README.md",
+  "commit": "9f2b9a22e456d7fe9552b40f7a1d0c13200913bb"
+ },
+ "d_apres_le_code": false
+}

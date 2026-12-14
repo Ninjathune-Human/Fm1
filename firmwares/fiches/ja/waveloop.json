@@ -1,0 +1,74 @@
+{
+ "id": "waveloop",
+ "resume": "Arturia MiniLab 3 から演奏する Felucca:トラックフェーダー、マスター DJ フィルター、瞬間エフェクトパッド、バンクごとに 32 のサウンド、進化する 12 のソング。FM-1 のパネルは Felucca のままです:4 トラック、64 ステップのシーケンサー、13 のエンジン。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。アクションとダイアログでは、戻ります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。アクションとダイアログでは、決定です。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトのページ。押し続ける:FX レイヤー(リピート、リバース、スイープ、テープストップ、フリーズ、ハーモナイザー)。"
+  },
+  {
+   "commande": "SEL",
+   "role": "ドキュメントでは SCL と印刷されています。スケールのページ、次にコードのページ。押し続ける:SCL レイヤー。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "サウンド編集のページ。押し続ける:EDIT レイヤー。"
+  },
+  {
+   "commande": "GLO",
+   "role": "グローバルのページ。押し続ける:GLO レイヤー。"
+  },
+  {
+   "commande": "HOME",
+   "role": "ホーム画面に戻ります。押し続ける:メニュー。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "サウンドを保存するには:停止し、SAVE をタップし、KNOB 1 でスロットを選び、OCT+ を 2 回押します。押し続ける:取り消し(UNDO)。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサーのページ。押し続ける:ソング。"
+  },
+  {
+   "commande": "REC",
+   "role": "すべてのページで録音します。STEP、PATTERN、CHANCE で押し続けると、トラックのシーケンスを消去します(OCT+ で確定)。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "リストでないすべてのページで、サウンドを変更します。SEQ のページでは、ステップのカーソルを動かします。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "すべてのページで、トラックを選びます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "選んだトラックを演奏します。"
+  }
+ ],
+ "gestes": [
+  "レイヤーのボタンを 2 回タップする:レイヤーが開いたままになります。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "MIDI の追加機能は MiniLab 3 に由来します:そのセットアップは別に説明されています(controllers/MiniLab-3.md)が、この資料はそれを読んでいません。"
+ ],
+ "source": {
+  "url": "https://github.com/ELI7VH/Felucca/blob/7bce76090a076cf488ac03b53c83960b7c14e81e/README.md",
+  "commit": "7bce76090a076cf488ac03b53c83960b7c14e81e"
+ },
+ "d_apres_le_code": false
+}

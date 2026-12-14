@@ -89,7 +89,7 @@ En Solo comme sur FM1-B (Duo), section Appareil en tête de la liste des firmwar
 | SPAMPY | Spampy-Droid | GPL-3.0 | [2890828](https://github.com/Spampy-Droid/SPAMPY-0.0-r949/tree/2890828d80fea234b28244ef482b9532f77ef8c7) | vérifié, bêta |
 | Tessera | Theo Dainis (Rastapopolix) | GPL-3.0 | [49d0475](https://github.com/Rastapopolix/tessera/tree/49d0475c307edf4a4686f2c3892f1cb657969bcf) | fonctionne, natif |
 | TRIBE | apiel | GPL-3.0 | [29664b2](https://github.com/apiel/fm1-tribe/tree/29664b28c9d8b8eb043de0739bf9dd64869958c4) | fonctionne, bêta, natif |
-| Walzwerk | hacha | GPL-3.0-only | [1c7ea11](https://github.com/hacha/walzwerk/tree/1c7ea117c880d85e1592e18ed0bbf952556b9561) | non évalué |
+| Walzwerk | hacha | GPL-3.0-only | [1c7ea11](https://github.com/hacha/walzwerk/tree/1c7ea117c880d85e1592e18ed0bbf952556b9561) | fonctionne |
 | WaveLoop FM-1 | ELI7VH | GPL-3.0 | [7bce760](https://github.com/ELI7VH/Felucca/tree/7bce76090a076cf488ac03b53c83960b7c14e81e) | fonctionne, natif |
 | winampFM Synth | Hericdk | GPL-3.0 | [54575a4](https://github.com/hericdk/winampFM/tree/54575a4bb81e2769bd3f4ae03d0af5e80785b7cf) | fonctionne, bêta |
 | X0X | Charles Vestal | GPL-3.0 | [512c0da](https://github.com/charlesvestal/fm1-x0x/tree/512c0daaf25f82c5b70e9eceee195864e7da378c) | fonctionne, natif |

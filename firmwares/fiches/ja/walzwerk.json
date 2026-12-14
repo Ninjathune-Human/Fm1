@@ -1,0 +1,110 @@
+{
+ "id": "walzwerk",
+ "resume": "あなたと一緒に演奏するテクノ・グルーヴボックス。キック、ベース、パーカッション、催眠的なライン、コード、アトモスフィアの 11 トラックを、ステップごとのロック付きステップシーケンサーで鳴らします。ミニマルからインダストリアルまで 6 つのスタイルと、MANUAL・FLOW・AUTO の 3 つのモード(曲を次々とつなぐセット)を備えます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "ノブの前のページ。SEQ では TRIG、STEP、LOCK の各ページを順に巡ります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "ノブの次のページ。ぐるぐる回ります。"
+  },
+  {
+   "commande": "FX",
+   "role": "DELAY、REVERB、MASTER の各ページ(ミックス全体のフィルター)。黒鍵でトラックをミュート/解除します。"
+  },
+  {
+   "commande": "SEL",
+   "role": "MIX ページ:選んだトラックのレベル。その黒鍵でミュート/解除します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "トラックのエンベロープ、ENV 1〜3。"
+  },
+  {
+   "commande": "LFO",
+   "role": "トラックのモジュレーション、LFO 1 と 2。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "選んだトラックの音色。EDIT 1 と EDIT 2 の 2 ページ。"
+  },
+  {
+   "commande": "GLO",
+   "role": "全体設定。SAVE で保存します。"
+  },
+  {
+   "commande": "HOME",
+   "role": "11 トラックをステップのレーンで表示し、4 つのノブ ENERGY、SPACE、DRIVE、MODE を使います。もう一度押すと AUTO、次に AUTO ARC が開きます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "曲を保存するリストを開きます。GLO では設定を保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "メロディ系トラック(LOW、LOOP、STAB、ATMOS)用のアルペジエーター。2 ページ。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサー:TRIG、STEP、そして各ステップ固有の値を持つ LOCK 1〜4 ページ。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "次の拍で再生/停止します。再生中に押し続けると、フレーズの終わりで止まります。"
+  },
+  {
+   "commande": "REC",
+   "role": "回した内容をトラックに書き込みます。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "選んだトラックに沿って進みます(ステップ、16 ステップの窓)。AUTO ARC では列を選びます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "曲の一覧を表示します。鍵盤を押すと、選んだ曲を読み込みます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "すべてのページで、トラックを選びます。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "HOME では 1 FILL、2 BREAK、3 DROP、4 NEXT(次の曲へフェードでつなぐ)。それ以外のページでは、窓の中のステップをオン/オフします。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "トラックを KICK から ATMOS まで左から順に選びます。FX ページではトラックをミュート/解除します。"
+  }
+ ],
+ "gestes": [
+  "HOME で再生中に MODE(K4)を AUTO に回すと、複数の曲が次々とつながるセットになります。いつでも自分の手に取り戻せます。",
+  "再生中に PLAY を押し続けると、フレーズの終わりで止まります。",
+  "MANUAL で ENERGY(K1)を下げると、より多くのエネルギーを要するトラックが静まります。FLOW と AUTO では、何を入れて何を抜くかを決めます。"
+ ],
+ "modes": [
+  {
+   "nom": "MANUAL",
+   "texte": "書かれたとおりにすべてが鳴ります。あなたに代わって変更されるものはありません。"
+  },
+  {
+   "nom": "FLOW",
+   "texte": "Walzwerk が曲をアレンジします。フレーズに合わせてパートが入ったり抜けたりし、ブレイク、フィル、ときどきエフェクトが入ります。デフォルトのモードです。"
+  },
+  {
+   "nom": "AUTO",
+   "texte": "DJ のようなセット:曲を次々とフェードでつなぎます。長さとシードは設定できます。"
+  }
+ ],
+ "a_savoir": [
+  "Walzwerk は、他のファームウェアが保存したもの(プロジェクト、プリセット、サンプル)を一切読みません。FM-1 に入れる前にバックアップしてください。",
+  "パネルはファームウェアを演奏します。ブラウザに保存された設定や曲は、実機には移りません。"
+ ],
+ "source": {
+  "url": "https://github.com/hacha/walzwerk/blob/1c7ea117c880d85e1592e18ed0bbf952556b9561/app/docs/MANUAL.md",
+  "commit": "1c7ea117c880d85e1592e18ed0bbf952556b9561"
+ },
+ "d_apres_le_code": false
+}

@@ -1,0 +1,104 @@
+{
+ "id": "frasil",
+ "resume": "ドローンとアンビエント・テクスチャーの楽器:キーをタップすると、選んだスケールのドローン、ノート、またはコードが灯り、ゆっくり膨らんで残ります。その上に、手で、アルペジオで、または 32 ステップのシーケンスで演奏する小さな FM ベル、GLINT。その下では BASS が低音を保つか、独自の 16 ステップのラインを演奏します。すべては、シマーとフリーズを備えた大きなリバーブ、CLOUD に送られます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "-3 までオクターブを下げます。OCT+ と同時に押すと、-1 に戻ります。拍に合わせて点滅します。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "+2 までオクターブを上げます。OCT- と同時に押すと、-1 に戻ります。"
+  },
+  {
+   "commande": "FX",
+   "role": "GENERATIVE FX、CLOUD、PUMP。押し続ける:FREEZE、クラウドが含んでいるものを保持します。"
+  },
+  {
+   "commande": "SEL",
+   "role": "HARMONY:ルート、スケール、コード、ボイシング。キーと押し続ける:コードの上に単音を重ねます。"
+  },
+  {
+   "commande": "ENV",
+   "role": "DRONE SHAPE。押し続ける:SWELL、すべてのドローンボイスが一緒に膨らみます。"
+  },
+  {
+   "commande": "LFO",
+   "role": "DRONE MOTION と 3 つの LFO。K1〜K4 を回しながら押し続けると、その設定を LFO に割り当てます。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "DRONE PARAMS と、CHOIR、PARTIALS、BREATH レイヤーのページ。押し続ける:COMPARE、保存されたままのシーン。"
+  },
+  {
+   "commande": "GLO",
+   "role": "GLOBAL、MIDI、MASTERING。CC を動かしながら押し続ける:MIDI ラーン。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Play ページ。もう一度押すと MIXER、さらに押すとロゴ画面。押し続ける:画面上のヘルプ(5 ページ、SELECT を回す)。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "SCENES:スロット(K1 または SELECT)、MORPH、LOAD。もう一度押すと戻ります。押し続けて REC:シーンを保存します。押し続けて白鍵:そのシーンを読み込みます。"
+  },
+  {
+   "commande": "ARP",
+   "role": "GLINT のページ:GLINT I、II、ADSR、DELAY、次に GLINT ARP またはシーケンサーのページ。押し続ける:アルペジオ LATCH。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "BASS のページ:BASS、II、ADSR、BASS SEQ、BASS SEQ II。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "GLINT とベースのシーケンスを、最初からまとめて開始または停止します。SCENES では読み込みます。押し続ける:RELEASE ALL。何も鳴っていないときに押し続ける:RESTORE、シーンをもう一度。"
+  },
+  {
+   "commande": "REC",
+   "role": "GLINT シーケンサーに、または BASS 上のキーではベースのシーケンサーに録音します。もう一度押すと RECORD OFF。押し続ける:メトロノームのオン/オフ。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "KEYS:キーが何を演奏するか(DRONE、GLINT、BASS)。ページボタンを押し続けて SELECT:そのボタンのページ。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "ドローンのプリセット:24 個と、あなたの CUSTOM。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "BODY:プリセットに関わらず、ドローンを薄くします。"
+  },
+  {
+   "commande": "Touches",
+   "role": "タップ:ドローンが灯り、ゆっくり膨らんで残ります。もう一度タップするとフェードします。強く押すと膨らみます。KEYS が GLINT または BASS のとき、GLINT またはベースを演奏します。"
+  }
+ ],
+ "gestes": [
+  "どのボタンも離したときに作動します(OCT は即座に)。押し続けると、別のことをします。",
+  "BASS 上のキー:タップで低音を保持し、別のキーを押すとベースがそこへ滑り、自分のキーでは手放します。"
+ ],
+ "modes": [
+  {
+   "nom": "シーン",
+   "texte": "16 のスロットのうち 7 つは、読み込んだらすぐ演奏される工場出荷シーンです。シーンは、サウンド、その TEMPO、ラッチされたドローン、GLINT のアルペジオとシーケンス、ベースとそのシーケンスを保持します。MORPH はサウンドをシーンへ滑らかに変化させ、CUT は即座に変更します。"
+  },
+  {
+   "nom": "ハーモニー",
+   "texte": "12 のスケール。スケール内で組み立てるコード(SINGLE、FIFTH、TRIAD、SEVENTH、SUS2、SUS4、ADD9、QUARTAL)または固定のもの(MAJ、MIN、MAJ7、MIN7、DOM7、AUG、DIM)。ボイシングは CLOSE、OPEN、WIDE。スケール外のキーは、すぐ下のスケール音を演奏します。スケールのキーが点灯します。"
+  },
+  {
+   "nom": "GLINT",
+   "texte": "4 つの 2 オペレーター FM ボイスと 22 のプリセット。その SEQ 設定(GLINT I)で、キーでの演奏方法を選びます:キーごとにひと粒の GLINT、アルペジエーター(UP、DOWN、UPDOWN、RANDOM、DRIFT、ラッチと CHANCE 付き)、または 32 ステップのシーケンサー。"
+  }
+ ],
+ "a_savoir": [
+  "FRASIL は自分の記録だけを読み、他のファームウェアのプロジェクトやサンプルは読みません。"
+ ],
+ "source": {
+  "url": "https://github.com/styvesgoupil/frasil/blob/422cac668d2753cda4e76e07d5a1f26bf4b1007e/README.fr.md",
+  "commit": "422cac668d2753cda4e76e07d5a1f26bf4b1007e"
+ },
+ "d_apres_le_code": false
+}

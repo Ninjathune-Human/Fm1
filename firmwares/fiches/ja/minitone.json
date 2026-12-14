@@ -1,0 +1,84 @@
+{
+ "id": "minitone",
+ "resume": "Felucca 1.5 を 6 トラックに拡張し、新しいエンジン(SID、Braids の全 48 モデル、TB-303、Analog Four、SY Chip、Digitone 2 に着想を得たエンジン)、ピンポン・ディレイ、新しいリバーブを加えたもの。64 ステップのシーケンサー、確率的モードとユークリッドモード。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。アクションとダイアログでは、戻ります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。アクションとダイアログでは、決定です。SEQ の STEP ページで 0.4 秒押し続けると:ステップ設定シート。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトのページ。押し続ける:FX レイヤー(リピート、リバース、スイープ、テープストップ、フリーズ、ハーモナイザー、フランジャー、フェイザー)。"
+  },
+  {
+   "commande": "SEL",
+   "role": "ドキュメントでは SCL と印刷されています。スケールとコードのページ。押し続ける:SCL レイヤー。"
+  },
+  {
+   "commande": "ENV",
+   "role": "エンベロープのページ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO、LFO 2、LFO DEST、MOD のページ。ノブと押し続けると:一時的な変更。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "サウンド編集のページ(EDIT 1、EDIT 2、VOICE...)。押し続ける:EDIT レイヤー(エンジン)。"
+  },
+  {
+   "commande": "GLO",
+   "role": "SONG ページ。押し続ける:GLO レイヤー(ミュート、ソロ、レベル、タップテンポ)。"
+  },
+  {
+   "commande": "HOME",
+   "role": "HOME、MIXER、CLOCK。押し続ける:メニュー。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "USER、PRESETS、PHRASES、PROJECT、TOOLS のページ。押し続ける:取り消し(UNDO)。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターのページ。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "STEP(ピアノロールまたはドラムグリッド)と AUTOMATION のページ。押し続ける:SEQ ツール(CLEAR、REVERSE、SHIFT、RANDOM、COOK)。"
+  },
+  {
+   "commande": "REC",
+   "role": "トラックを待機状態にします。押し続ける:REC レイヤー(CLEAR、CLICK、COUNT-IN)。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ(MENU、CONTROL、SELECT で調整可能)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "リストでないページで、サウンドを変更します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "すべてのページで、トラックを選びます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "トラックを演奏します。SEQ では、ステップになります。"
+  }
+ ],
+ "gestes": [
+  "レイヤーのボタンを 2 回タップする:レイヤーが開いたままになります。",
+  "SEQ、STOCH ページ:STOCH または EUCLID モードでは、トラックがランダムな抽選またはユークリッドのリズムで演奏します。"
+ ],
+ "modes": [],
+ "source": {
+  "url": "https://github.com/eldontyrellcorp/Mini-Tone/blob/6803c6c29e3402fcc0c4af7c2050df987d9b66b5/README.md",
+  "commit": "6803c6c29e3402fcc0c4af7c2050df987d9b66b5"
+ },
+ "d_apres_le_code": false
+}

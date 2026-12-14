@@ -1,0 +1,95 @@
+{
+ "id": "ctl",
+ "resume": "CTL-1 は FM-1 を MIDI コントローラーに変えます:ベロシティとアフタータッチ付きの鍵盤、黒鍵にコードを割り当てたスケール、4 バンクのノブ、アルペジエーター、ユークリッド・ドラムシーケンサー。すべて USB と Bluetooth で送信され、FM-1 自身も General MIDI の音を鳴らします。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "次のコントローラーバンク。押し続けると、KNOB 1〜4 でコントローラー番号を設定します。"
+  },
+  {
+   "commande": "SEL",
+   "role": "Keys ページ。"
+  },
+  {
+   "commande": "ENV",
+   "role": "サステイン。2 回押すとロックされます。"
+  },
+  {
+   "commande": "LFO",
+   "role": "モジュレーションホイール。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "Sound ページ。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Setup ページ。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Play ページ。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "Arp ページ。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサーページ。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "パニック。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ページのサブページ:Play ではバンク、シーケンサーではトラック。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "プログラムを変更します(音もそれに従います)。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "MIDI チャンネル。"
+  },
+  {
+   "commande": "Touches",
+   "role": "ノートを演奏します。スケールを選ぶと、その音は白鍵に、そのコードは黒鍵に並びます。"
+  }
+ ],
+ "gestes": [
+  "FX を押し続けて KNOB 1〜4:コントローラー番号。",
+  "ENV を 2 回:サステインがロックされます。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "ctl-usb ファイルは、Bluetooth なしの同じ内容です。"
+ ],
+ "source": {
+  "url": "https://github.com/charlesvestal/fm1-ctl/blob/9bb5abcc6ef6e0af803a868ecda166e76e90d8d6/README.md",
+  "commit": "9bb5abcc6ef6e0af803a868ecda166e76e90d8d6"
+ },
+ "d_apres_le_code": false
+}

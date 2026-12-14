@@ -1,0 +1,107 @@
+{
+ "id": "nachtfahrt",
+ "resume": "NACHTFAHRT は、タンジェリン・ドリーム、クラウス・シュルツェ、アシュラにならったジェネレーティブなベルリン・スクール・マシンです:電源を入れると自分で演奏します(ドローン、ドリフトする 2 つのシーケンス、滑るリード、アトモスフィア)。白鍵でリードを、黒鍵でエフェクトを演奏し、各レイヤーを形づくります。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "Sequence、Lead、Sequence 2 のページでは、レイヤーのオクターブを 1 段階下げます。曲を読み込んだときより低い間は点灯します。それ以外では何もしません。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "Sequence、Lead、Sequence 2 のページでは、レイヤーのオクターブを 1 段階上げます。曲を読み込んだときより高い間は点灯します。それ以外では何もしません。"
+  },
+  {
+   "commande": "FX",
+   "role": "Space ページ(Echo、Echo time、Feedback、Reverb)。もう一度押すと Echo ページ(Blur、Tone、Width、Size)。"
+  },
+  {
+   "commande": "SEL",
+   "role": "タップで PERFORM が開きます。押し続けると Lock:次に SEL を押し続けるまで、シーケンスが変化しなくなり、各パスが前のパスと同じになります(保存されません)。"
+  },
+  {
+   "commande": "ENV",
+   "role": "Drone レイヤー(Pedal、Reso、Phaser、Attack)。もう一度押すと、そのサウンドページ(Colour、Release、Reverb、Echo)。さらに押すと Move ページ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "Lead レイヤー(Phrases、Octave、Glide、Vibrato)。もう一度押すと、そのサウンドページ(Tone、Attack、Reverb、Echo)。さらに押すと Move ページ。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "タップ:Chords ページ。押し続ける:次の小節で次のコード。1.5 秒押し続ける:新しいコード。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Setup ページ(Tune、MIDI out、Lights、Save)。もう一度押すと Arc ページ(Lead in、Bridge、Arc、Memory)。半秒押し続ける:保存。1.5 秒押し続ける:曲をレシピの状態に戻します。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Nachtfahrt ページ(Filter、Evolve、Motion、Drift)。もう一度押すと Key ページ(Tempo、Root、Mode、Transpose)。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "Atmosphere レイヤー(Density、Width、Drift、Air)。もう一度押すと、そのサウンドページ(Colour、Ring、Reverb、Echo)。さらに押すと Move ページ。"
+  },
+  {
+   "commande": "ARP",
+   "role": "Sequence レイヤー(Density、Octave、Length、Grid)。もう一度押すと、そのサウンドページ(Cutoff、Decay、Reverb、Echo)。さらに押すと Repeats(Repeat A、A time、Repeat B、B time)。さらに押すと Move ページ。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Sequence 2 レイヤー(Chance、Octave、Length、Level)。もう一度押すと、そのサウンドページ。さらに押すと Pattern ページ(ステップはキーで書き込みます)。さらに押すと Move ページ。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "再生または休止します:エコーとリバーブがフェードアウトし、戻ると曲は最初から再開します。"
+  },
+  {
+   "commande": "REC",
+   "role": "タップでホールド:エコーとクラウドが保持しているものを繰り返し、音楽はその上で続きます。もう一度押すと解除します。押し続ける:エフェクトグリッド。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "レイヤーのページではそのレベル、Nachtfahrt ページでは Energy(PERFORM のもの)。それ以外では何もしません。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "曲を変更します:それぞれに専用のキー、テンポ、ボイス、アークがあります。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "レイヤーのページではそのボイス、Atmosphere のページではその性格、Chords ページではコードウォークの性格(Home、Wander、Free)。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "曲のスケールでリードを演奏します:最初が主音で、次に続く度数が並びます。リードがそのノートを弾く間、キーが点灯します。3 つ以上のノートを弾いて間をおくと、それがテーマになります:リードが答え、そのあとあなたのノートを拾います。Pattern ページではステップ、PERFORM ではミュート、REC を押し続けるとエフェクトです。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "11 のエフェクト、それぞれキーを押している間だけ(点灯、押している間は消灯):Take-off、Supernova、Twitter、Repeat、Shimmer、Freeze、Octave、Return、Rise、Close、Transpose。PERFORM ではソロ、Pattern ページではアクセント。"
+  }
+ ],
+ "gestes": [
+  "ENV、ARP、LFO、SEQ を半秒押し続ける:レイヤーのサウンドが小さな一歩を踏み出します(フィルター、エンベロープ、音色、ビブラート)。1.5 秒押し続けると、シェイク:別のボイスと、より大きな変化。",
+  "HOME を 1.5 秒押し続ける:すべてのレイヤーを一度にシェイクします。",
+  "REC を押し続ける:エフェクトグリッド、白鍵に 16 のエフェクト、それぞれキーを押している間だけ。",
+  "SEL を押し続ける:Lock。"
+ ],
+ "modes": [
+  {
+   "nom": "PERFORM",
+   "texte": "SEL をタップします。ノブは Filter、Wet、Energy、Sweep になります。白鍵 1〜5:Drone、Sequence、Lead、Sequence 2、Atmosphere をミュート。黒鍵 1〜5:それらをソロ。白鍵 6 を押し続ける:ノブがレベルを設定します。白鍵 7〜11 を押し続ける:Sweep、Open、Shut、Drop(両方のシーケンスが退場)、Echo。一番上のキー(G):リードがそのアイデアとテーマを忘れます。もう一度 SEL、またはページボタンで終了します。"
+  }
+ ],
+ "a_savoir": [
+  "変更した内容は曲とともに保持されます:NACHTFAHRT は、休止中、変更の数秒後に、または GLO を押し続けると自動で保存します。",
+  "MIDI:MIDI クロック(と Start、Continue、Stop)に追従します。どのチャンネルのノートでも、スケールに寄せられてリードを演奏します。USB でレイヤーを送信します:Drone はチャンネル 1、Sequence は 2、Lead は 3、Sequence 2 は 4。"
+ ],
+ "source": {
+  "url": "https://github.com/fartypants/fm1-nachtfahrt/blob/ba0728378f9a9aa5ef1f69027c42d03319f7ef8e/docs/MANUAL.md",
+  "commit": "ba0728378f9a9aa5ef1f69027c42d03319f7ef8e"
+ },
+ "d_apres_le_code": false
+}

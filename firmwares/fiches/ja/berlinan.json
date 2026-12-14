@@ -1,0 +1,82 @@
+{
+ "id": "berlinan",
+ "resume": "ジェネレーティブなベルリン・スクールの MIDI シーケンサー:繰り返す声が、長さの異なるループで位相をずらしながら漂い、時間とともに変化を重ねていきます。FM-1 自体は音を出しません。各ボイスは専用の MIDI チャンネルで USB からあなたのシンセへ出力されます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "元に戻す:直近 20 の状態まで戻れます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "サイコロ:新しいシード。再生中は次の小節で適用されます。"
+  },
+  {
+   "commande": "SEL",
+   "role": "ボイスをロック/解除します(ボイスのキーを押し続けるか、Voice ページで)。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "ロックされていないすべてのボイスを振り直します。ボイスのキーを押し続けると、そのボイスだけを再生成します。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Perform ページ。SELECT と押し続けると:どのページからでもテンポ。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "プロジェクトと 6 つのスロットを保存します。スロットのキーと押し続けると、その状態をスロットに保存します。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始/停止します。内部同期のときは、MIDI の Start、Stop、クロックも送ります。"
+  },
+  {
+   "commande": "REC",
+   "role": "パート B。ボイスのキーを押し続けると、そのボイスの空のサイクル。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "密度を 0〜100% で設定します。一番下では、アンサンブル全体が薄くなります。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "モデルの次のボイスを選びます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "モデル(Demo trio、Full ensemble、Ambient drift)を切り替えます。再生中は次の小節で切り替わります。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "モードを選びます:ナチュラルマイナー、ドリアン、フリジアン、ミクソリディアン、リディアンなど。ルートは Setup ページで設定します。"
+  },
+  {
+   "commande": "Touches",
+   "role": "F3〜B3:7 つのボイス(Pluck 1、Pluck 2、Bass、Pad、Lead、Drone、Heartbeat)。短く押すとボイスを選んでミュート/解除します。1 秒押すと、ミュートせずに選択だけします。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "C4〜B4:度数 1〜7。ハーモニーは次の小節で動きます。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "C#4〜A#4:CC シーン 1〜5。モデルにあるものだけです。"
+  }
+ ],
+ "gestes": [
+  "ボタンを 1 秒押し続ける(PLAY を除く):その働きを説明するカードが出ます。離しても何も起きません。",
+  "ボイスのキーを押し続けてから EDIT、REC、SEL:その操作がそのボイスに適用されます。",
+  "SAVE を押し続けて C5〜F5:状態をスロット 1〜6 に保存します。普通に押すと、次の小節で呼び出します。",
+  "OCT- と OCT+ を 5 秒間同時に押し続ける:アップデートモード。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "FM-1 は音を出しません。USB で MIDI ルーターとシンセにつないでください。",
+  "プロジェクトは Mac と FM-1 の間では交換されません。FM-1 は内蔵モデルをシードから始めます。"
+ ],
+ "source": {
+  "url": "https://github.com/jiripisa/fm1-berlinan/blob/afe2d937442fd248d145a34e8907d1c67ee4c3d6/docs/MANUAL.md",
+  "commit": "afe2d937442fd248d145a34e8907d1c67ee4c3d6"
+ },
+ "d_apres_le_code": false
+}

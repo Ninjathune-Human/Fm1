@@ -1,0 +1,120 @@
+{
+ "id": "fimba",
+ "resume": "物理モデリングのカリンバ:16 個の白鍵が弦(ティン)で、11 個の黒鍵がロールされたコードを演奏します。サウンドホールを手で覆うこともでき、グレイン、テープ、ディレイ、プレートリバーブを備えます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます(−2〜+2)。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます(−2〜+2)。OCT- と OCT+ を 5 秒間押し続けると、ファームウェア更新モードが開きます。"
+  },
+  {
+   "commande": "FX",
+   "role": "Space ページ(Reverb、Size、Delay、Time)。もう一度押すと Color ページ(Tape、Lo-fi、Chorus、Filter)。"
+  },
+  {
+   "commande": "SEL",
+   "role": "Keys ページ(Layout、Scale、Key、Black。Keyboard では Layout、Transpose、Octave)。もう一度押すと Play ページ(Strum ms、Octave)。"
+  },
+  {
+   "commande": "ENV",
+   "role": "Body ページ:Body(None、Board、Box、Gourd)、Buzz、Wah、Wah rate。"
+  },
+  {
+   "commande": "LFO",
+   "role": "Grain ページ(Grains、Grain ms、Density、Pitch)。もう一度押すと Spread ページ(Spray、Feedback、Width)。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "すべてのページを順に巡ります。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Setup ページ:Tune、MIDI ch、MIDI out、Theme。ヘッダーにバージョンと CPU 負荷が表示されます。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Tine ページ(Material、Hardness、Decay、Tone)。もう一度押すと Character ページ(Worn、Glide、Tuning、Release)。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "すぐに保存します。1.5 秒押し続けると、工場出荷設定に戻すかを尋ねます:SAVE で確定、他のボタンか 5 秒の待機でキャンセルです。"
+  },
+  {
+   "commande": "ARP",
+   "role": "短く押す:ムビラのパターンを開始/停止します(動作中は点灯)。半秒押し続ける:開始も停止もせずに Pattern ページを開きます。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Pattern ページ:Pattern(Thumbs、Cascade、3 over 2、Interlock)と Tempo(40〜200 BPM)。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "グレインクラウドをフリーズします。メモリー内にあるものを鳴らし続けます。もう一度押すとライブに戻ります。フリーズ中は点灯します。"
+  },
+  {
+   "commande": "REC",
+   "role": "パームミュート:すべての弦を一度に消音します。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "弦の素材:Steel、Brass、Bronze、Aluminium、Bamboo、Glass。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Tine レイアウトではキー、Keyboard レイアウトでは移調。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "スケール(Major、Minor、Penta、Dorian、Mbira、Chromatic など)。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "16 本の弦。Tine レイアウトでは、最も低い音(C のとき C4)が中央のすぐ右にあり、スケールは左、右と交互に広がります。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "Black(Keys ページ)の設定によって:Chords はスケールの度数上のロールされたコード(最初の 7 キーが三和音、最後の 4 キーが七の和音)。Sharps は半音階の列。Perform は演奏ジェスチャー。"
+  }
+ ],
+ "gestes": [
+  "ARP を半秒押し続ける:Pattern ページを開きます。",
+  "SAVE を 1.5 秒押し続けてから SAVE:サウンド設定を初期値に戻します。",
+  "OCT- と OCT+ を 5 秒間押し続ける:アップデートモード。",
+  "ページボタンを 2 回押す:同じボタンの次のページに移ります。"
+ ],
+ "modes": [
+  {
+   "nom": "Tine レイアウト",
+   "texte": "C の 17 弦カリンバ(D6〜C6、E6 なし)。最も低い弦は中央のすぐ右にあり、スケールは左、右と交互に並びます。Mirror は同じレイアウトを反転したものです。"
+  },
+  {
+   "nom": "Keyboard レイアウト",
+   "texte": "白鍵、黒鍵を含む 27 個のキーすべてが、F3 から G5 まで、印刷された音を演奏します。Transpose は ±12 半音ずらします。"
+  },
+  {
+   "nom": "Perform の黒鍵",
+   "texte": "キー 1:すべての弦をミュート。キー 2:押している間、ホールを覆う。キー 3:グレインをフリーズ。キー 4:押している間、オクターブダウン。キー 5:押している間、オクターブアップ。キー 6〜11:Steel、Brass、Bronze、Aluminium、Bamboo、Glass。"
+  },
+  {
+   "nom": "ARP パターン",
+   "texte": "1 拍 3 パルス、12 パルスのサイクルで、4 つのパターン:Thumbs、Cascade、3 over 2、Interlock。コードは Chords モードでは黒鍵から、Keyboard レイアウトでは押さえているキーから、または押さえている MIDI ノートから得られます。離したあとも、別のコードか ARP の新たな押下まで続きます。"
+  }
+ ],
+ "a_savoir": [
+  "FM-1 のキーは打鍵の強さを感知しません:どのキーも同じ強さで弾かれ、その強さは Hardness で設定します。MIDI ではベロシティが強さを決めます。",
+  "設定は、変更の約 4 秒後、すべてが静かになったときに自動で保存されます。",
+  "同時に鳴らせる弦は 16 本で、17 本目は最も弱いものと入れ替わります。"
+ ],
+ "source": {
+  "url": "https://github.com/jadamsowers/fm1-fimba/blob/0485ed0d387ce78216428c7b19f97d77bbe10b4d/README.md",
+  "commit": "0485ed0d387ce78216428c7b19f97d77bbe10b4d"
+ },
+ "d_apres_le_code": false
+}

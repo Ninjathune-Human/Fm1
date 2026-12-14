@@ -1,0 +1,85 @@
+{
+ "id": "loom",
+ "resume": "LOOM-8 は FM-1 をポケットサイズのグルーヴボックスに変えます:10 のエンジンによる 8 つの楽器トラック、ステップのトリックとパラメーターロック付きの 64 ステップ・シーケンサー、プレイヤー(アルペジオ、ストラム、ホールド)、シーン、ソング。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤を 1 オクターブ下げます。Steps では、1 つ前の小節(SEQ を押し続けるとパターンを 1 オクターブ下げ、ステップを押し続けるとそれをずらします)。ステップ録音では、カーソルを動かします。Arrange と Song では、白鍵がシーン 1〜16。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "OCT- と同様に上向きです。Arrange と Song では、シーン 17〜32。"
+  },
+  {
+   "commande": "FX",
+   "role": "Insert 1(トラックの最初のエフェクト)、次に Insert 2、Sends(FX I と FX II へ)、Throws。2 つのセンドエフェクトは GLO にあります。"
+  },
+  {
+   "commande": "SEL",
+   "role": "ページの設定とアクションの一覧。ステップを押し続けると、そのノート。質問では「はい」。ステップでノブを回しながら押し続けると、そのロックを消去します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "エンベロープ、次にフィルター、次にフィルターのエンベロープ(アシッド:最初の 2 つ。MIDI トラック:なし)。ドラムトラックでは:キーのエンベロープとフィルター、次に Kit env と Kit filter。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO ページ。2 ページ目:タイプの 4 つ目と 5 つ目のノブ。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "エンジン、次に Play(モード、グライド、ベンド、オクターブ)と Play 2(ローカット、音量)。エンジンによっては、Sub、Osc 2、Mod、Levels、Loop のページがその間に入ります。"
+  },
+  {
+   "commande": "GLO",
+   "role": "そのグループで最後に開いていたページ(最初は Mix)を開きます。SELECT:FX I、FX II、Master EQ、Master FX、Master filter、Master out、共有 LFO、Setup。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Arrange、次に Song を開きます。押し続けるとシフトキー:取り消し、やり直し、PRESETS でシーン、ノブを初期値に戻す。質問では「いいえ」。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "保存します。白鍵と押し続けると、スロットに保存するか、サウンドを保持します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "プレイヤー(アルペジオ、ストラム、ホールド、ランダム)、次に Players 2 と Hold、最後に Weave。Steps でステップを押し続けると、そのトリック。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Steps を開きます。2 ページ目:Bar。MOD トラックでは、Lanes。Steps で押し続けると、キーがトラックを演奏し、ステップが書き込む内容を設定します。Bar で押し続けると、黒鍵 1〜4 が小節へ移動またはループします。PLAY と一緒に:画面の小節から開始します。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "すべてのトラックをステップ 1 から開始/停止します。Song では、選んだスロットから再生します。"
+  },
+  {
+   "commande": "REC",
+   "role": "再生中に押し続ける:押している間、録音します(ノブの操作も)。停止中は、タップでステップ録音を始めます。押し続ける:設定(クリック、カウントイン、クオンタイズ、モード)。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "そのボタンの次のページ。一覧では、移動します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "ページが示す次の項目へ進みます:プリセット、ドラムキー、エフェクト、パターン、シーン。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "トラックを選びます。Lanes では、まずレーン。一覧では、行の値を変更します。"
+  }
+ ],
+ "gestes": [
+  "Steps で SEQ を押し続ける:キーがトラックを演奏し、ステップが書き込む内容を設定します。",
+  "HOME を押し続けてノブを回す:初期値に戻します。",
+  "HOME 以外のどのボタンも 1 秒押し続ける:その働きを説明するカードが出ます。"
+ ],
+ "modes": [],
+ "source": {
+  "url": "https://github.com/charlesvestal/fm1-loom/blob/e50c0d0d4edca6265e5b26bd87dc6ec4d536a616/docs/MANUAL.md",
+  "commit": "e50c0d0d4edca6265e5b26bd87dc6ec4d536a616"
+ },
+ "d_apres_le_code": false
+}

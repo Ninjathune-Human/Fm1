@@ -1,0 +1,87 @@
+{
+ "id": "perf1",
+ "resume": "PERF-1 はパフォーマンス用のファームウェアです:自分で演奏する 10 ジャンルの音楽を、進めながら操縦します。オート DJ、ドラムシーケンサー、自分に答えるアシッドライン、DX7 風の FM ボイスを備えます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "-3 までオクターブを下げます:ページのボイス(パッド、ベース、アシッド)、それ以外では曲全体。シーケンサーでは前のドラム。FX メニューでは、すべてのエフェクトをオフにします。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "+3 までオクターブを上げます。同様に動作します。シーケンサーでは次のドラム。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトメニューを開閉します。押し続ける:最後に使ったエフェクトの設定。"
+  },
+  {
+   "commande": "SEL",
+   "role": "シフト:他のコントロールと押し続けます。Perform またはビジュアライザーで単独でタップすると:スウェル(ムードが 1 小節かけて高まり、4 小節かけて戻ります)。ARP と一緒に:次の小節でアシッドが応答します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "Pad ページ。次に Pad env、Pad LFO、Chords、Progression。SEL と一緒に:画面のボイスが自動パートを離れ、手で演奏します。"
+  },
+  {
+   "commande": "LFO",
+   "role": "Bass ページ。次に Bass env、Bass LFO、Bass line、Bass steps、Bass answer。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "次の小節で次のコード。押し続ける:Progression ページ、あなた自身のコード。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Global ページ(ルート、テーマ、チューニング、ジャンル)。押し続ける:ミュート、ソロ、シーンのマップ、オート DJ、タップテンポ、負荷メーター。SEL と一緒に:リモート。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Tempo ページ。次に Perform 画面、そして Tempo に戻ります。素早く 2 回:ビジュアライザー。押し続ける:設定。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "次の小節でブレイクダウン。もう一度押すと、ビルドとドロップ。押し続ける:すぐにドロップ。Global では:曲を保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "Acid ページ。次に Acid env、Acid line、Acid answer、Acid steps、Pluck、Pluck 2、Deja vu、Pluck steps。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Drums ページ。次に Links、Kit、Drum drift、Groove、Steps、Feel、Phrase。押し続ける:白鍵が 16 ステップのシーケンサー。SEL と一緒に:リンクのオン/オフ。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始/停止します。開始のたびに、独自のコードを持つ新しいトラックになります。Code ページでは、トラックを最初からもう一度再生します。"
+  },
+  {
+   "commande": "REC",
+   "role": "フリーズ:次に押すまで、コードが保持され、リバーブが鳴り続けます。Jam では:フレーズレコーダー(4 小節)。SEL と一緒に:Capture、Jam で演奏した小節をアシッドライン、プラックのループ、またはベースのステップに書き込みます。FX メニューでは:ジェスチャーレコーダー。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ページを順に進みます。HOME と一緒に:テンポ。FX メニューでは:バンクを選びます(FX、BEAT FX、FLEX BEAT、DJ SNIPS)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "曲(1〜10)を選びます。SEL と一緒に:次の小節で切り替わります。GLO と一緒に:ジャンルを選びます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "ムードを設定します。Chords、Progression、Global では、スケールのモード。SEL と一緒に:画面のボイスのサウンド(ドラムのページではキット全体)。"
+  }
+ ],
+ "gestes": [
+  "GLO を押し続けて PRESETS:ジャンルを変更します。",
+  "SEL を押し続けて PRESETS:次の小節で曲が変わります。",
+  "HOME を押し続けて SELECT:テンポ。",
+  "SEQ を押し続ける(0.4 秒):シーケンサー。SAVE を押し続ける:すぐにドロップ。",
+  "OCT- + OCT+ を 5 秒間押し続ける:アップデートモード。"
+ ],
+ "modes": [],
+ "source": {
+  "url": "https://github.com/deamonSLINKY/PERF-1/blob/81c2c4e8f43bea6510204770d33413ac84262280/docs/MANUAL.md",
+  "commit": "81c2c4e8f43bea6510204770d33413ac84262280"
+ },
+ "d_apres_le_code": false
+}

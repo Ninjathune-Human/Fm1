@@ -1,0 +1,69 @@
+{
+ "id": "felucca8",
+ "resume": "Argo(旧 Felucca 8 Patterns):Felucca 1.6.1 に、トラックごとに 8 つのシーケンス(切り替えもチェーンもできる)、ステップごとのサウンド変更、ジェネレーティブなアルペジエーター、演奏できるコード、新しいエンジン(LEAD、SH-DRUM、SWARM、FM-TONE、WAVETONE、DRUM-X)を加えたものです。そのためにサンプルは削除されました。",
+ "commandes": [
+  {
+   "commande": "OCT+",
+   "role": "SAVE > CHORDS で、黒鍵の働きを選んだユーザーパックに保存します。"
+  },
+  {
+   "commande": "FX",
+   "role": "SLICER には USER パターン(PAT 17)があります:SLICER 2 ページで、白鍵が 16 ステップをオン/オフします。ライブモードでは、キー 15 が DJFX ルーパーをオンにし、ループをライブで繰り返したり、速くしたり遅くしたりします。インサートエフェクトに GRAIN、COMB、TAPE が加わります。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "シーケンサーで、ステップを削除します。シーケンサーを開くとリマインダーが表示されます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "プロジェクトのすべてのシーケンスを保存します。5 ページ目の CHORDS では、コードの PLAY モードでの黒鍵を設定します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターを開きます。その MODE には最後の値 GEN があり、再生中にトラックを自分で演奏します。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "その 4 ページ目 SEQUENCE:KNOB 1〜4 がトラック 1〜4 のシーケンス 1〜8 を選びます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "SEQUENCE ページで、右に回すとトラックのシーケンスをチェーンに追加し、左に回すと取り除きます。"
+  }
+ ],
+ "gestes": [],
+ "modes": [
+  {
+   "nom": "シーケンスと CHAIN",
+   "texte": "各トラックは 8 つのシーケンスのうち 1 つを演奏し、それぞれが独自のステップ、LEN、オートメーションを持ちます。MENU > SYSTEM > SEQ SWITCH:NOW は即座に切り替え、END は最後のステップを待ちます。チェーンされたシーケンスだけが順に演奏されます。チェーンされていないシーケンスは単独でループします。"
+  },
+  {
+   "nom": "ARP > GEN",
+   "texte": "DENS(KNOB 1)は演奏するステップの数、CHORD(KNOB 2)はコードの割合、EVOLVE(KNOB 3)はループが 1 周ごとにどう変化するか、SCL(KNOB 4)はスケールを設定します。LEN は最大 32 ステップです。"
+  },
+  {
+   "nom": "SCL > CHORD:STR3、STR7、PLAY",
+   "texte": "STR3 または STR7 では、黒鍵が音を出さずにコードを選び、白鍵がストラムする弦になります。PLAY では、各白鍵が、押さえた黒鍵で形作られたコードを演奏します。"
+  },
+  {
+   "nom": "ステップごとのサウンド変更",
+   "texte": "各ステップは、同じエンジン内でトラックのサウンドを変えられ、シーケンスごとに異なります:SEQ、次に DETAIL 2 で、PRESETS がステップをスクロールし、KNOB 1 がサウンドを選びます。変更はそのステップだけで有効で、シーケンスあたり最大 64 回です。SEQ の 4 ページ目に一覧が表示されます。"
+  },
+  {
+   "nom": "エンジン",
+   "texte": "ANALOG、FM6、PHASE、LOFI、VOCAL、TRIO、WHEEL、PHYS のほかに、SWARM、FM-TONE、WAVETONE(Mini-Tone 由来)、DRUM-X(Jiant 由来)、そして Argo 独自の 2 つ:LEAD(2 オシレーター、サブ、FM、シンク、フィルター)と SH-DRUM(2 オシレーターのドラムエンジン)。"
+  }
+ ],
+ "a_savoir": [
+  "旧 Felucca 8 Patterns:プロジェクトは 2026 年 11 月 5 日から Argo と呼ばれています。",
+  "シーケンスはユーザーサンプルスロットのフラッシュを使うため、このブランチにはユーザーサンプルがありません。",
+  "ユーザープリセットは 48 個で、最後の 16 個は FM6 のサウンドを保持できません。",
+  "SELECT のコントロールは、初期設定でページを順に送ります(メニューで変更できます)。",
+  "Argo 独自のサーモン色のテーマです。"
+ ],
+ "source": {
+  "url": "https://github.com/echoe/argo_fm1/blob/c2dd688ed41e03cefbfda4b9738481bbc7d02dfa/README.md",
+  "commit": "c2dd688ed41e03cefbfda4b9738481bbc7d02dfa"
+ },
+ "d_apres_le_code": false
+}

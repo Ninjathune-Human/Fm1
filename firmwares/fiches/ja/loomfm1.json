@@ -1,0 +1,79 @@
+{
+ "id": "loomfm1",
+ "resume": "5 トラックのシンセ、サンプラー、グルーヴボックス(シンセまたはサンプラーのトラック 4 つとドラムトラック 1 つ):14 のエンジン、64 ステップのシーケンサー、コード進行ジェネレーター、アルペジエーター。Felucca をベースにしており、README の大半はそのドキュメントです。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "アクションページとプロンプトでは、戻ります。メニューでは、値を変更します。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "アクションページとプロンプトでは、実行します。メニューでは、値を変更します。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトのページ。押し続けると、キー上のパフォーマンス・エフェクトのレイヤーが開きます。"
+  },
+  {
+   "commande": "SEL",
+   "role": "スケールのページ(ドキュメントでは SCL)。押し続けると、キー上のショートカット。"
+  },
+  {
+   "commande": "ENV",
+   "role": "エンベロープのページ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO のページ。ノブを回しながら押し続けると、離すと元に戻る一時的な変更になります。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "サウンド編集のページ。押し続けると、キー上の EDIT レイヤー。"
+  },
+  {
+   "commande": "GLO",
+   "role": "SONG ページ。押し続けると、GLO レイヤー(ミュート、ソロ、レベル、タップテンポ)。"
+  },
+  {
+   "commande": "HOME",
+   "role": "HOME、MIXER、CLOCK を順に巡ります。押し続けると、メニューが開きます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "USER、PRESETS、PHRASES、PROJECT、TOOLS のページ。押し続けると、取り消します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターのページ。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "STEP、DETAIL、AUTOMATION のページ。押し続けると、キー上のシーケンスツール。"
+  },
+  {
+   "commande": "REC",
+   "role": "トラックを待機状態にします。押し続けると、REC レイヤー(消去、クリック、カウントイン)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "リストでないページなら、どこからでもサウンドを変更します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "各ページでトラックを選びます。"
+  }
+ ],
+ "gestes": [
+  "FX、GLO、SEL、EDIT、REC、SEQ を押し続ける:クイックレイヤー。ダブルタップすると、開いたままになります。",
+  "SAVE を押し続ける:最後の変更を取り消します。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "README には、Loom(5 トラック)の紹介と Felucca(4 トラック)のドキュメントが混在しています:コントロールの節は後者のものです。"
+ ],
+ "source": {
+  "url": "https://github.com/Co-oscillator/Loom-FM-1/blob/ed6f036f9e3187ba22f915c3941d23f477159683/README.md",
+  "commit": "ed6f036f9e3187ba22f915c3941d23f477159683"
+ },
+ "d_apres_le_code": false
+}

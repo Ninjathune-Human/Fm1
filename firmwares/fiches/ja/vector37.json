@@ -1,0 +1,70 @@
+{
+ "id": "vector37",
+ "resume": "周回する倍音シンセ:それぞれ 2 つのジェネレーターを持つ 4 つの角、経路上の太陽、その周りの月が、各角がどれだけ聞こえるかを決めます。ノブは選んだ惑星を形づくります。SMK-37 向けに作られたもので、ここではその FM-1 ビルドです。",
+ "commandes": [
+  {
+   "commande": "FX",
+   "role": "FX のノブセットを開きます。もう一度押すと、閉じます。"
+  },
+  {
+   "commande": "SEL",
+   "role": "次のノブページ(K1〜K4、次に K5〜K8)。"
+  },
+  {
+   "commande": "ENV",
+   "role": "対応するノブセット(CHORD)を開きます。もう一度押すと、閉じます。"
+  },
+  {
+   "commande": "LFO",
+   "role": "対応するノブセット(FADER BANK)を開きます。もう一度押すと、閉じます。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "押し続けると、最も低い 16 個のキーがパッドに代わります(4 つずつの 4 グループ)。EDIT + PLAY で再始動し、EDIT + SEQ ですべてのノートを切ります。"
+  },
+  {
+   "commande": "HOME",
+   "role": "ページ 1 に戻ります。"
+  },
+  {
+   "commande": "ARP",
+   "role": "ARP のノブセットを開きます。もう一度押すと、閉じます。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始します。その BPM は ARP セットでも、PLAY でも設定できます。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ノブのページをめくります。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "バンクのサウンドを閲覧します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "惑星を選びます:なし、1、2、3、4。"
+  },
+  {
+   "commande": "Touches",
+   "role": "27 キー(F3〜G5)、ベロシティは 100 に固定。LED が押さえているノートを示します。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "a_savoir": [
+  "FM-1 版は実験的です:コンピューター上でビルドして確認しただけで、実機の FM-1 では一度も演奏されていません。",
+  "FM-1 にはパッド、フェーダー、ホイールがありません:経路(FAMILY、SIZE、SPEED、MORPH)はページ 3 にあり、KNOB 1〜4 です。",
+  "Vector37 は FM-1 上に独自のデータを保持しません:サウンドや設定の保存はありません。"
+ ],
+ "source": {
+  "url": "https://github.com/genkigenki/Vector37/blob/08742a4198f99e2db2846b00b70ed6808239c447/README.md",
+  "commit": "08742a4198f99e2db2846b00b70ed6808239c447"
+ },
+ "d_apres_le_code": false
+}

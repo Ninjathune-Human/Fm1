@@ -1,0 +1,45 @@
+{
+ "id": "unholy",
+ "resume": "ジェネレーティブなアンビエントとドローンのファームウェア:Immaculate Permutation が、1 つのキーでアレンジを引きます。パッドとシーケンスとコードのアルペジオの下に、あなたの手のための 4 つ目のボイスがあります。PLAY を押して始めます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "通常の演奏ページでは、選んだトラックの鍵盤、アルペジオ、シーケンスを移調します。押し続ける:最後の儀式を取り消します。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "OCT- と同様に移調します。Immaculate Permutation では Reveal に使われ、別のアレンジを明らかにします。"
+  },
+  {
+   "commande": "ENV",
+   "role": "ENV + OCT+:ハーモニーのゆるやかな進化。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO + OCT+:4 つのトラックのゆるやかなモジュレーション。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "1.2 秒押し続ける:チェックポイント(「説教」)。SESSION SAVED と表示されるのを待ってから、A〜D と名付けられたプロジェクトを読み込みます。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始用のプロジェクト、Evening Vow を始めます。"
+  }
+ ],
+ "gestes": [
+  "SAVE を 1.2 秒押し続ける:説教(チェックポイント)を保存します。",
+  "OCT- を押し続ける:最後の儀式を取り消します。",
+  "ENV + OCT+:ハーモニーを進化させます。LFO + OCT+:4 つのトラックをモジュレートします。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "実験的なバージョン 0.2.3:インストールの前に作業を保存してください。",
+  "このファームウェアの保存データは、古い Felucca や Jangada では読み込めません。"
+ ],
+ "source": {
+  "url": "https://github.com/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware/blob/3c0dfd93571774a0a2386bd1d2bc2b80de48fdfb/README.md",
+  "commit": "3c0dfd93571774a0a2386bd1d2bc2b80de48fdfb"
+ },
+ "d_apres_le_code": false
+}

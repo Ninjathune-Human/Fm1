@@ -1,0 +1,69 @@
+{
+ "id": "frodhes",
+ "resume": "サンプルなしの、物理モデリングによるエレクトリックピアノ、ビブラフォン、マリンバ:6 種類の楽器タイプ、ステージキーボードのエフェクトチェーン、アルペジエーター、シーケンサー、スケール、10 ボイス。画面は一度に 1 ページを表示し、4 つのノブに対応する 4 枚のカードが出ます。",
+ "commandes": [
+  {
+   "commande": "FX",
+   "role": "すべてのエフェクトをオフまたはオンにします。"
+  },
+  {
+   "commande": "SEL",
+   "role": "点灯している間、すべてのページでアルペジエーターの HOLD として働きます。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "コードモード。"
+  },
+  {
+   "commande": "HOME",
+   "role": "PERFORM ページ(ドライブ、フィルター、ディレイ、リバーブ、または割り当てたもの)を開きます。2 回押すと、メインの FRODHES ページが開きます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "プリセットを保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーター。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサー。そのページでは録音し、押し続けると消去します。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "タップでテンポを設定します。どこでも使えますが、SEQUENCER ページでは開始/停止になります。アルペジエーターの間も、テンポをタップします。"
+  },
+  {
+   "commande": "REC",
+   "role": "サステインペダル。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ページをめくります。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "サウンドを閲覧します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "楽器タイプを選びます。"
+  }
+ ],
+ "gestes": [],
+ "modes": [
+  {
+   "nom": "楽器タイプ",
+   "texte": "Stage 77、Suitcase、Early Felt、Bell Dyno(エレクトリックピアノ)、Vibes、Marimba。ノブ K1〜K4 が、表示中のページの 4 枚のカードを設定します。"
+  }
+ ],
+ "a_savoir": [
+  "FM-1 のキーのベロシティは SETUP の TOUCH で設定します:LIGHT、MEDIUM、HEAVY、FIXED。"
+ ],
+ "source": {
+  "url": "https://github.com/leonardoMirabal/frodhes/blob/33c9730c04f1c72b1319aec68124b8759419fd68/README.md",
+  "commit": "33c9730c04f1c72b1319aec68124b8759419fd68"
+ },
+ "d_apres_le_code": false
+}

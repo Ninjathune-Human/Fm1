@@ -1,0 +1,70 @@
+{
+ "id": "duell",
+ "resume": "DUELL は FM-1 をバイティンバル・シンセに変えます:完全な 2 つのパート、それらを一緒に演奏する 3 つの方法(DUEL、STEREO、LAYER)、各サウンドの 2 つのバージョンの間を滑らかに移る MORPH。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "離したときにオクターブを下げます。ロータリーノブと押し続けると、そのカードを初期値に戻します。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "離したときにオクターブを上げます。ダイアログでは決定です。"
+  },
+  {
+   "commande": "FX",
+   "role": "パートのエフェクトページ。押し続けると PERFORM が開き、16 個の白鍵がホールドされたエフェクトになります。"
+  },
+  {
+   "commande": "GLO",
+   "role": "MIXER(2 つのパートのレベルとパン)を開きます。押し続けると、どのページからでもノブがそのレベルを設定します。"
+  },
+  {
+   "commande": "HOME",
+   "role": "MORPH ページを開きます。押し続けると、メニューが開きます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "今いる場所によって、PATCHES、PATTERNS、MULTIS を開きます。押し続けると、スロットの上書きを提案します。"
+  },
+  {
+   "commande": "REC",
+   "role": "シーケンサーのページでは録音を待機状態にします。それ以外では、HOLD のオン/オフを切り替えます。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "サブページを切り替えます。一覧では移動します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "選んだパートのサウンドを読み込みます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "パート 1 または 2 を選びます。MORPH では PART 1、BOTH、PART 2。"
+  }
+ ],
+ "gestes": [
+  "HOME を押し続ける:メニュー。",
+  "FX を押し続ける:PERFORM ページ。",
+  "GLO を押し続ける:2 つのパートのレベルとパン。"
+ ],
+ "modes": [
+  {
+   "nom": "DUEL",
+   "texte": "デュアルモノ:パート 1 が左、パート 2 が右で、エフェクトも含めて分離されます。"
+  },
+  {
+   "nom": "STEREO",
+   "texte": "2 つのパートを 1 つのステレオ空間に置きます。ヘッドホン向けです。"
+  },
+  {
+   "nom": "LAYER",
+   "texte": "初期設定のモード:両方のパートを一緒に鍵盤で演奏し、ベロシティのクロスフェードと鍵盤のスプリットが使えます。"
+  }
+ ],
+ "source": {
+  "url": "https://github.com/oscillr/DUELL/blob/f48c5340be18ab98870fb5a47a237bdbb5729cf2/docs/QUICKSTART.md",
+  "commit": "f48c5340be18ab98870fb5a47a237bdbb5729cf2"
+ },
+ "d_apres_le_code": false
+}

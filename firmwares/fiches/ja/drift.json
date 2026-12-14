@@ -1,0 +1,81 @@
+{
+ "id": "drift",
+ "resume": "アンビエント楽器:繰り返すジェネレーティブなユークリッド・シーケンサーの上に、温かいシンセ、パッド、プラックが重なります。1 トラック、8 ボイス。ディレイとリバーブは、スプリングからシマーまで揃っています。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤のオクターブをライブで下げます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤のオクターブをライブで上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "ディレイ、リバーブ、テープ、その他。"
+  },
+  {
+   "commande": "ENV",
+   "role": "ADSR エンベロープ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "モジュレーション。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "フィルター。"
+  },
+  {
+   "commande": "GLO",
+   "role": "オシレーター 1、次にオシレーター 2。"
+  },
+  {
+   "commande": "HOME",
+   "role": "パッチ一覧を開きます。もう一度押すと、削除の確認が開きます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "パッチを保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "シーケンス 1。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンス 2。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "トランスポートを開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "パッチをお気に入りにします。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポを設定します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "一覧からパッチを選びます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "ローパスフィルターを設定します。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "a_savoir": [
+  "3 つのサンプルスロットはそれぞれ約 7.38 秒、モノラルで 22,050 Hz です。",
+  "他のファームウェアのプロジェクトやサンプルとの互換性は保証されません。ファームウェアを切り替える前に保存してください。"
+ ],
+ "source": {
+  "url": "https://github.com/FBNFRTG/drift-fm1/blob/08b65e1233fea6b542f9f22629ad6c1d761c7667/README.md",
+  "commit": "08b65e1233fea6b542f9f22629ad6c1d761c7667"
+ },
+ "d_apres_le_code": false
+}

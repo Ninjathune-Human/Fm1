@@ -1,0 +1,39 @@
+{
+ "id": "fart",
+ "resume": "いたずら楽器:本物を録音した 10 種類の音(CC0)、リバーブ、ディレイ、16 ステップのループ。27 個のキーがサンプルを鳴らし、1 小節のループを録音できます。",
+ "commandes": [
+  {
+   "commande": "PLAY",
+   "role": "ステップ 1 からループを開始するか、ループを残したまま再生と録音を止めます。"
+  },
+  {
+   "commande": "REC",
+   "role": "1 回押す:停止中はステップ 1 から録音を始め、再生中はオーバーダブのオン/オフを切り替えます。1 秒押し続ける:ループ全体を消去します。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ、40〜240 BPM、1 クリックにつき 1 BPM。120 から始まります。"
+  },
+  {
+   "commande": "Touches",
+   "role": "27 個のキーはそれぞれサンプル全体を鳴らします。10 種類の音が鍵盤上で繰り返されます。"
+  }
+ ],
+ "gestes": [
+  "REC を 1 秒押し続ける:ループを消去します。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "ループはメモリー内にのみ存在します。FM-1 の電源を切ると消えます。",
+  "KNOB 1〜4 でリバーブ、ディレイ、ディレイタイム、ディレイのリピートを設定します。シンセも、ソングモードもありません。"
+ ],
+ "source": {
+  "url": "https://github.com/adamcharleswilsonmusic-code/Fart-Machine-One/blob/5e49a216c18c6e0a7e5e42bef43843b40ad9ea5f/README.md",
+  "commit": "5e49a216c18c6e0a7e5e42bef43843b40ad9ea5f"
+ },
+ "d_apres_le_code": false
+}

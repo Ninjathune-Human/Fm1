@@ -1,0 +1,107 @@
+{
+ "id": "arctic",
+ "resume": "Arctic Scream p0larpatch:GR!MM をベースにしたダーク・ドローンのファームウェア。6 つのボイスを共有する 4 トラック、64 ステップのシーケンサー、コード、アルペジエーターを備えます。Holvut ソースは唸るフィードバックループで、DRONE ページは保持した音を自ら動かし、同じ動きは二度とありません。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。保存メニューでは戻る。EDIT を押しながら:元に戻す。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。保存メニューでは決定。EDIT を押しながら:やり直す。SEL を押しながら:トラックの LATCH のオン/オフ。"
+  },
+  {
+   "commande": "FX",
+   "role": "TAPE、GRAIN、DELAY、SPACE、MASTER、DRIVE、AIR を順に切り替えます。押し続けると PERFORM:鍵盤でエフェクトを演奏します(FREEZE から STUTTER)。黒鍵で GENERATE が始まります。"
+  },
+  {
+   "commande": "SEL",
+   "role": "SCALE、次に CHORD を開きます。押して離すと、トラックのコードモードをオン/オフします。"
+  },
+  {
+   "commande": "ENV",
+   "role": "トラックのエンベロープ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO ページを開きます。2 回押すと DRONE(BORGA、STOARBMA、GOHCCAT)が開きます。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "SOUND ページ(ソースの 4 つのノブ)、次に SOURCE。ソースによって追加ページ(FM、LOOP)があります。OCT-/OCT+ と一緒に押し続けると:元に戻す/やり直す。"
+  },
+  {
+   "commande": "GLO",
+   "role": "SONG ページ:16 ステップのチェーン。各ステップはスロットとその繰り返し回数です。押し続けると、キー 1〜4 が T1〜T4 をミュート、キー 5〜8 がソロにし、他のキーはワンショットを鳴らします。"
+  },
+  {
+   "commande": "HOME",
+   "role": "ホーム:各トラックの波形、その音色、テンポ。押し続けると SYSTEM、さらに押すと SYSTEM 2〜4 と NETWORK。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "保存ページ(PROJECTS、SOUNDS)。キー 1〜4 と押し続けると、スロット A〜D を呼び出し、5〜8 で保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターを開きます。押し続けると、そのトラックでオン/オフします。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "64 ステップのグリッド、次にパターン設定を開きます。SELECT でカーソルを動かします。押し続けると、白鍵 1〜8 がステップツールになります。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "シーケンサーを開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "停止中は、各鍵が選んだステップにそのノートを書き込みます。再生中は、弾いた内容が最も近いステップに入ります。ノブを回しながら押し続けると MOTION:動きが記録されてループします。1 秒押し続けると、トラックのパターンを消去します。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "HOME ではテンポ。シーケンサーではカーソルを動かします。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "選んだトラックに、次または前のサウンドを読み込みます(工場出荷の 38 サウンドをカテゴリー別に、そのあとあなたのサウンド)。シーケンサーではテンポを設定します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "作業するトラック、T1〜T4 を選びます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "選んだトラックを演奏します。鍵盤は 1 オクターブ下がり、F 2 から始まります。"
+  }
+ ],
+ "gestes": [
+  "LFO を 2 回押す:DRONE ページ。",
+  "SEL を押して離す:コードモード。",
+  "ARP を押し続ける:アルペジエーター。",
+  "SEL を押しながらシーケンサーのノブを回す:その値をステップにロックします。",
+  "EDIT を押し続けて OCT-:元に戻す。PRESETS でサウンドを次々と見て回った分もまとめて戻せます。"
+ ],
+ "modes": [
+  {
+   "nom": "絶叫の 6 つのシーン",
+   "texte": "6 つのプリセット(POLAR HOWL、WENDIGO、FROZEN SCREAM、WHITEOUT、DEAD SIGNAL、ICE WRAITH)は LATCH でノートを保持します。ICE WRAITH が起動時のサウンドです。"
+  }
+ ],
+ "a_savoir": [
+  "サンプルは付属しません。4 つのスロットはエディターで埋めてください。",
+  "保存データは GR!MM のものとは別です。空のプロジェクトから始まります。",
+  "作業は、シーケンサーが止まりすべてが無音のときに自動で保存されます。保持中のドローンは保存を遅らせ、ヘッダーに SAVES WHEN SILENT と表示されます。",
+  "FM-1 の負荷が高いとき、新しいノートは最も小さく消えかけているノートを引き継ぎます。最後の手段としてノートが落とされます(CPU FULL: NOTE DROPPED)。",
+  "鍵盤は F2 から始まり、すべてが 1 オクターブ下に並びます。ドローン向けです。"
+ ],
+ "source": {
+  "url": "https://github.com/PolarPatch/Arctic-scream-FM-1/blob/23af2a6e154821e72e135ed5fffb7233a6e1b23c/MANUAL.md",
+  "commit": "23af2a6e154821e72e135ed5fffb7233a6e1b23c"
+ },
+ "d_apres_le_code": false
+}

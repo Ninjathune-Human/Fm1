@@ -1,0 +1,119 @@
+{
+ "id": "melodee",
+ "resume": "シーケンサー付きのマルチエンジン・シンセ:4 つのシンセトラック(PROPHET、FM6、CZ-1、SID、DRUM、または MIDI トラック)と、最大 4 つの MIDI トラックを追加でき、64 ステップのパターン、ソング、70 のスケール、自動コードを備えます。各ボタンがそのページ群を開き、押し続けるとレイヤーまたはアクションが開きます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "Stage ではオクターブを下げます(OCT- と OCT+ を同時に押すと、ゼロに戻ります)。それ以外では、戻る/キャンセル。EDIT を押し続けると:さらに取り消します。ステップ編集では、カーソルを動かします。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "Stage ではオクターブを上げます。それ以外では、入る、決定、または開く。ページによっては、押し続けるとアクションシート(Init sound、Copy to...、Add track、Remove track...)が開きます。EDIT を押し続けると:やり直します。"
+  },
+  {
+   "commande": "FX",
+   "role": "トラックのエフェクトラック(NOTE TAIL、NOTE ECHO、次に 3 つの共有スロットを持つ Shared 行)。押し続ける:マスター上の 27 の SLOOP エフェクトを、キーごとに 1 つ、押している間だけ。ダブルプレスで、レイヤーが開いたままになります。"
+  },
+  {
+   "commande": "SEL",
+   "role": "SEL と印刷されていますが、Melodee では SCL と呼ばれます:SCALES(ファミリー、スケール、ROOT、QNT)、次に SCL の設定(ROOT、お気に入り、QNT、TRN)、次に CHORD。押し続ける:クイックレイヤー、キーで ROOT、ノブでスケールとコード。ダブルプレスでロックします。"
+  },
+  {
+   "commande": "ENV",
+   "role": "ENV のページ(ATK、DEC、SUS、REL)、次に ENV DEST(フィルター、ピッチ、シェイプ)。ノート編集で押し続けると:細かい長さと SLIDE。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO のページ(RATE、WAVE、PHS、FADE)、LFO 2、LFO DEST、次に MOD(4 ルート)。ノブを回しながら押し続けると:一時的な設定で、離すと元に戻ります(OCT+ で保持)。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "トラックのエンジンのページ。押し続ける:取り消し(最後のサウンドまたはパターンの読み込み、テイク、キャプチャー。最大 8 段階)。NOTES では、1 回押すと選択中のノートを削除します。録音中に押し続けると、再生ヘッドが通過するところを消去します。"
+  },
+  {
+   "commande": "GLO",
+   "role": "MIXER(LEVEL、PAN、MUTE)、次に GLOBAL(A4、BUDGET、CLK、TUNE)、次に SYSTEM(MIDI 入力、DRUM チャンネル、ROUT)。押し続ける:キー上のミュートとソロのレイヤー、TAP テンポ、ノブでトラックのレベル。GLO + PLAY:止めずに最初から再開します。"
+  },
+  {
+   "commande": "HOME",
+   "role": "再生画面の Stage に戻ります。Stage でもう一度押すと、コードビュー(五度圏)が開きます。押し続ける:設定メニュー(色、HOLD、LIGHTS、AUTOSAVE、HOME SELECT...)。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "PRESETS、USER、PROJECT。押し続ける(または SAVE + REC):プロジェクトをそのスロットに書き直します。先に再生が止まります。"
+  },
+  {
+   "commande": "ARP",
+   "role": "ARP のページ(MODE、Rate、Octave、Gate)、次に ARP 2(SWG、PROB、HOLD、ORD)。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサー群:NOTES(ピアノロール、DRUM トラックではグリッド)、PATTERN、TEMPO、PATTERNS、SONG、MOTION。押し続ける:PATTERNS グリッド。最初の 8 つの白鍵でパターンを、最初の 8 つの黒鍵でトラックを選びます。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "すべてのトラックを開始/停止します。REC + PLAY で、待機状態と開始を 1 回の操作で行います。"
+  },
+  {
+   "commande": "REC",
+   "role": "再生を始めずに、選んだトラックを待機状態にする/解除します。再生中は、次のパターンの開始時に録音が始まり、次の REC まで続きます。押し続ける:Capture、最後に演奏した小節をパターンに書き込みます。SONG では、ジャムがアレンジになります。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "マスター音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "開いているセクションのページを、どちらの向きにもめくります。Stage では、HOME SELECT が指すもの(初期設定では BPM)を設定します。GLO + SELECT:すべてのページで GLO SELECT の設定。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "トラックのサウンドを閲覧します(KNOB 1 が一覧:カテゴリー、FAV、RECENT、KNOB 2 がサウンド)。エンジンのページではセクション間を飛び、NOTES ではズームします。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "すべてのページで、1 から最後に使ったものまでのトラックを選びます。画面がその色になります。"
+  },
+  {
+   "commande": "Touches",
+   "role": "QNT に従って、選んだトラックをスケールで演奏します(OFF は半音階、SNAP、WHITE、ALL、MPC)。レイヤーとグリッドでは、パターン、エフェクト、ルート、ドラムレーンも選びます。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "QNT WHITE:スケールは白鍵のみ、C4 が ROOT を演奏します。DRUM グリッドでは:ステップ。SEQ を押し続けると:パターン 1〜8。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "QNT WHITE:ミュートされます。DRUM グリッドでは:レーン。SEQ を押し続けると:トラック 1〜8。"
+  }
+ ],
+ "gestes": [
+  "GLO または SEL を押し続ける:そのクイックレイヤー。300 ms 以内にダブルプレスでロック、1 回押すと閉じます。",
+  "EDIT を押し続けて OCT- または OCT+:さらに取り消す、またはやり直す。",
+  "SEQ を押し続け、パターンキーを 1 秒押し続ける:OCT- で終了、同じキーでパターンを消去、別のキーでコピー。C# で長さが半分、D# で 2 倍になります。",
+  "OCT+ を押し続けて SELECT、KNOB 1、KNOB 2 を回す:範囲を選びます(ノート、USER バンクのサウンド)。"
+ ],
+ "modes": [
+  {
+   "nom": "Stage",
+   "texte": "HOME 画面:1 トラック 1 行(サウンド、パターン、演奏されたステップ)、波形の前に演奏中のノート。4 つのノブはエンジンに応じてトラックのサウンドを設定します:PROPHET は CUTOFF、RES、フィルターエンベロープ、リリース。FM6 は MLVL、MRAT、MEG、DTUN。CZ-1 は WAVE、DCW、DETUNE、VIBRATO。SID は WAVE、PW、CUT、RES。DRUM は TUNE、TONE、DECY、SNAP。"
+  },
+  {
+   "nom": "NOTES",
+   "texte": "SEQ。KNOB 1 STEP でステップを移動し、KNOB 2 PITCH でノートを変更または挿入し、KNOB 3 LENGTH で長さ、KNOB 4 VEL でベロシティを設定します。EDIT で選択中のノートを削除し、OCT+ でそのシート(Move、Copy、Delete...)が開きます。"
+  },
+  {
+   "nom": "録音",
+   "texte": "REC でトラックを待機状態にします。停止中で待機状態のとき、最初のノートで再生が始まり、ステップ 0 から録音されます。演奏はそのまま(タイミング、ベロシティ、長さ)保持されます。必要なら、SEQ > TEMPO > QNT であとからテイクをクオンタイズします。EDIT を押し続けると、テイクを取り消します。"
+  }
+ ],
+ "a_savoir": [
+  "AUTOSAVE:停止中に 5 秒間操作がないと、スロットのあるプロジェクトはそこに自動で保存されます。HOME を押し続けて > AUTOSAVE でオフにします。",
+  "MIDI:USB と TRS の入力。GLO > SYSTEM > ROUT でトラック 1〜4 を演奏する 4 つのチャンネルを選ぶか、SEL ですべてを選んだトラックに送ります。キーはトラックのチャンネルで送信します。"
+ ],
+ "source": {
+  "url": "https://github.com/keremimo/melodee/blob/f40dd70fd8b497b5372ee5de886e4dfae1cd8062/README.md",
+  "commit": "f40dd70fd8b497b5372ee5de886e4dfae1cd8062"
+ },
+ "d_apres_le_code": false
+}

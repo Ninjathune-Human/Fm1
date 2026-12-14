@@ -1,0 +1,105 @@
+{
+ "id": "gator",
+ "resume": "GATOR は FM-1 を、Mutable Instruments の Plaits モジュールにならったモノフォニックのマクロオシレーターに変えます:24 のシンセシスモデル、LPG、ADSR エンベロープ、2 つの LFO、8 ルートのモジュレーションマトリクス、16 のプリセット。HOME では、K1〜K4 が HARMONICS、TIMBRE、MORPH、移調です。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤のオクターブを下げます(−3〜+3)。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤のオクターブを上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "LPG と出力のページ:K1 DECAY(LPG と内部エンベロープのディケイ)、K2 COLOUR(VCA からフィルターまで)、K3 OUT>AUX(2 つの出力のミックス)、K4 STEREO(100:OUT が左、AUX が右)。"
+  },
+  {
+   "commande": "SEL",
+   "role": "GATOR では SCL と呼ばれます:アテニュバーター、K1 FM、K2 TIMBRE、K3 MORPH(−100〜+100)。TRIG では、内部エンベロープをピッチ、TIMBRE、MORPH に対してスケーリングします。"
+  },
+  {
+   "commande": "ENV",
+   "role": "モジュレーション・エンベロープ、ノートごとに始まる ADSR:K1 ATTACK、K2 DECAY、K3 SUSTAIN、K4 RELEASE。単独では何もしません:マトリクスの ENV ソースです(GATE では音量でもあります)。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO 1 と 2:K1 と K3 が速さ、K2 と K4 が形(SINE、TRI、SAW、SQUARE、S&H、SMOOTH)。SELECT と ALGORITHM:SYNC、ノートごとに LFO が再スタートします。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "モジュレーションマトリクス、8 ルート:SELECT または ALGORITHM でルートを選び、K1 がソース、K2 がデスティネーション、K3 が 5 刻みの深さ、K4 が 1 刻みの深さです。"
+  },
+  {
+   "commande": "GLO",
+   "role": "グローバル設定:K1 GLIDE、K2 BEND RANGE、K3 FINE TUNE、K4 MIDI CH(OMNI または 1〜16)。SELECT で LEGATO。"
+  },
+  {
+   "commande": "HOME",
+   "role": "メインページ:モデルとその設定。押し続けてキー 1〜24:モデルを選びます(キーの LED が現在のモデルを示します)。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "プリセットのページを開きます。SELECT でスロットを選び、もう一度 SAVE で書き込みます。他のページボタンでキャンセルします。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "プレイモードを変更します:TRIG、次に GATE、次に DRONE(GATE と DRONE では点灯)。"
+  },
+  {
+   "commande": "REC",
+   "role": "HOLD:離したあともノートが鳴り続けます(点灯)。オフにすると、すべてのノートを解放します。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "HOME ではモデルを 1 つずつ(1〜24)。他のページでは、それぞれが示すもの(ルート、SYNC、LEGATO、スロット)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "プリセット 1〜16 を順に進み、すぐに読み込まれます。SAVE 以外のすべてのページで使えます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "HOME ではモデルを 8 つずつ(次のバンク)。"
+  },
+  {
+   "commande": "Touches",
+   "role": "ノート、モノフォニック、後着優先:ノートを離すと、押さえている前のノートに戻ります。ベロシティはありません(127 のうち 100)。"
+  }
+ ],
+ "gestes": [
+  "HOME を押し続けてキー 1〜24:モデル。",
+  "ノブは速く回すほど加速します:1 ステップ、次に 2、4、8。モデル、LFO の形、スイッチ、K4 FREQUENCY は常に 1 ステップずつ進みます。"
+ ],
+ "modes": [
+  {
+   "nom": "GATE",
+   "texte": "初期設定のモード:音量は ENV ページの ADSR に従い、キーを押している間ノートが鳴り、各ノブはすぐに聞こえます。"
+  },
+  {
+   "nom": "TRIG",
+   "texte": "TRIG にケーブルをつないだモジュールのように:キーが LPG を叩き、キーを押したままでも DECAY(FX)の速さでサウンドが減衰します。叩いたあとで変えた設定は、次のノートで聞こえます。"
+  },
+  {
+   "nom": "DRONE",
+   "texte": "ケーブルなしのモジュールのように:LPG はバイパスされ、サウンドは連続し、キーはピッチだけを変えます。"
+  },
+  {
+   "nom": "HOME",
+   "texte": "上部にバンク(A、B、C)、モデル番号とその名前。HARM、TIMBRE、MORPH の行には、そのモデルでのパラメーターの働きが表示されます。K4 は ±24 半音で移調します。下部にはオシロスコープがあります。"
+  }
+ ],
+ "a_savoir": [
+  "プリセット番号のあとのアスタリスク(P3*)は、未保存の変更を示します。",
+  "MIDI:ノート(ベロシティは VEL ソースへ)、CC 1 ホイール、CC 16、17、18 が HARMONICS、TIMBRE、MORPH、CC 19 がモデル、プレッシャー、ピッチベンド。チャンネルは GLO で設定します。"
+ ],
+ "source": {
+  "url": "https://github.com/npi3pak/fm1-gator/blob/92f923e0b9fe6101d5cd422cffa5946ce20d785a/docs/MANUAL.md",
+  "commit": "92f923e0b9fe6101d5cd422cffa5946ce20d785a"
+ },
+ "d_apres_le_code": false
+}

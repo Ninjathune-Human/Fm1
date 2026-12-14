@@ -1,0 +1,78 @@
+{
+ "id": "scintilla",
+ "resume": "Scintilla は、1981 年の Elka Synthex を FM-1 上に再現したものです:80 の工場出荷サウンド(ポール・ウィッフェンの Laser Harp を含む)を、オリジナルとサンプル単位で比較しています。8 ボイスの 2 つのレイヤー(シングル、スプリット、ダブル)、ポリ、モノ、ユニゾン、コーラス、リバーブ。4 つのノブは画面に表示されたものを設定します。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "コーラス(オフ、1、2、3)、音量、ユニゾンのデチューン、コード。もう一度押すと:リバーブ(オフ、プレート、ルーム、ホール、ギャラクティック)、サイズ、ダンピング、ミックス。"
+  },
+  {
+   "commande": "SEL",
+   "role": "SCL と呼ばれます:ジョイスティックのページ、X、Y、2 つの BEND の深さ。もう一度押すと:ジョイスティックを中央に戻します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "FILTER、FILTER ENV、AMP ENV。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO 1(速さ、形、ピッチへ、カットオフへ)、LFO 2(速さ、形、ジョイスティックの 2 つの深さ)。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "OSC 1、OSC 2、MIX(もう一度押すと次のページ)。"
+  },
+  {
+   "commande": "GLO",
+   "role": "グライドのモード、量、速さ。ポリ、モノ、ユニゾン。もう一度押すと:SETTINGS(TOUCH、DEPTH、FLOOR、VELO)。"
+  },
+  {
+   "commande": "HOME",
+   "role": "カットオフ、レゾナンス、フィルターエンベロープの量、アンプリチュードのリリース。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ジョイスティックの上下:ピッチベンド(BEND の深さによってはフィルターも)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "80 の工場出荷サウンド:PRE 10〜49 と MEM 10〜49、Synthex のアドレス。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "ジョイスティックの左右:LFO 2 をピッチへ(左)またはフィルターへ(右)。"
+  },
+  {
+   "commande": "Touches",
+   "role": "パッチの指定どおりに、8 ボイスの 2 つのレイヤーを演奏します。下の 2 段は力を感知します(ベロシティとアフタータッチ、SETTINGS で有効にします)。一番上の段は 100 で演奏されます。"
+  }
+ ],
+ "gestes": [],
+ "modes": [
+  {
+   "nom": "ページ",
+   "texte": "KNOB 1〜4 が画面の 4 つのパラメーターを設定します。変更は両方のレイヤーに適用され、それぞれ自分の値から動きます。アドレスのあとのアスタリスク:サウンドがプリセットと異なります。"
+  }
+ ],
+ "a_savoir": [
+  "サウンドの編集は保持されません(まだ):プリセット、オクターブ、ページは保持されます。",
+  "USB と DIN の MIDI、どのチャンネルでも:ノートとベロシティ、ピッチベンド、CC1 はジョイスティックの左(ビブラート)、CC7 音量、CC74 カットオフ、CC91 リバーブ、CC93 コーラス、プログラムチェンジ、プレッシャー。"
+ ],
+ "source": {
+  "url": "https://github.com/joakimeriksson/scintilla-fm1/blob/83b375200caa281c22be840970c921efdce0a7fc/firmware/README.md",
+  "commit": "83b375200caa281c22be840970c921efdce0a7fc"
+ },
+ "d_apres_le_code": false
+}

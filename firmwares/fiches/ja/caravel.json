@@ -1,0 +1,100 @@
+{
+ "id": "caravel",
+ "resume": "Felucca の後継となるマルチエンジン・シンセ:工場出荷プリセット付きの 16 のエンジン(ANALOG、SEM、HADES、PHASE、LOFI、TRIO、WHEEL、FM6、PHYS、VOICE、SAMPLE、GRAIN、DRUM、NOISE、実験的な DRONE)、8 つのボイスを共有する 4 トラック、64 ステップのシーケンサー、エフェクト、モジュレーションマトリクス、MIDI。バージョン 0.6.0 では、リバーブのテクスチャーを固定する STASIS が加わりました。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "1 オクターブ下げます。OCT+ と同時に押すと、オクターブ 0 に戻り、トラックで LATCH が保持しているノートを解放します。確認画面(プロジェクトの互換性)では CANCEL。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "1 オクターブ上げます。決定としても働きます:STASIS の ADD または BLEND の開始、マクロのマップを開く、SAVE > PROJECT からプロジェクトをライブで読み込む、互換性画面での TEST。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクト群を開きます:FX(センド)、DLY、REVERB、CHORUS、INSERT、INSERT 2、SLICER。各画面に 4 つの設定からなる 2 つのグループが表示されます。"
+  },
+  {
+   "commande": "ENV",
+   "role": "ENV と ENV DEST を開きます。繰り返し押すと、PAIR(Pair Morph)と MACRO のページにも進みます。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO ページを開きます。繰り返し押すと LFO2 に進みます。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "どのページからでも EDIT ページを開きます。STEP 画面で、ノートキーを押し続けると、そのステップのロックを消去します。"
+  },
+  {
+   "commande": "GLO",
+   "role": "グローバルなショートカット:GLO を押し続けて SELECT でテンポを設定。GLO を押し続けて HOME で、触った設定を HOME 画面に追加します。"
+  },
+  {
+   "commande": "HOME",
+   "role": "HOME 画面に戻ります。押し続けると設定メニュー(MENU)が開き、SELECT で行を順に進みます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "保存を開きます(SAVE > PROJECT、スロット A〜D)。読み込みのあとに押し続けると、読み込みを取り消します。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサー(ピアノロール付きの STEP ページ)を開きます。SEQ を押し続けて F5:カーソル位置のステップを消去。SEQ を押し続けて REC:ステップ録音を待機状態にします。"
+  },
+  {
+   "commande": "REC",
+   "role": "録音を待機状態にします(モードによってライブまたはステップ録音)。普通に押すと解除します。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "アクティブな行またはグループを選びます。その役割は MENU > CONTROL > SELECT(BPM、PAGE、MODW または VEL、初期設定は PAGE)で決まります。PAGE では、上のグループ、下のグループ、次のページの順に巡ります。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "トラックのエンジンのプリセット一覧を開きます。ステップ録音中は、ステップを選びます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "トラックを選びます。メニューで(HOME を押し続けながら)押し続けると、VOICES に進みます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "トラックのノートを演奏します。CHORD ページで LATCH がオンのとき、離しても音は鳴り続けます。"
+  }
+ ],
+ "gestes": [
+  "HOME を押し続ける:設定メニュー。",
+  "GLO を押し続けて HOME:たった今回した設定を HOME 画面に追加します。",
+  "GLO を押し続けて SELECT:テンポを設定します。",
+  "SEQ を押し続けて F5:カーソル位置のステップを消去します(CLEAR STEP)。",
+  "SEQ を押し続けて REC:ステップ録音(STEP REC)を待機状態にします。同じ操作を繰り返すと LIVE REC に切り替わります。",
+  "OCT- と OCT+ を同時に:オクターブ 0 に戻り、トラックの LATCH ノートを終了します。",
+  "読み込みのあとに SAVE を押し続ける:読み込みを取り消します。"
+ ],
+ "modes": [
+  {
+   "nom": "STASIS(0.6.0)",
+   "texte": "トラックの REV センドを 85〜90% にし、FX > REVERB を開いて STASIS タイプを選びます。CAPT を LIVE にして約 0.6 秒演奏し、HOLD を選ぶと、取り込んだ音が離したあとも続きます。STR がテクスチャーの量を、MOTN がその動きを設定します。STOP で解放します。FX > LAYER では、ADD モードで新しい音を混ぜ(AMT でその割合を設定)、BLEND モードで 1〜30 秒かけて新しいテクスチャーへクロスフェードします。どちらも OCT+ で発動します。"
+  },
+  {
+   "nom": "パーソナル HOME とマクロ",
+   "texte": "HOME には 4 つのノブが表示され、アクティブな行が 1 つ拡大されます。GLO + HOME で設定を追加します。HOME を押し続けて EDIT CELLS で並べ替えや削除ができます。ENV が MACRO のとき、マクロを回して OCT+ を押すとそのマップが開きます:マクロあたり最大 4 つのパラメーター、トラックあたり 4 つのマクロ。ENV が PAIR のとき、2 つのメロディートラックがブレンドされます(Pair Morph)。"
+  },
+  {
+   "nom": "シーケンサー",
+   "texte": "コード、タイ、確率、条件、ラチェット、オートメーション付きの 64 ステップ・シーケンサー。再生中、SAVE > PROJECT でパート A〜D を保持してライブで起動できます(LOAD のあと OCT+)。読み込みはトラック 1 のループの終わりに行われます。"
+  }
+ ],
+ "a_savoir": [
+  "0.6.0 のプロファイルには HALL と STASIS が含まれます。ROOM、SPRING、SLICE エンジンは削除されました(トラックエフェクトの SLICER は残ります)。それらを使う古いプロジェクトでは、置き換え案とともに CANCEL / TEST が表示されます。",
+  "STASIS が有効な間、テンポ・ディレイは一時停止します。取り込まれたオーディオは揮発性 RAM にあり、プロジェクトには保存されません。",
+  "DRONE エンジンは実験的です。SCL と CHORD のページは、設定グループの下にそのキーを表示します。",
+  "ドキュメントによると、実機 FM-1 でのテストはまだ保留中で、継承したコントロールについては Felucca のマニュアルを参照するよう案内されています。"
+ ],
+ "source": {
+  "url": "https://github.com/bonszaimusic/caravel/blob/89bf631f01cda2a68f3a85cdb9e81dcbbf53088c/docs/menus-and-pages.md",
+  "commit": "89bf631f01cda2a68f3a85cdb9e81dcbbf53088c"
+ },
+ "d_apres_le_code": false
+}

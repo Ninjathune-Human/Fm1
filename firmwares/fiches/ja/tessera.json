@@ -1,0 +1,86 @@
+{
+ "id": "tessera",
+ "resume": "Tessera はジェネレーティブなファームウェアです:4 つのトラックがそれぞれ、ステップ、アルペジオ、または 13 のジェネレーターのひとつを演奏し、周囲のページがフレーズを進化させ、形式を組み立て、あらゆるものからあらゆるものをモジュレートします。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "HOME では:オクターブを下げます。それ以外では Back:シート、リスト、マップを閉じます。押し続ける:ページの 2 つ目のノブ(GEN、RANDOM、ジェネレーターの 2 つ目のレイヤー)。EDIT を押し続けると:取り消し。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "HOME では:オクターブを上げます。それ以外では Enter:カーソルの下の行、ノート、モッドを決定します。押し続ける:ページのシート(なければ NO SHEET)。EDIT を押し続けると:やり直し。"
+  },
+  {
+   "commande": "FX",
+   "role": "インサートとセンドのエフェクト。ノブを回しながら押し続けると、そのノブのモジュレーションを設定します。"
+  },
+  {
+   "commande": "SEL",
+   "role": "SCALES、SCL、CHORD のページ。押し続ける:クイック SET、キーが ROOT を設定し、KNOB 1〜4 が ROOT、SCL、CHRD、VOIC を設定します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "ENV と ENV DEST のページ(FM6 トラック:EG RATE、EG LVL、PITCH EG、PITCH LV)。HOME で OCT- / OCT+ と押し続ける:選んだトラックを 1 オクターブ下げる / 上げる。"
+  },
+  {
+   "commande": "LFO",
+   "role": "MODS、MATRIX、LFO、LFO 2、ORGANIC、LFO DEST のページ(FM6 トラック:そのあと FM LFO)。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "サウンドの編集ページとそのマップ(Page map)。OCT- / OCT+ と押し続けると:取り消し / やり直し。"
+  },
+  {
+   "commande": "GLO",
+   "role": "MIXER、PERF、PIECE、CHAIN、ENTRIES、LANDSCAPE、SYSTEM、MIDI IN、MIDI OUT。押し続ける:クイック設定、黒鍵が T1〜T4 をミュート、白鍵がソロ、F4 でテンポをタップ。PRESETS と一緒に:トラックのサウンドを閲覧します。"
+  },
+  {
+   "commande": "HOME",
+   "role": "4 つのトラックのホームページ。押し続けると、メニュー。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "USER、PROJECT、PRESETS のページ。押し続ける(または SAVE + REC):プロジェクトをそのスロットに保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "トラックのノートがどのように形づくられるか:MODE に応じて EVOLVE、FORM、TWEAK、TIMING など。トラックの MODE は決して変えません。ノブを回しながら押し続けると:そのノブのヘルプカード。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "最初に GEN(KNOB 1 = MODE)、次にトラックのモードが演奏するもの:NOTES、ARP または PATTERN、TEMPO、PATTERNS、SONG。押し続ける:PATTERNS。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始します。すべてのジェネレーターがシードの先頭からやり直します。"
+  },
+  {
+   "commande": "REC",
+   "role": "次に押すまで、選んだトラックを録音します。押し続ける:最後の数小節をプリントまたはキャプチャーします(ジェネレーターまたは ARP を STEP に)。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "表示中のセクションのページをめくります。HOME または MIXER では、テンポを設定します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "すべてのページで、トラックを選びます。"
+  }
+ ],
+ "gestes": [
+  "EDIT を押し続けて OCT- または OCT+:取り消しまたはやり直し。",
+  "SAVE + REC:プロジェクトをそのスロットに保存します。",
+  "FX を押し続けてノブを回す:そのノブのモジュレーションを設定します。",
+  "REC を押し続ける:最後の数小節を STEP にプリントします。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "実験的な状態です。",
+  "新しいプロジェクトにはモジュレーションがありません:自分でパッチするまで、何も動きません。"
+ ],
+ "source": {
+  "url": "https://github.com/Rastapopolix/tessera/blob/49d0475c307edf4a4686f2c3892f1cb657969bcf/MANUAL.md",
+  "commit": "49d0475c307edf4a4686f2c3892f1cb657969bcf"
+ },
+ "d_apres_le_code": false
+}

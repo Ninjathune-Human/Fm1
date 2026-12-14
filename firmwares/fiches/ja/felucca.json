@@ -1,0 +1,97 @@
+{
+ "id": "felucca",
+ "resume": "マルチエンジンのファームウェア:工場出荷プリセット付きの 13 のエンジン、4 トラック(8 ボイスを共有)、64 ステップのシーケンサー、エフェクト、モジュレーションマトリクス、USB と TRS の MIDI、USB オーディオ。完全なマニュアルはリポジトリのウィキにあります。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。アクションページ、ダイアログ、メニューでは戻ります。OCT+ と同時に押すと、オクターブがゼロにリセットされます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。アクションページ、ダイアログ、メニューでは決定です。OCT- と同時に押すと、オクターブがゼロにリセットされます。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトと SLICER。もう一度押すと次のページへ。押し続ける:パフォーマンス・エフェクト、黒鍵でミュート。"
+  },
+  {
+   "commande": "SEL",
+   "role": "スケールとコードキー。押し続けると、キーがルート音を設定します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "エンベロープ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO とモジュレーションマトリクス。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "エンジンのパラメーター。押し続けると、白鍵がエンジンを選びます。"
+  },
+  {
+   "commande": "GLO",
+   "role": "ミキサー、グローバル設定、システム。押し続ける:ミュート、ソロ、タップテンポ、KNOB 1〜4 でレベル。"
+  },
+  {
+   "commande": "HOME",
+   "role": "ホーム画面。押し続ける:メニュー。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "プリセット、ユーザーサウンド、プロジェクト。押し続ける:最後の読み込みを取り消します(もう一度でやり直し)。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーター。拍に合わせて点滅します。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサー:ステップとパターン。押し続ける:パターンをつなぐ Song。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "4 つのトラックを開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "すべてのページで、トラックの録音を待機状態にします。停止中は、再生も始めます。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ(BPM)。MENU > BPM LOCK の設定で固定できます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "HOME と SAVE > PRESETS で、トラックのサウンドを変更します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "すべてのページで、トラック T1〜T4 を選びます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "選んだトラックを F3 から G5 まで演奏します。STEP ページではノートを入力します(ドラムトラックではステップグリッド)。"
+  }
+ ],
+ "gestes": [
+  "GLO を押し続けて SELECT:BPM LOCK が有効でもテンポを設定します。",
+  "GLO を押し続けて PLAY:最初から再開します。",
+  "OCT- と OCT+ を同時に:オクターブをゼロにリセットします。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "これらのコントロールは、リポジトリのコントロール図(docs/controls.jpg)に基づきます。詳細は、README がウィキを案内しています。",
+  "2 つ目の計算経路(2ND CORE)はベータ版で、初期設定では無効です:MENU > SYSTEM > 2ND CORE。"
+ ],
+ "source": {
+  "url": "https://github.com/hugelton/Felucca/blob/d7b1b7c4099bba28854869ddb256b3d9f634cee8/README.md",
+  "commit": "d7b1b7c4099bba28854869ddb256b3d9f634cee8"
+ },
+ "d_apres_le_code": false
+}

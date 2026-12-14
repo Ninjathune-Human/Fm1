@@ -1,0 +1,76 @@
+{
+ "id": "flyfish",
+ "resume": "Flyfish は 1 曲だけを演奏します:ショパンの練習曲ハ長調 作品 10 第 1 番を、サンプリングされたスタインウェイ D で。演奏でき、形づくり(ルバート、タッチ、アクセント)、練習(スピード、ループ、自分で弾く手)、移調ができます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "1 小節戻ります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "1 小節進みます。"
+  },
+  {
+   "commande": "FX",
+   "role": "Piano ページ:STYLE、LEGATO、SOFT、TUNING。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "Sound ページ:SOUND、BRIGHT、DECAY、WIDTH。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Mix ページ:RIGHT、LEFT、REVERB、SPACE。"
+  },
+  {
+   "commande": "HOME",
+   "role": "RUBATO、TOUCH、ACCENT、PEDAL と、カスケード(または楽譜)。押し続ける:MENU(COLOR、LOOK、VIEW、PITCH)。"
+  },
+  {
+   "commande": "ARP",
+   "role": "バリエーション:KEY、MODE、BASS、ROUNDS(何周するか、初期設定は INF)。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Practice ページ:SPEED、FROM、TO、YOU。もう一度押すと MODE、RAMP、CLICK、COUNT。さらに押すと RHYTHM、CHORDS、SHOW、ERASE。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "練習曲を開始または停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "FROM と TO の小節の間のループをオン/オフします。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ(楽譜の指定は四分音符 = 176)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "すべてのページで、サウンドを変更します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "ジャンプ先の小節を選びます(演奏中は次の小節線で)。"
+  },
+  {
+   "commande": "Touches",
+   "role": "音楽に合わせて弾くには、音符をタップするか、その音を探します。曲そのもの以外は何も鳴りません。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "a_savoir": [
+  "曲は 1 つだけです:このファームウェアは自由に弾けるシンセではありません。"
+ ],
+ "source": {
+  "url": "https://github.com/delirioux/flyfish/blob/9abe2e8f5455c506cb0a5057f8a56cd42f6fdc06/README.md",
+  "commit": "9abe2e8f5455c506cb0a5057f8a56cd42f6fdc06"
+ },
+ "d_apres_le_code": false
+}

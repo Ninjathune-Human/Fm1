@@ -1,0 +1,94 @@
+{
+ "id": "min1",
+ "resume": "フィリップ・グラスの精神を受け継ぐ小さなミニマルなアンサンブル:電源を入れると自分で演奏を始め、そのあと引き継ぎます。EASY モードでは、各白鍵が調和するコードになります。4 つのモデルと 20 の曲。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "上のパートのオクターブを下げます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "上のパートのオクターブを上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "Chords ページ。SEL を押し続けると、パートを入れる/外します。"
+  },
+  {
+   "commande": "SEL",
+   "role": "押し続けると、手で演奏するモードになります:ENV、ARP、LFO、SEQ、FX でパートを入れる/外し、EDIT で前のアイデアに戻り、REC でサイクルを覚え、PLAY で曲とライブを切り替えます。"
+  },
+  {
+   "commande": "ENV",
+   "role": "Upper ページ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "Bass ページ。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "表示中のページのアイデアを引きます。SEL と一緒に:前のアイデアに戻ります。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Setup ページ。もう一度押すと System が開きます。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Form ページ。SELECT と押し続けると、テンポを設定します。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "曲とソングを保存します。押し続けると、曲をレシピの状態に戻します(SONGS ではソングを削除します)。"
+  },
+  {
+   "commande": "ARP",
+   "role": "Lower ページ。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Lead ページ。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "最初からソングを録音します。もう一度押すと保存します。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "前または次のページ。HOME を押し続けると、テンポを設定します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "曲(20)を選びます。SONGS ではソング(8)。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "コードサイクル(18、Mine、Rolled)を選びます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "コードを演奏します。EASY では、各白鍵がそのキーのコード(左が主和音)で、黒鍵は同じものに 7 度が加わります。NOTES では、ノートそのものです。"
+  }
+ ],
+ "gestes": [
+  "SEL + EDIT:前のアイデアに戻ります。",
+  "SEL + REC:コードサイクル(2〜8 コード、次に REC)を覚え、Mine になります。",
+  "SEL + 白鍵 1〜8:grow、shrink、shift、flip、freeze、slow down、speed up、new section。"
+ ],
+ "modes": [
+  {
+   "nom": "モデル",
+   "texte": "ARPEGGIO、PHASE、PATTERNS、BELLS。System ページ(Model)で選びます。それぞれ独自の曲があります。"
+  }
+ ],
+ "source": {
+  "url": "https://github.com/Reytian/fm1-min1/blob/8d6dd77d34cde4f980bd84e726d6a923f951a0dd/README.md",
+  "commit": "8d6dd77d34cde4f980bd84e726d6a923f951a0dd"
+ },
+ "d_apres_le_code": false
+}

@@ -3572,7 +3572,8 @@
    "paquet_en_ligne": "https://thefirmwarehub.com/fw/walzwerk-1.0.fwsc",
    "provenance_paquet": "release download/v1.0/walzwerk-1.0.fwsc",
    "horloge_midi": false,
-   "tempo_lie": false
+   "tempo_lie": false,
+   "vignette": "firmwares/vignettes/walzwerk.png"
   }
  ]
 }

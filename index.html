@@ -6750,8 +6750,8 @@ function buildPanel(fw) {
     if (!ficheDetails.open) return;
     const loadFiche = (key) => { if (!fiches.has(key)) fiches.set(key, fetch(`firmwares/fiches/${key}.json`).then((r) => { if (r.status === 404) return null; if (!r.ok) throw new Error(r.status); return r.json(); })); return fiches.get(key); };
     let x;
-    try { x = (FM1LANG.get() !== "fr" && await loadFiche("en/" + id)) || await loadFiche(id); }   // l'anglais des firmwares natifs (aussi en japonais, faute de fiches japonaises), sinon la fiche française
-    catch { fiches.delete(id); fiches.delete("en/" + id); if (my === ficheSeq) ficheMessage("Fiche indisponible pour le moment."); return; }
+    try { x = (FM1LANG.get() === "ja" && await loadFiche("ja/" + id)) || (FM1LANG.get() !== "fr" && await loadFiche("en/" + id)) || await loadFiche(id); }   // la fiche japonaise si elle existe, sinon l'anglaise (ou la française)
+    catch { fiches.delete(id); fiches.delete("en/" + id); fiches.delete("ja/" + id); if (my === ficheSeq) ficheMessage("Fiche indisponible pour le moment."); return; }
     if (my !== ficheSeq) return;
     if (x) renderFiche(x); else ficheMessage("Pas de fiche pour ce firmware pour l'instant.");
     if (id === "fm1va") ficheMeta.textContent = "Réimplémentation d'après Baud Girl · 102 · GPL-3.0";

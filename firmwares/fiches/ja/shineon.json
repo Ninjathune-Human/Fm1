@@ -1,0 +1,84 @@
+{
+ "id": "shineon",
+ "resume": "OberVave から育った、70 年代のストリングス・アンサンブル:1 つのキー、1 つのキーヤー、レジスター(コントラバス、チェロ、ヴィオラ、ヴァイオリン、トランペット、ホルン)、ディレイライン・アンサンブル、サウンドごとのフェイザー。4 トラック、ミキサー、MASTER、シーケンサー。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。OCT+ と一緒に:0 に戻ります。EDIT と一緒に:取り消し。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。OCT- と一緒に:0 に戻ります。EDIT と一緒に:やり直し。"
+  },
+  {
+   "commande": "FX",
+   "role": "タップ:ENSEMBLE、PHASER、DELAY、REVERB、DRIVE。押し続ける:エフェクトレイヤー、キーでノートを演奏します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "KEYER ページ:ATTACK、RELEASE、VELOCITY、GLIDE。"
+  },
+  {
+   "commande": "LFO",
+   "role": "VIBRATO ページ。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "タップ:STRINGS(弦のレジスター)、BRASS + SPLIT、TONE。STEPS では、ステップを消去します。押し続ける:演奏したノートを消去します。"
+  },
+  {
+   "commande": "GLO",
+   "role": "タップ:GLOBAL、OUTPUT。押し続ける:白鍵がトラック A〜D を開始、ミュート、ソロします。"
+  },
+  {
+   "commande": "HOME",
+   "role": "PERFORM ページ(TONE、ATTACK、RELEASE、アンサンブルの DEPTH)。もう一度押すと、MIXER。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "2 回押す:トラックのプログラムを保存します。押し続ける:パターン(白鍵 1〜8)へ移動、またはコピー(黒鍵)します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターのページ。このページでは、ARP が HOLD になります。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "タップ:全画面のシーケンサー、次にそのビュー(TRACKS、STEPS、TRACK、PATTERNS)。押し続ける:キーがステップになります。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "アクティブなトラックをステップ 1 から開始、または停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "再生中は、選んだトラックを録音します。停止中は、待機状態にします(最初のノートで始まります)。1.2 秒押し続けると、トラックを消去します。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ。シーケンサーとミキサーでは、次のパターン(小節の頭で)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "トラックのプログラムを選びます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "トラック A〜D を選びます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "選んだトラックのサウンドを演奏します。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "a_savoir": [
+  "完全なストリングスのサウンド 4 つは、1 つの約 2 倍のプロセッサー負荷がかかります:GLOBAL ページで CPU 時間に注意してください。"
+ ],
+ "source": {
+  "url": "https://github.com/zvenson/shineon/blob/2f37738d690a628e0ae1d23d07ea5ee3eeda2de7/README.md",
+  "commit": "2f37738d690a628e0ae1d23d07ea5ee3eeda2de7"
+ },
+ "d_apres_le_code": false
+}

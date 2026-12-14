@@ -1,0 +1,97 @@
+{
+ "id": "echofield",
+ "resume": "CLOUD、DUST、TAPE、BLOOM、PULSE、DRIFT の各モードを持つ、演奏できるグラニュラー・サンプラー:14 の工場出荷サンプル、リサンプリング、MIDI クロック、瞬間的なパフォーマンス・エフェクト。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "低いオクターブ。OCT- と OCT+ を同時に押すと、ランダム化を取り消します。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトのページ。FX と黒鍵を押し続けると、一時的なパフォーマンス・エフェクトを演奏します。"
+  },
+  {
+   "commande": "SEL",
+   "role": "サンプルとスイープのページ。キーと押し続けると、DRIFT ORACLE のキーを選びます。"
+  },
+  {
+   "commande": "ENV",
+   "role": "エンベロープのコントロール。"
+  },
+  {
+   "commande": "LFO",
+   "role": "モジュレーションのコントロール。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "グレインの成形。EDIT と白鍵を押し続けると、加工前のサンプルを試聴します。"
+  },
+  {
+   "commande": "GLO",
+   "role": "グローバルなクロック、MIDI、パフォーマンスの設定。"
+  },
+  {
+   "commande": "HOME",
+   "role": "概要と再生のページ。押し続けると、状況に応じたヘルプが出ます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "サウンドの保存。白鍵と押し続けるとユーザースロット 1〜16、黒鍵では工場出荷プリセットになります。"
+  },
+  {
+   "commande": "ARP",
+   "role": "パラメーターをランダム化します。ARP を押し続けてノブを回すと、それをロックします。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "グラニュラー・クラウドをフリーズします。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "連続再生を開始または停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "現在のサウンドをリサンプリングします。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "マスター出力レベル。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "サンプルの再生ヘッドをスイープします。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "工場出荷とユーザーのサウンドを閲覧します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "CLOUD、DUST、TAPE、BLOOM、PULSE、DRIFT を選びます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "サンプルを半音階で演奏します。修飾キーでライブのグラニュラー・エフェクトが使えます。"
+  }
+ ],
+ "gestes": [
+  "工場出荷サンプルを選び、白鍵を押し続けて SELECT をスイープすると、その再生ヘッドが動きます。",
+  "FX を押し続けて黒鍵を押すと、瞬間的なパフォーマンス・エフェクトがかかります。",
+  "PLAY を押すと連続したグラニュラー・クラウドが聴けます。REC はリサンプリング用にその音を取り込みます。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "ECHOFIELD 付属のアプリにはサンプルエディターがありますが、ここには含まれません:パネルが提供するのは楽器本体と工場出荷バンクです。",
+  "スイッチで電源を切ると、サウンドも消えます。バックアップと復元でコピーを保持できます。"
+ ],
+ "source": {
+  "url": "https://github.com/Philip-Bos/echofield-fm1/blob/4734e972d4b4b7126c30f509f7af3368590e28ac/README.md",
+  "commit": "4734e972d4b4b7126c30f509f7af3368590e28ac"
+ },
+ "d_apres_le_code": false
+}

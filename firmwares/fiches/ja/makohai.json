@@ -1,0 +1,98 @@
+{
+ "id": "makohai",
+ "resume": "90 年代初期のトラッカーミュージックの精神を受け継ぐジェネレーティブ・グルーヴボックス:6 つのレーン(リード、アルペジオ、パッド、ベース、ドラム、SFX)が、18 のスタイルでライブに作曲されます。ステップをプログラムするのではなく、スタイルをミックスします。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤を 1 オクターブ下げます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤を 1 オクターブ上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "SOUND グループ(リバーブ、フィルター、レゾナンス、ワブル、明るさ、ドライブなど)。もう一度押すと次の設定。"
+  },
+  {
+   "commande": "ENV",
+   "role": "選んだトラックをフェードアウトし、また戻します。"
+  },
+  {
+   "commande": "LFO",
+   "role": "トラックの新しいアイデア。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "トラックのステップを、小節ごとに。"
+  },
+  {
+   "commande": "GLO",
+   "role": "SONG グループ(キー、スケール、コード)。もう一度押すと次の設定。"
+  },
+  {
+   "commande": "HOME",
+   "role": "PLAY グループ(音量、スタイル、メロディー、リズムなど)。もう一度押すと次の設定。押し続ける:SETUP。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "TRACKER グループ(スライド、リトリガー、エコー、ビブラートなど)。もう一度押すと次の設定。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "待機中のスタイルを開始します(EDIT では:トラックをコピーします)。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "INTRO、次に END:曲を始め、もう一度押すとフェードで終わります。"
+  },
+  {
+   "commande": "REC",
+   "role": "1 回押す:INTER。押し続ける:DROP。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "グループ内の設定を選びます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "ボタンとキーが作用するトラック。ウィンドウが 6 つのトラックの上をスライドします。"
+  },
+  {
+   "commande": "Touches",
+   "role": "トラックをライブで演奏します。EDIT では、ステップを入力します。"
+  }
+ ],
+ "gestes": [
+  "HOME を押し続ける:SETUP。",
+  "REC を 1 回押す:INTER。REC を押し続ける:DROP。",
+  "SEL + ENV:トラックをロックします。",
+  "SEL + HOME:絵を全画面にし、拍に合わせて切り替えます。"
+ ],
+ "modes": [
+  {
+   "nom": "スタイル",
+   "texte": "10 のスタイル:EPIC、HYPERSPACE、FUSION、OLDSKOOL、SYMPHONY、TROPIC、STEEL、DRIFT、FUNK、RAVE。待機させたり、トラックごとにブレンドしたり、テンポ込みですべてを一度に起動したりできます。"
+  },
+  {
+   "nom": "アーク",
+   "texte": "起動時はオフ:ドラムから始めてドロップまで曲を組み立て、そのあとまた落ち着かせます。"
+  }
+ ],
+ "a_savoir": [
+  "KNOB 1〜4 が、ウィンドウの 4 つのトラックに対して、表示中の設定を設定します。"
+ ],
+ "source": {
+  "url": "https://github.com/delirioux/makohai/blob/bf6646ff2dbcb6ac10a726724348d5302b37ab17/README.md",
+  "commit": "bf6646ff2dbcb6ac10a726724348d5302b37ab17"
+ },
+ "d_apres_le_code": false
+}

@@ -1,0 +1,141 @@
+{
+ "id": "skiff",
+ "resume": "6 トラックのグルーヴボックス:14 のシンセとドラムのエンジン、64 ステップ・シーケンサー、パターンとソング、ライブ演奏のための PERFORM レイヤー。HOME を押し続けると、そのページの各コントロールの役割が画面に表示されます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "アクションボックスでは、戻ります。取り消しボックスが表示されている間は、取り消しを遡ります。鍵盤では、オクターブを下げます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "アクションボックスでは、決定です。取り消しボックスが表示されている間は、取り消しを進みます。鍵盤では、オクターブを上げます。SEQ、次に SONG では、そのエントリーを再生します。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトのページ(DRIVE、INSERT、DUCK、SLICER)を開きます。押し続けると FX レイヤーが開きます:白鍵に 14 のエフェクト、黒鍵にトラックのミュート。"
+  },
+  {
+   "commande": "SEL",
+   "role": "SCALE ページ(スケール、QNT)を開きます。もう一度押すと CHORD ページ(コード)。押し続けると、そのクイックレイヤーが開きます。"
+  },
+  {
+   "commande": "ENV",
+   "role": "トラックのエンベロープのページを開きます。モジュレーションマトリクス用の ENV 2 を含みます。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO のページを開きます。押し続けて、HOME、サウンドページ、FX ページ、MIXER でノブを回すと:離したときに値が元に戻ります(OCT+ で保持)。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "エンジンの編集ページを開きます(FM6 では OPERATOR と ALL OPS、ドラムでは LANES、DRUM-X では SOUND)。REC を待機状態にした STEP と ROLL では、カーソルのステップを消去します。押し続けると、そのクイックレイヤーが開きます。"
+  },
+  {
+   "commande": "GLO",
+   "role": "グローバル設定(テンポ、スウィング、コーラス、ディレイ、リバーブ)を開きます。押し続けると GLO レイヤーが開きます:レベル、ソロ、ミュート、FILL、タップテンポ。"
+  },
+  {
+   "commande": "HOME",
+   "role": "ホーム画面に戻ります。押し続けると SHIFT になり、そのページの各コントロールの役割をカードで示します。単独で離すと、MENU が開きます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "PRESETS、USER、PATTERNS、PROJECT のページを開きます。押し続けると、取り消します(8 段階)。SHIFT と一緒に、TAKE で最後に演奏したループを保持します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーター(14 モード)を開きます。押し続けると PERFORM レイヤーが開きます:エントリーの起動、ミュートの予約、シーンの呼び出し。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサー(STEP、ROLL、AUTOMATION、SONG)を開きます。押し続けると SEQ TOOLS が開きます:clear、reverse、shift、random、cook。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "再生を開始/停止します。GLO と一緒に:各トラックを最初のエントリーから再開します。"
+  },
+  {
+   "commande": "REC",
+   "role": "押すと、選んだトラックを待機状態にする/解除します。SHIFT と一緒に、REC レイヤーが開きます:clear、CLICK、COUNT-IN、CLICK LEVEL、FEEL。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "全体の音量を設定します。USB LEVEL によっては、USB レベルも設定します。CLICK LEVEL も設定します。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ファミリーのページをめくります。GLO と一緒に:テンポを設定します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "トラックのサウンドを変更します。ステップのページではカーソルを動かし、一覧では選びます。タイプに対して LIST を使うと、そのタイプだけを閲覧します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "すべてのページで、トラックを選びます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "トラックのエンジンを演奏します。スケールのコードも可能です。DRUM と DRUM-X ではドラムのグリッド:白鍵がステップ、黒鍵がトラックです。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "FX レイヤー:REPEAT、REVERSE、LPF、HPF、TAPE STOP、FREEZE、OCT UP、OCT DN、GATE、DUB、FLANGE、VINYL。PERFORM レイヤー:トラックのエントリーを起動します。QNT が WHITE のときは、スケールのノートを演奏します(C が ROOT)。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "FX レイヤー:押している間、トラック 1〜6 をミュートします。PERFORM レイヤー:ミュートを予約します。ドラムの EDIT レイヤー:キー 1〜8 がレーンをミュートします。"
+  }
+ ],
+ "gestes": [
+  "HOME を押し続ける:そのページの各コントロールの役割をカードで示します。",
+  "HOME を単独で離す:MENU が開きます。",
+  "SHIFT + FX、GLO、SEL、EDIT、ARP、SEQ:レイヤーが開いたままになります(ヘッダーに LOCKED と表示)。そのボタンで閉じます。",
+  "SAVE を押し続ける:取り消し。SHIFT + SAVE:TAKE、最後に演奏したループを保持します。",
+  "SEQ、次に STEP でステップを押さえ、KNOB 1〜4 のボタンを押す:そのパラメーターをそのステップにロックします。",
+  "PERFORM で SAVE を押し続けてキー:シーンを保存します。",
+  "GLO + SELECT:テンポを設定します。",
+  "GLO + PLAY:すべてのトラックを最初のエントリーから再開します。"
+ ],
+ "modes": [
+  {
+   "nom": "トラックとエンジン",
+   "texte": "6 つのトラック、それぞれが 14 のエンジンから選べます:ANALOG、FM6、PHASE、LOFI、SAMPLE、VOICE、TRIO、WHEEL、GRAIN、PHYS、NOISE、SLICE、DRUM、DRUM-X。トラック 5 と 6 は PHYS と GRAIN 以外のすべてのエンジンを演奏します。"
+  },
+  {
+   "nom": "タイプでサウンドを選ぶ",
+   "texte": "SAVE、次に PRESETS で、KNOB 4(LIST)が BASS、LEAD、PAD、KEYS、PLUCK、DRUM、FX を選びます。すると PRESETS は、すべてのページで、全エンジンにわたってそのタイプだけを閲覧します。KNOB 3(FAV)でお気に入りに印を付け、KNOB 2(ENG)で次のエンジンへ飛びます。"
+  },
+  {
+   "nom": "シーケンサー",
+   "texte": "トラックあたり 64 ステップ、4 ノートのコード、アクセント、スライド、タイ、チャンス、ラチェットまたは FLAM、トリガー条件、NUDGE。オーバーダブ、FEEL、カウントイン、メトロノーム付きのライブ録音、またはステップごとの録音。ステップを押さえてノブを回すと、パラメーターがロックされます。ノブの動きはオートメーションとして録音されます。"
+  },
+  {
+   "nom": "パターンとソング",
+   "texte": "すべてのプロジェクトで共有される 64 のパターン。各トラックは 16 エントリー(A〜P)のリストを持ち、それぞれが 1〜16 回演奏されるパターンです。SONG が ON のとき、各トラックはそのリストを進み、OFF のときは自分のエントリーをループします。2 つのパターンの間の空のエントリーは休符です。"
+  },
+  {
+   "nom": "PERFORM",
+   "texte": "ARP を押し続けます。白鍵がトラックのエントリーを起動し、黒鍵がミュートを予約します。次の LOOP、BAR、BEAT、または NOW で実行されます。16 のシーンが、各トラックのエントリーとミュートを保持します。KNOB 1〜4 が、自然に元に戻るエフェクトを発動します:CUTOFF、REVERB、DELAY、DIST。"
+  },
+  {
+   "nom": "ゼロからの FM6",
+   "texte": "EDIT、次に OPERATOR と ALL OPS で、FM6 パッチ(6 オペレーター、32 アルゴリズム)のすべての値が得られます。INIT は素のサイン波から始め、SAVE、次に USER でサウンドを保存します。"
+  },
+  {
+   "nom": "スケールとコード",
+   "texte": "SEL で SCALE が開きます:QNT が WHITE のとき、白鍵が選んだスケールを演奏し、黒鍵は鳴りません。SNAP はスケールに丸め、QNT SEQ はシーケンスされたノートもスケールに通します(ドラムは除く)。SEL をもう一度押すと CHORD が開きます:CHRD がコードを、VOIC が転回形を選びます。"
+  }
+ ],
+ "a_savoir": [
+  "Skiff は Felucca 1.1.5 のフォークです:Felucca のサウンドとプロジェクトを読み込めます。",
+  "トラック間で共有される 8 ボイス。FM-1 の 2 つ目のコアでは 12(MENU、SYSTEM、CPU 2 CORES、BETA)。",
+  "各設定のページに、その働きが描かれています。HOME を押し続けるとカードが出ます。",
+  "同じファームウェアは SMK-37 Pro キーボードでも動きます。"
+ ],
+ "source": {
+  "url": "https://github.com/illuminus5/skiff/blob/76b5f9c9f6d523466f5c3910f9baf91110133b7b/README.md",
+  "commit": "76b5f9c9f6d523466f5c3910f9baf91110133b7b"
+ },
+ "d_apres_le_code": false
+}

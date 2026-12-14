@@ -1,0 +1,84 @@
+{
+ "id": "golana",
+ "resume": "microKORG のように配置された、シングルのアナログシンセ:2 つのオシレーター、5 つのフィルター、2 つのエンベロープ、2 つの LFO、パッチベイ、アルペジエーター、16 ステップのシーケンサー。各ページに、調整するものが描かれています。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤のオクターブを下げます。両方の OCT ボタンを 5 秒押し続けると、アップデートモード。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤のオクターブを上げます。両方の OCT ボタンを 5 秒押し続けると、アップデートモード。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクト:MOD FX、DELAY、REVERB。"
+  },
+  {
+   "commande": "SEL",
+   "role": "FILTER、KEY TRACK、SCALE、CHORD のページ(ドキュメントでは SCL)。もう一度押すと次へ。"
+  },
+  {
+   "commande": "ENV",
+   "role": "FILTER EG と AMP EG のエンベロープ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO 1、LFO 2、パッチベイ(PATCH 1〜4)。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "OSC 1、OSC 2、MIXER、SUB/DRIFT のオシレーター。もう一度押すと次のページへ。"
+  },
+  {
+   "commande": "GLO",
+   "role": "AMP、VOICE、GLOBAL、SETUP のページ。"
+  },
+  {
+   "commande": "HOME",
+   "role": "PERFORM:カットオフ、レゾナンス、EG int、LFO 1 の速さ。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "プログラムを書き込みます:PRESETS でスロットを選び、KNOB 1 で文字を、KNOB 2 でそれを変更し、SAVE で書き込み、HOME でキャンセルします。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターのオン/オフを切り替えます。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "アルペジエーターのページ:ARP、TIMING、STEPS。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "シーケンサーを開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "シーケンサーのページ:PATTERN、SETUP。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "すべてのページを 1 つずつ進みます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "プログラムを選びます(回すと読み込まれます。書き込んでいない変更は失われます)。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "どのページからでもカットオフを設定します。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "a_savoir": [
+  "起動に失敗したデバイスを復旧するには:OCT- を押し続けて電源を入れると、USB レスキューが始まります。"
+ ],
+ "source": {
+  "url": "https://github.com/Gadlele/Golana/blob/472914d794fb879eb502f62d3380a3b674ab2547/docs/MANUAL.md",
+  "commit": "472914d794fb879eb502f62d3380a3b674ab2547"
+ },
+ "d_apres_le_code": false
+}

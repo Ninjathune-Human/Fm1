@@ -1,0 +1,106 @@
+{
+ "id": "golanadz",
+ "resume": "アナログ風シンセ Golana(2 つのオシレーター、5 つのフィルター、アルペジエーター)の DZ エディション。64 ステップのシーケンサー、32 のプログラム、ソングモード(SONGMODE)、USB MIDI 出力が加わりました。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤のオクターブを下げます。電源投入時に単独で押し続けると、USB レスキューモードが始まります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤のオクターブを上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトのページを開きます:MOD FX、DELAY、REVERB。もう一度押すと次のページへ。"
+  },
+  {
+   "commande": "SEL",
+   "role": "フィルターのページを開きます:FILTER、KEY TRACK。もう一度押すと次へ。リポジトリのドキュメントでは SCL と印刷されています。"
+  },
+  {
+   "commande": "ENV",
+   "role": "エンベロープを開きます:FILTER EG、AMP EG。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO 1、LFO 2、PATCH 1〜4 を開きます。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "OSC 1、OSC 2、MIXER を開きます。"
+  },
+  {
+   "commande": "GLO",
+   "role": "AMP、VOICE、GLOBAL(テンポ、チューニング、クロック、MIDI IN)、SETUP(エフェクトの順序、パレット、ホーム画面の描画)を開きます。"
+  },
+  {
+   "commande": "HOME",
+   "role": "PERFORM を開きます:カットオフ、レゾナンス、EG の強さ、LFO 1 の速さ。書き込み画面では、キャンセルします。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "プログラムの書き込みを開きます:PRESETS でスロットを選び、KNOB 1 で文字を、KNOB 2 でそれを変更し、SAVE で書き込み、HOME でキャンセルします。再生中はできません。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターのオン/オフを切り替えます。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "アルペジエーターのページを開きます:ARP、TIMING、STEPS、次に SONGMODE。もう一度押すと次へ。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "シーケンサーを開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "シーケンサーのページを開きます:PATTERN(ステップ、ノート、タイプ、アクセントまたはスライド)と SETUP(長さ、解像度、継続時間、スウィング)。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ページを次々に進みます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "プログラム(32)を変更します。回すと読み込まれます。書き込んでいない変更は失われます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "どのページからでもカットオフを設定します。"
+  },
+  {
+   "commande": "Touches",
+   "role": "シンセを演奏します。PATTERN ページでは、キーがそのノートをステップに書き込んで、次へ進みます。"
+  }
+ ],
+ "gestes": [
+  "電源投入時に OCT- を押し続ける:USB レスキューモード。音もインターフェースもなく、ファームウェアを再インストールするためのものです。",
+  "4 つのロータリーノブ(KNOB 1〜4)が、画面に表示された 4 枚のカードを設定します。"
+ ],
+ "modes": [
+  {
+   "nom": "64 ステップ・シーケンサー",
+   "texte": "REC、PATTERN ページ:STEP がステップ(1〜64)、NOTE がそのノート、TYPE が REST、NOTE、TIE、ACC / SLIDE がそのアクセントまたはスライドを選びます。SETUP ページ:LENGTH は 1〜64。画面にはステップが 16 ずつのグループで表示されます。PLAY で開始します。1 ステップにつき 1 ノートです。"
+  },
+  {
+   "nom": "SONGMODE",
+   "texte": "SEQ、SONGMODE ページ:SONGMODE(OFF または ON)、FIRST PROG と LAST PROG(プログラム 1〜32)、PLAY MODE(ONCE は最後まで 1 回再生、REPEAT は最初に戻ってループ)。ソングは、FIRST から LAST まで、連続したプログラムをつなぎます。"
+  },
+  {
+   "nom": "USB MIDI 出力",
+   "texte": "このファームウェアは、他のシンセを鳴らすために、ノートを USB 経由の MIDI として送ります。設定の詳細はドキュメントには記載されていません。"
+  }
+ ],
+ "a_savoir": [
+  "実験的なエディションです。自己責任でお使いください。",
+  "ステップ 17〜64 は、プログラムの保存とは別に保持されます。デバイスのプロジェクトスロットがすべて埋まっていると、SONGMODE は PROJECTS FULL と表示し、書き込みは拒否されます。",
+  "完全な MIDI ファイルプレーヤーではありません。"
+ ],
+ "source": {
+  "url": "https://github.com/dzwerg/Golana-DZ/blob/858e3f2f9e018f01a1c87451c712193869f0324b/docs/DZ_EDITION.md",
+  "commit": "858e3f2f9e018f01a1c87451c712193869f0324b"
+ },
+ "d_apres_le_code": true
+}

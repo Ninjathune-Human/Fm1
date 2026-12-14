@@ -1,0 +1,92 @@
+{
+ "id": "hortator",
+ "resume": "最大 64 ステップのステップシーケンサー、Grids、コンプレッサー、トラックごとの 2 つの LFO、レゾネーター、ライブエフェクトを備えた 8 トラックのドラムマシン。白鍵がステップです。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "SEQ では前のステップバンク。SEL が有効なときは、オクターブ −2〜+2。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "SEQ では次のステップバンク。ステップと押し続けると、そのアクセント。SEL が有効なときは、オクターブ −2〜+2。"
+  },
+  {
+   "commande": "FX",
+   "role": "FX、SLICER、RESON、ディレイ、リバーブ、コーラス。押し続ける:PERFORM(黒鍵にパフォーマンス・エフェクト、白鍵にミュート)。"
+  },
+  {
+   "commande": "SEL",
+   "role": "KEYS モード:キーが選んだトラックを演奏します(本体ではボタンに SCL と印刷されています)。"
+  },
+  {
+   "commande": "ENV",
+   "role": "STEPS / TRACKS を切り替えます:STEPS では、どのページでも白鍵がトラックのステップになります。"
+  },
+  {
+   "commande": "LFO",
+   "role": "トラックの 2 つの LFO(LFO 1 は KNOB 1-2、LFO 2 は KNOB 3-4)、次に DEST。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "選んだトラックのサウンド:モデルとその設定。"
+  },
+  {
+   "commande": "GLO",
+   "role": "短く押す:グローバル設定。押し続ける:MUTE 画面。"
+  },
+  {
+   "commande": "HOME",
+   "role": "TRACKS(レベル、長さ、パン)と HOME を切り替えます。押し続ける:メニュー。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "短く押す:プロジェクト(保存、読み込み、名前)。押し続ける:キューマップ。"
+  },
+  {
+   "commande": "ARP",
+   "role": "Grids、パターンジェネレーター。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "白鍵のステップ(短く押すとオン/オフ)、次に PATTERN、MOTION、SONG。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "再生を開始/停止します。録音の待機状態は、PLAY でしか始まりません。"
+  },
+  {
+   "commande": "REC",
+   "role": "TRACKS では:選んだトラックを待機状態にします。それ以外では:REC ALL、ドラムをライブで演奏するため、すべてのトラックを待機状態にします。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "セクションのページをめくります。TRACKS では、テンポを設定します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "選んだトラックに、次または前のプリセットを読み込みます。EDIT を押し続けると、一覧が開きます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "どこでも、トラックを選びます。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "トラックのステップ(バンクごとに 16 ずつ)。HOME または TRACKS では、8 つのトラックを演奏します。"
+  }
+ ],
+ "gestes": [
+  "FX を押し続ける:PERFORM、ライブのフィルターとエフェクト付き。",
+  "GLO を押し続ける:MUTE 画面、トラックごとに 1 つの白鍵。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "作者による安定版 1.0.1。",
+  "プロジェクトスロットは A〜D の 4 つで、最後に保存したものが起動時に読み込まれます。"
+ ],
+ "source": {
+  "url": "https://github.com/deadactive/hortator/blob/c8cca2ce9a6a1ba5a055ef3bd4aadc9ef5237bb4/README.md",
+  "commit": "c8cca2ce9a6a1ba5a055ef3bd4aadc9ef5237bb4"
+ },
+ "d_apres_le_code": false
+}

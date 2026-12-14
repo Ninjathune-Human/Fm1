@@ -69,6 +69,23 @@ test("chaque firmware natif a sa fiche anglaise, de même forme que la français
   }
 });
 
+test("chaque fiche anglaise a sa fiche japonaise, de même forme", () => {
+  const EN = join(DIR, "en"), JA = join(DIR, "ja");
+  for (const f of readdirSync(EN).filter((x) => x.endsWith(".json"))) {
+    const id = f.replace(/\.json$/, "");
+    assert.ok(existsSync(join(JA, f)), `${id} : fiche japonaise absente`);
+    const en = JSON.parse(readFileSync(join(EN, f), "utf8")), ja = JSON.parse(readFileSync(join(JA, f), "utf8"));
+    assert.equal(ja.id, id);
+    assert.deepEqual(ja.commandes.map((c) => c.commande), en.commandes.map((c) => c.commande), `${id} : commandes`);
+    assert.equal(ja.gestes.length, en.gestes.length, `${id} : gestes`);
+    assert.equal(ja.modes.length, en.modes.length, `${id} : modes`);
+    assert.equal((ja.a_savoir || []).length, (en.a_savoir || []).length, `${id} : a_savoir`);
+    assert.deepEqual(ja.source, en.source, `${id} : source`);
+    assert.ok(ja.resume.trim() && ja.commandes.every((c) => c.role.trim()), `${id} : textes vides`);
+    assert.ok(!JSON.stringify(ja).includes("<"), `${id} : un < dans le texte`);
+  }
+});
+
 test("le dictionnaire de l'interface : aucune valeur n'est aussi une clé, les motifs compilent", () => {
   const d = JSON.parse(readFileSync(join(ROOT, "assets/lang-en.json"), "utf8"));
   for (const [k, v] of Object.entries(d.exact)) assert.ok(v && !(v in d.exact), `${k} : valeur vide ou rebouclée`);

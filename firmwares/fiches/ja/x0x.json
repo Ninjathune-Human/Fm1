@@ -1,0 +1,96 @@
+{
+ "id": "x0x",
+ "resume": "X0X は FM-1 をグルーヴボックスに変えます:909、808、アシッドライン・ジェネレーター付きの 2 台の 303、ブレイクビート・プレーヤーが一緒に動き、それぞれが独自のパターンを持ちます。パターンをつないでソングにでき、ノブの動きも録音できます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "ステップを 16 ずつ。HOME と SONG ではパターン 1〜16。303 の鍵盤ではオクターブ。TB-3PO では、ラインをミュートします。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "ステップを 16 ずつ。HOME と SONG ではパターン 17〜32。303 の鍵盤ではオクターブ。TB-3PO では、新しいラインを書きます。"
+  },
+  {
+   "commande": "FX",
+   "role": "リバーブとディレイ。"
+  },
+  {
+   "commande": "SEL",
+   "role": "画面全体をリストとして表示します。質問では、はい。"
+  },
+  {
+   "commande": "ENV",
+   "role": "キーを押しながら押し続ける:アクセント。"
+  },
+  {
+   "commande": "LFO",
+   "role": "ミキサーとマスター。キーを押しながら押し続ける:スライド。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "選んだパートのサウンド。"
+  },
+  {
+   "commande": "GLO",
+   "role": "設定。"
+  },
+  {
+   "commande": "HOME",
+   "role": "パターン:5 つのパート、どのパターンか、ミュート。もう一度押すと、ソング。リストでは、戻ります。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "すべてを保存します。押し続けると、パターンをコピーし、白鍵で貼り付けます。"
+  },
+  {
+   "commande": "ARP",
+   "role": "TB-3PO、303 ラインジェネレーター(303 上で)。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "選んだパートのステップ、LENGTH と RATE 付き。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "録音します:ドラムのヒット、303 のノート、ノブの動き、ソング。303 では、キーが鍵盤になります。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "前または次のページ。リストでは、移動します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "次のパターン:画面にあるパートの、HOME ではすべてのパートの。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "パートを選びます:909、808、303A、303B、BREAK。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "ステップ。HOME では、パターン。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "ドラムトラックまたはブレイクのスライス。HOME では、パートをミュートします。"
+  }
+ ],
+ "gestes": [
+  "HOME を押し続けて REC:取り消し。+ PLAY:やり直し。+ SELECT:テンポ。",
+  "SAVE を押し続ける:パターンをコピーし、白鍵で貼り付けます。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "X0X はベータ版です:とても忙しいパターンは FM-1 を限界まで追い込むことがあり、その場合 X0X は演奏を続けるために一部の音質を犠牲にします。",
+  "録音済みのブレイクは付属しません。909 が演奏する 2 つのループがあるだけです。"
+ ],
+ "source": {
+  "url": "https://github.com/charlesvestal/fm1-x0x/blob/502b2c28c14ab2bff31eb4f0777fdfd0efcf8bea/docs/MANUAL.md",
+  "commit": "502b2c28c14ab2bff31eb4f0777fdfd0efcf8bea"
+ },
+ "d_apres_le_code": false
+}

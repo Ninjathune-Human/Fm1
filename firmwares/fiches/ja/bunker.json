@@ -1,0 +1,42 @@
+{
+ "id": "bunker",
+ "resume": "Felucca 1.6.1 をベースにしたジェネレーティブ・アンビエント・ファームウェア:64 のサウンドレシピ、24 のワールド、24 のモチーフ、32 のスケールから選ぶ 4 つの編集可能なレイヤー。GROW がフレーズを変化させ、7 つの EVOLVE プロセスが時間とともにそれを変えていきます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "GROW では、新しいフレーズの編集で無効になっていない限り 1 ステップ戻ります。EVOLVE ではフレーズをロックします。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "現在の選択を適用します:WORLD、MOTIF、GROW。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Bunker のホームページを開きます。SELECT と組み合わせて、WORLD、GROW、SOUND、MOTIF、EVOLVE、MIX のビューを選びます。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "HOME と組み合わせて、WORLD、GROW、SOUND、MOTIF、EVOLVE、MIX のビューを選びます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "ホームページでトラックを選びます。"
+  }
+ ],
+ "gestes": [],
+ "modes": [
+  {
+   "nom": "GROW",
+   "texte": "K1 でルート、K2 でスケール、K3 でモード TUNE、SOFT、FLOW、NEW、K4 で選択中のトラックまたは全トラック。OCT+ で適用、OCT- で直前のステップを元に戻します。ドラムとスライスは無視されます。"
+  }
+ ],
+ "a_savoir": [
+  "Felucca の EDIT、ENV、LFO、FX、SCL、ARP、SEQ、SAVE の各ページはそのまま使え、同じトラックに作用します。",
+  "Bunker のプロジェクト(114 パラメーター)は Felucca 1.6.1 では読めず、AMB や Wolf のものも引き継がれません。"
+ ],
+ "source": {
+  "url": "https://github.com/kidbee85-beep/bunker-evolved/blob/c9bb0b1ac4a7dbb420a3f452fc75b705981ab0f4/README.md",
+  "commit": "c9bb0b1ac4a7dbb420a3f452fc75b705981ab0f4"
+ },
+ "d_apres_le_code": false
+}

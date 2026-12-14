@@ -1,0 +1,33 @@
+{
+ "id": "cs1",
+ "resume": "ヤマハ CS-80 の精神を受け継ぐシンセ・ファームウェア:2 チャンネルのボイスが 8 つ、ハイパスとローパスのフィルター、リングモジュレーター、コーラス、エフェクト、リバーブ。シーケンサーから MIDI で演奏するサウンドモジュールとして設計され、52 のサウンドと 32 のユーザープリセットがあります。",
+ "commandes": [
+  {
+   "commande": "HOME",
+   "role": "ホーム画面。キーと押し続けると、チャンネルのサウンドを選びます。"
+  },
+  {
+   "commande": "REC",
+   "role": "MIDI ラーン:コントローラーのノブを各設定に割り当てます。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "CS-80 のリボンとして働きます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "サウンド、次に 32 のユーザースロットを順に進みます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "HOME ではサウンドのカテゴリー(PAD、STRINGS、BRASS、KEYS、BELLS、BASS、LEAD、FX、USER)を選び、PRESETS でその中を進みます。それ以外では、ノブのページをめくります。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "source": {
+  "url": "https://github.com/twochannels/CS-1/blob/5dce8fadd3aa86cf47a3290289ee1c10b7c102e4/README.md",
+  "commit": "5dce8fadd3aa86cf47a3290289ee1c10b7c102e4"
+ },
+ "d_apres_le_code": false
+}

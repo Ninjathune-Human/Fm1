@@ -1,0 +1,97 @@
+{
+ "id": "zp12",
+ "resume": "SP-1200 を手本にした 12 ビットのドラムサンプラー:32 のサウンド、フィルター付きの 8 チャンネル、ざらつきのための補間なしのピッチ。USB 経由、またはブラウザーのエディターで、FM-1 にサンプリングします。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "前のパッドバンク(A と B)に戻ります。FX を押し続けると:REV THROW、押している間リバーブセンドが全開になります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "パッドバンク C と D。FX を押し続けると:ECHO THROW、押している間エコーセンドが全開になります。"
+  },
+  {
+   "commande": "FX",
+   "role": "FILTER(ミックスの DJ フィルター)、CHORUS、DELAY、REVERB。"
+  },
+  {
+   "commande": "SEL",
+   "role": "ノブが、再度押すまで、チャンネル 5〜8 のフェーダーに切り替わります。"
+  },
+  {
+   "commande": "ENV",
+   "role": "タップテンポ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "本体でサンプリングします(RATE、TIME、THRESH、MON)。REC でテイクが始まります。押し続けてパッドを押す:再生ヘッドが通過する間、そのパッドのヒットを消去します。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "WAVE、SOUND(TUNE、FINE、DECAY、LEVEL)、TRUNC、OUT(チャンネル、PAN、CUT、RESO)、SENDS。"
+  },
+  {
+   "commande": "GLO",
+   "role": "SETUP、CLICK(カウントイン)、OUTPUT。押し続けて白鍵 1〜8:チャンネル 1〜8 をミュート。9〜16:ソロ。"
+  },
+  {
+   "commande": "HOME",
+   "role": "ページがフェーダーを占有していたとき、フェーダーをノブに返します。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "すぐに保存します(そうでなければ、停止したときに自動保存されます)。押し続けて黒鍵:ループをそのループスロットに保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "MULTI PITCH:最後のサウンドを 27 個のキーに広げます。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "短く押す:LOOP(長さ 1〜32 小節または AUTO、QUANT、SWING)、ループツール、SONG。押し続ける:最後のパッドの 16 ステップを白鍵に。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "録音:停止中は待機状態になり(PLAY でカウントイン)、再生中はオーバーダブです。2 秒未満の押下は単なるタップで、2 秒押し続けると、ループを消去します。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "最後のパッドのサンプル。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "編集するサウンド。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "パッド 1〜8(バンク A)と 9〜16(バンク B)。OCT+ でバンク C と D。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "ループ 1〜11:停止中はすぐに、再生中はループの終わりに。"
+  }
+ ],
+ "gestes": [
+  "GLO を押し続けて白鍵:ミュート(1〜8)とソロ(9〜16)。",
+  "SEQ を押し続ける:最後のパッドのステップを白鍵に。",
+  "EDIT + OCT-:最後の消去またはコピーを取り消します(もう一度でやり直し)。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "サンプルは、sloopDX が空けておく場所のフラッシュに保存されます:元の SLOOP もそこに自分のものを保持しているので、先にバックアップしてください。",
+  "MIDI ノート 36〜67 がパッドを演奏し、プログラムチェンジ 0〜15 がループを選びます。"
+ ],
+ "source": {
+  "url": "https://github.com/zvenson/zp12/blob/7b8b97586ef87854d1859aad907e5f10ca49898d/README.md",
+  "commit": "7b8b97586ef87854d1859aad907e5f10ca49898d"
+ },
+ "d_apres_le_code": false
+}

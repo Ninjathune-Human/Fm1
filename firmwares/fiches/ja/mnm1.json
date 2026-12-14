@@ -1,0 +1,105 @@
+{
+ "id": "mnm1",
+ "resume": "MNM-1 は 6 トラックのモノフォニック・シンセです。各トラックが独自のシンセシスまたはエフェクトのマシンを持ち、8 ノブのページ、ハイパスとローパスのフィルター、テープディレイ、3 つの LFO、パラメーターロック、スライドを備えます。Hortator から派生し、サウンドは MONO2K から取っています。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "KEYS がオン(SEL)のとき、鍵盤のオクターブを下げます。STEP では、前の 16 ステップのバンク。LOCK で押し続けると:ノブを回すと、そのロックだけを消去します。タップすると、離したとき、押さえているステップのロックを消去します。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "KEYS がオンのとき、オクターブを上げます。STEP では、次の 16 ステップのバンク。"
+  },
+  {
+   "commande": "FX",
+   "role": "EFFECTS、SLICER、REVERB、CHORUS、LOFI(キャリブレーション済みのトラックには DESTROY と MOD FX もあります)。押し続ける:PERFORM、ライブのマスターエフェクト。"
+  },
+  {
+   "commande": "SEL",
+   "role": "SCL と呼ばれます:KEYS のオン/オフ。キーが選んだトラックを演奏します(起動時はオン)。"
+  },
+  {
+   "commande": "ENV",
+   "role": "FILTER ページ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO 1、2、3。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "SYNTH(マシンの 8 つのノブ)、次に AMP、次に TRACK(MODEL、NOTE、OUT、IN、GATE、センド)。もう一度押すと、次の行またはページ。押し続ける:プリセットの一覧。"
+  },
+  {
+   "commande": "GLO",
+   "role": "タップ:グローバル設定。押し続ける:白鍵がトラックをミュートします。"
+  },
+  {
+   "commande": "HOME",
+   "role": "タップ:TRACKS(レベル、長さ、パン)または HOME(オシロスコープ。SELECT で COMP へ)。押し続ける:メニュー。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "パターン(保存、読み込み、名前)、ツール、KIT スロット。"
+  },
+  {
+   "commande": "ARP",
+   "role": "ARP、次に ARP MODE、ARP TRIG、ARP RHYTHM。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "STEP、PATTERN、MOTION、SONG、SWING MASK、TRANSPOSE。LOCK モードを抜けます。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "録音を待機状態にします。STEP で停止中、KEYS がオンなら:ステップ録音。再生中は、ノブを回すとロックが録音されます。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "8 ノブのページでは、トラックのマシン。それ以外ではページ。TRACKS ではテンポ。ステップを押さえていると:そのトリガータイプ。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "330 の工場出荷サウンドを閲覧します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "トラックを選びます。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "KEYS では、選んだトラックを演奏します。STEP では:ステップのオン/オフ。ステップを押さえていると、KNOB 1 が確率、KNOB 2 がラチェット、KNOB 3 がアクセント、KNOB 4 が SLIDE。GLO を押し続ける:トラックをミュート。"
+  }
+ ],
+ "gestes": [
+  "ステップを押さえて EDIT、ENV、FX、LFO:LOCK モード。ページが開き、キーはステップのままです。ステップを押さえてノブを回すと、その値がそのステップにロックされます。",
+  "FX を押し続ける:PERFORM。",
+  "HOME を押し続ける:メニュー。"
+ ],
+ "modes": [
+  {
+   "nom": "8 ノブのページ",
+   "texte": "FM-1 の 4 つのノブに 4 つずつ 2 行:KNOB 1〜4 が点灯している行を設定します。SYNTH、AMP(ATK HOLD DEC REL、DIST LVL PAN PORT)、FILTER(BASE WDTH HPQ LPQ、ATK DEC BOFS WOFS)、EFFECTS、LFO 1〜3。"
+  },
+  {
+   "nom": "LOCK",
+   "texte": "ロックは次のトリガーまで続きます。プロジェクトあたり最大 240 で、ライブ録音するか LOCK モードで設定します。Slide は値を次のロックまで滑らかに移します。"
+  }
+ ],
+ "a_savoir": [
+  "MIDI:チャンネル 1〜6 が対応するキャリブレーション済みトラックを演奏します。クロックと MIDI は USB と TRS、MIDI LEARN。"
+ ],
+ "source": {
+  "url": "https://github.com/galfaroth/mnm1/blob/2c7aee4c277bb642404c4638dbc77a360d36cf55/README.md",
+  "commit": "2c7aee4c277bb642404c4638dbc77a360d36cf55"
+ },
+ "d_apres_le_code": false
+}

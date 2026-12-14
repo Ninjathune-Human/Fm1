@@ -1,0 +1,72 @@
+{
+ "id": "zen",
+ "resume": "アンビエントのファームウェア:生きた窓(桜の木、鯉の池、蛍)で、目に見える動きのすべてが音符です。自分で演奏し、キーとノブで触れることができます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。OCT+ を 5 秒間押し続けると:アップデートモード。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。OCT- を 5 秒間押し続けると:アップデートモード。"
+  },
+  {
+   "commande": "FX",
+   "role": "次のノブのページ。"
+  },
+  {
+   "commande": "SEL",
+   "role": "前のノブのページ。"
+  },
+  {
+   "commande": "GLO",
+   "role": "絵画風のレンダリングとピクセルアートを切り替えます。"
+  },
+  {
+   "commande": "HOME",
+   "role": "1 回押す:スタックとシーン、ムードを表示します。押し続ける:琴の楽器。もう一度で戻ります。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "1 回押す:保存。3 秒押し続ける:リセット。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "スリープタイマー:Off、15 m、30 m、1 h、2 h、4 h、8 h。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "新しい絵を描きます:新しい木、池、または野原と月。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "アクティビティ:花びら、餌、蛍の数、つまり音符の数。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "シーンを選びます:Sakura、Koi、Hotaru。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "ムードを選びます:時間帯と気候。"
+  },
+  {
+   "commande": "Touches",
+   "role": "白鍵は音楽に合う音を演奏します。黒鍵は、各シーンで何か特別なことをします。"
+  }
+ ],
+ "gestes": [
+  "HOME を押し続ける:琴モード。",
+  "OCT- と OCT+ を 5 秒間押し続ける:アップデートモード。"
+ ],
+ "modes": [],
+ "source": {
+  "url": "https://github.com/aceyprime/zen-1/blob/ec9295233ea64ddac224b58b4d07216706c1b8ee/README.md",
+  "commit": "ec9295233ea64ddac224b58b4d07216706c1b8ee"
+ },
+ "d_apres_le_code": false
+}

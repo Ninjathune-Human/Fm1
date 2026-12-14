@@ -1,0 +1,70 @@
+{
+ "id": "s1vave",
+ "resume": "ローランド S-1 と SH-101 にならった 8 ボイスのシンセ:サブオシレーター、レゾナンス付き 4 ポールフィルター、ベースとリードのサウンド、OSC DRAW と OSC CHOP。64 の工場出荷プリセット(1〜64)、スロット 65〜99 はあなた用です。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤を最大 3 オクターブ下げます。OCT+ と同時に押すと、オクターブ 0 に戻ります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤を最大 3 オクターブ上げます。OCT- と同時に押すと、オクターブ 0 に戻ります。"
+  },
+  {
+   "commande": "FX",
+   "role": "MIX、DELAY、REV / CHO(コーラス、ディレイ、リバーブ)のページ。押し続けると、ノブでコーラス、ディレイ、リバーブのレベルを直接設定します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "ENVELOPE(アタック、ディケイ、サステイン、リリース)、次に ENV / PWM(トリガーとアンプリチュードのモード)のページ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO(速さ、形、同期、Fast モード)、LFO MOD(深さ)、RISER のページ。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "OSC CORE、OSC PWM、SUB / NOISE、OSC DRAW、OSC CHOP、FILTER のページ。"
+  },
+  {
+   "commande": "GLO",
+   "role": "VOICE ページ:MONO、UNISON、POLY、CHORD のモード、ポルタメント、移調、音量。押し続ける:キー 1 と 2 がトラック A と B をミュート、5 と 6 がソロにします。"
+  },
+  {
+   "commande": "HOME",
+   "role": "PERFORM ページ:K1 カットオフ、K2 レゾナンス、K3 エンベロープの深さ、K4 ポルタメントタイム。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "2 回押すと、サウンドをアクティブなスロットに保存します。押し続けると、キー 1〜8 がパターンスロットを選びます。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "押し続けると、キー 1〜16 がステップをオン/オフします。シーケンサーには 2 つのトラック A と B があり、それぞれ 64 ステップです。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポを正確な BPM に設定します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "プログラム 01〜99 を順に進みます。シーケンサーでは、パターン 1〜8 を選びます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "シーケンサーのトラック A と B を切り替えます。"
+  }
+ ],
+ "gestes": [],
+ "modes": [
+  {
+   "nom": "ボイス",
+   "texte": "MONO、UNISON(8 ボイスを重ねる)、POLY(8 ボイス)、CHORD(保存されたコード)を、GLO の VOICE ページで選びます。"
+  }
+ ],
+ "source": {
+  "url": "https://github.com/AndrewGG88/S1Vave/blob/e8370184f85b05f7c50f7e9f65cb3f6b69642d30/docs/PANEL_GUIDE.md",
+  "commit": "e8370184f85b05f7c50f7e9f65cb3f6b69642d30"
+ },
+ "d_apres_le_code": false
+}

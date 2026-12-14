@@ -1,0 +1,88 @@
+{
+ "id": "j6",
+ "resume": "ローランド JUNO-60 を手本にした 6 ボイスのポリシンセ:ボイスごとに 1 つの DCO(ノコギリ波、パルス、サブ、ノイズ)、レゾナンス付きローパスフィルター、1 つの ADSR エンベロープ、LFO、コーラス。アルペジエーター、16 ステップ・シーケンサー、56 のメモリー。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤を 1 オクターブ下げます。OCT+ と一緒に:パニック、すべてのノートオフ、シーケンスと録音の停止。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤を 1 オクターブ上げます。OCT- と一緒に:パニック。"
+  },
+  {
+   "commande": "FX",
+   "role": "CHORUS ページ:CHORUS(OFF、I、II、I+II)、MODE(POLY、UNISON、SOLO)、PORTA、SPREAD。"
+  },
+  {
+   "commande": "SEL",
+   "role": "VCF ページ:CUTOFF、RES、ENV、KEYS。もう一度押すと後半:HPF、ENV(NORMAL または INVERT)、VCA、LEVEL。"
+  },
+  {
+   "commande": "ENV",
+   "role": "ENVELOPE ページ:ATTACK、DECAY、SUSTAIN、RELEASE。フィルターと音量で共有されます。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO ページ:RATE、DELAY、TO DCO、TO VCF。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "DCO ページ:SAW、PULSE、SUB、NOISE。もう一度押すと後半:RANGE、PW、PWM。"
+  },
+  {
+   "commande": "GLO",
+   "role": "GLOBAL ページ:TUNE、VELOCITY、ARP、OCTAVES。もう一度押すと後半:TEMPO、THEME、LINK。"
+  },
+  {
+   "commande": "HOME",
+   "role": "SOUND ページ:サウンド名、モード、アルペジオ、ホールドとシーケンサーの状態、16 ステップのパターン。そこでは K1〜K4 が CUTOFF、RES、ATTACK、RELEASE を設定します。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "サウンド、設定、パターンを保存します。何かが変更されている間は点灯します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターのオン/オフ。録音中は、休符を入れます。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "パターンをループで開始または停止します(パターンがなければ EMPTY:REC)。開始するとアルペジエーターはオフになります。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "ホールド:キーを離したあともノートが鳴り続けます。もう一度押すと手放します。"
+  },
+  {
+   "commande": "REC",
+   "role": "録音を開始し、古いパターンを消去します:最大 16 ノートを演奏し、休符は ARP。もう一度 REC で終了します。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ページの 2 つの半分を切り替えます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "前または次のメモリー(56 の工場出荷サウンド)。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "メモリーを 8 つ飛ばします。"
+  },
+  {
+   "commande": "Touches",
+   "role": "27 キーの鍵盤。強く押すほどノートが大きくなり、わずかにビブラートがかかります。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "a_savoir": [
+  "J6 は自分のデータだけを保持します:56 のメモリー、設定、パターンです。"
+ ],
+ "source": {
+  "url": "https://github.com/JackieAlacrity2373/fm1-j6/blob/36f033fe8f6fde178be957c073f9b3ad7e4d53ab/docs/GUIDE.md",
+  "commit": "36f033fe8f6fde178be957c073f9b3ad7e4d53ab"
+ },
+ "d_apres_le_code": false
+}

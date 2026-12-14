@@ -1,0 +1,85 @@
+{
+ "id": "tuna",
+ "resume": "演奏しながら作曲するジェネレーティブなファームウェア:Marbles のランダム性が、音楽理論によってメロディー、ベース、伴奏、パーカッションに形づくられます。作曲家、ジャンル、またはキャラクターのプリセットを選びます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "次または前のシード:同じ流儀の別の曲。SAVE、LOAD、SEQ では:戻ります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "シード:同じ流儀の別の曲。SAVE、LOAD、SEQ では:決定です。"
+  },
+  {
+   "commande": "FX",
+   "role": "Library ページ。"
+  },
+  {
+   "commande": "ENV",
+   "role": "MIDI out。"
+  },
+  {
+   "commande": "LFO",
+   "role": "Resonator。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "タイミング、次にパート、次にカオスのノブに従うもの。"
+  },
+  {
+   "commande": "GLO",
+   "role": "ミックス、次にリバーブ(BATHROOM、ROOM、HALL、CATHEDRAL、SPRING)。"
+  },
+  {
+   "commande": "HOME",
+   "role": "落ちてくる音符。押し続ける:メニュー(色、スタイル)。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "保存、次に読み込み。16 スロット。"
+  },
+  {
+   "commande": "ARP",
+   "role": "進化。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "今聞こえている区間を、編集できるパターンにフリーズします。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始/停止します。常に最初から始まります。"
+  },
+  {
+   "commande": "REC",
+   "role": "メモリー:ロックされたフレーズ(deja vu)または作曲家自身のもの。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "Library:曲ごと。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "Library:時代または年代ごと。"
+  },
+  {
+   "commande": "Touches",
+   "role": "1 つのキー:次のコードからのルート。複数のキーを押さえる:そのコード。SAVE と LOAD では、16 個の白鍵がスロットです。"
+  }
+ ],
+ "gestes": [],
+ "modes": [],
+ "source": {
+  "url": "https://github.com/delirioux/tuna/blob/f06047dc7e4a4c061818b9a29f5412359a2fb607/README.md",
+  "commit": "f06047dc7e4a4c061818b9a29f5412359a2fb607"
+ },
+ "d_apres_le_code": false
+}

@@ -1,0 +1,132 @@
+{
+ "id": "grimm",
+ "resume": "ダークアンビエントとダンジョンシンセのための GR!MM 3.0:6 ボイスを共有する 4 トラック、7 つのサウンドソース(VA、6 オペレーター FM、SAMPLE、VOICE、WHEEL、PHYS、PHASE)、長いエフェクト(TAPE、GRAIN、DELAY、SPACE、MASTER、DRIVE)、トラックごとの 64 ステップ・シーケンサー、ソングモード、3 つの画面テーマ(EYE、BRUTAL、MINIMAL)。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "1 オクターブ下げます。保存メニューでは戻ります。EDIT と押し続けると、最後の変更を取り消します。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "1 オクターブ上げます。保存メニューでは決定です。EDIT と押し続けると、やり直します。"
+  },
+  {
+   "commande": "FX",
+   "role": "TAPE、GRAIN、DELAY、SPACE、MASTER(全体にかかるステレオフィルター)、DRIVE を順に巡ります。押し続けると PERFORM 画面が開きます。FX を押し続けて OCT-:そのレイヤーを開いたままにします(FX LOCK)。"
+  },
+  {
+   "commande": "SEL",
+   "role": "SCALE、次に CHORD を開きます。押し続けて、単独で離すと、トラックのコードモードをオン/オフします。シーケンサーのページで押し続けると、4 つのノブがステップのサウンドを設定します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "トラックのエンベロープ:ATTACK、DECAY、SUSTAIN、RELEASE。"
+  },
+  {
+   "commande": "LFO",
+   "role": "トラックの LFO:RATE、DEPTH、DESTINATION、SHAPE。連続して動作し、ノートごとに再スタートはしません。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "トラックのサウンドを開きます:SOUND、次に SOURCE(FM トラックでは、FM ALGO と FM OP も)。"
+  },
+  {
+   "commande": "GLO",
+   "role": "SONG ページ(ソングモード)を開きます。白鍵と押し続けると、トラックをミュートまたはソロにします。"
+  },
+  {
+   "commande": "HOME",
+   "role": "メイン画面(トラックの VOLUME、CUTOFF、RESONANCE、FX)。もう一度押すと MIXER 1(6 枚のタイル:LEVEL、DELAY、REVERB、TAPE、GRAIN、DRIVE)、MIXER 2(PAN、フィルターの TYPE、POS)、次に LEVELS(4 つのノブに 4 トラックのレベル)。押し続けると SYSTEM、さらに SYSTEM 2 と 3 が開きます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "PROJECTS、SOUNDS、次に GENERATE(スロット A〜D の 4 つのジェネレーティブ・スロット)を開きます。キーと押し続けると、スロット A〜D を保存または呼び出します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーター(MODE、RATE、OCTAVES、GATE)を開きます。押し続けると、そのトラックでオン/オフします。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "GRID、次に PATTERN SETTINGS を開きます。白鍵と押し続けるとシーケンサーのツール。SELECT を回しながら押し続けるとパターンの長さ。押し続けて F#3:メトロノーム(CLICK)。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "シーケンサーを開始/停止します。ソングモードでは、チェーンを再生します。"
+  },
+  {
+   "commande": "REC",
+   "role": "停止中は、各キーが選んだステップにそのノートを書き込み、次へ進みます。再生中は、弾いた内容が最も近いステップに入ります。SONG ページでは、スロットの順序を録音します。約 1 秒押し続けると、トラックのパターンを消去します(EDIT + OCT- で元に戻せます)。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "HOME ではテンポ。シーケンサーでは、カーソルを動かします。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "選んだトラックに、次または前のサウンドを読み込みます。シーケンサーのページでは、テンポを設定します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "トラック T1〜T4 を選びます。各ページにそのトラックが表示されます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "選んだトラックを演奏します。白鍵のジェスチャーについては、以下を参照してください。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "FX を押し続けて:FREEZE(F3)、REV THROW(G3)、ECHO THROW(A3)、TAPE STOP(B3)、REVERSE(C4)、FILTER DOWN(D4)、FILTER UP(E4)、STUTTER(F4)。SEQ を押し続けて:CLEAR、RANDOM、SHIFT 左、SHIFT 右、COPY、PASTE、DOUBLE、MUTATE(同じ順序で F3〜F4)。SAVE を押し続けて:F3〜B3 でスロット A〜D を呼び出し、C4〜F4 でスロット A〜D に保存。GLO を押し続けて:F3〜B3 でトラック T1〜T4 をミュート、C4〜F4 で T1〜T4 をソロ。"
+  }
+ ],
+ "gestes": [
+  "1 つのボタン:1 回押すと最初のページ、もう一度押すと次のページが開きます。",
+  "EDIT を押し続けて OCT- または OCT+:取り消しまたはやり直し。",
+  "SEL を押し続けて離す:コードモード。1 つのキーでコード全体を演奏します。",
+  "シーケンサーで SEL を押し続けてボタンを押す:その値をステップにロックします。SEL を押し続けて OCT-:ステップのロックを消去します。",
+  "SEQ を押し続けて SELECT:パターンの長さ。",
+  "FX を押し続けて白鍵:パフォーマンスの動き。キーを押している間だけ有効です。FREEZE は 1 回押すごとに切り替わります。",
+  "HOME を押し続ける:SYSTEM 設定。",
+  "OCT- と OCT+ を同時に:SYSTEM 2 に表示される CPU のピークをリセットします。"
+ ],
+ "modes": [
+  {
+   "nom": "ソース",
+   "texte": "EDIT の SOURCE ページ:SOURCE で VA、FM、SAMPLE、VOICE、WHEEL、PHYS、PHASE を選び、LATCH は 2 回目に押すまでノートを保持します(ドローンに便利です)。SOUND ページには、ソースの 4 つのノブが表示されます。"
+  },
+  {
+   "nom": "HOME",
+   "texte": "ノブは選んだトラックを設定します:VOLUME、CUTOFF、RESONANCE、FX(エフェクトのセンドをまとめて)。HOME をもう一度押すと、MIXER 1(LEVEL と DLY、REV、GRAIN のセンド)と MIXER 2(PAN)が開きます。"
+  },
+  {
+   "nom": "シーケンサー",
+   "texte": "トラックあたり 64 ステップ。GRID でステップを設定します:NOTE、CHANCE、RATCHET、LENGTH。PATTERN SETTINGS:STEPS(1〜64)、DIVISION、SWING、PLAY MODE(FORWARD、BACKWARD、PINGPONG、RANDOM)。"
+  },
+  {
+   "nom": "ソング",
+   "texte": "GLO、SONG ページ:16 ステージのチェーンで、各ステージは、スロット A〜D をある回数(REPEATS 1〜16)演奏します。MODE OFF は現在のスロットをループし、SONG はチェーンを 1 回再生し、SONG LOOP は繰り返します。録音するには、SONG ページで REC、次に PLAY を押し、SAVE + キーでスロットを切り替えます。"
+  },
+  {
+   "nom": "パーソナル・サウンド",
+   "texte": "SAVE、SOUNDS ページ:SLOT(64 スロット)、CATEGORY、TYPE、ACTION(LOAD、SAVE、CLEAR)。OCT+ で決定、OCT- でキャンセルします。"
+  }
+ ],
+ "a_savoir": [
+  "保存は自動です:シーケンサーが止まり、2.5 秒間何も操作しなければ保存されます。電源を切る前にすることはありません。",
+  "4 トラックに対して 6 ボイス:もう 1 ノート加わると、最も古いものが取られます。",
+  "メモリーへの書き込み(サウンド、サンプル)は、シーケンサーが止まり、音が出ていないときだけ行われます。",
+  "SYSTEM:COLOUR、MIDI CHANNEL、TUNE、SCREEN OFF。SYSTEM 2:MIDI LEARN、SEQ MIDI OUT、SAMPLES。",
+  "3.0 から、DRIVE は GRAIN、DELAY、SPACE と同じセンドエフェクトになりました:2.0 のプロジェクトは読み込めますが、DRIVE の音が変わります。",
+  "SYSTEM 3:THEME(EYE、BRUTAL、MINIMAL)、LATCH、VELOCITY。SCALE MODE の MIX または SOLO:SOLO では、各トラックが独自のルートとスケールを持ちます。",
+  "新しい FM-1 のフラッシュチップ(UC25HQ80)に対応しています。GR!MM 1.0〜2.0.2 を動かす新しい FM-1 では、通常のインストールが働きません:マニュアルのインストールの節を参照してください。"
+ ],
+ "source": {
+  "url": "https://github.com/GRiMMBIENT/grimm/blob/2f516c3de64ca6fe433d2b8d9a37134f9489e8a1/MANUAL.md",
+  "commit": "2f516c3de64ca6fe433d2b8d9a37134f9489e8a1"
+ },
+ "d_apres_le_code": false
+}

@@ -1,0 +1,94 @@
+{
+ "id": "fmdj",
+ "resume": "FMDj は FM-1 でゲームボーイの音楽プログラムを動かします:トラッカーの LSDj とドラムマシンの DMGo! を、ゲームボーイのエミュレーター上で、その画面、キー、ノブ、音を使って動かします。ROM(.gb)は各自で用意する必要があります:LSDj と DMGo! は一切含まれません。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "LSDj の SELECT + DOWN:下の画面。OCT- と OCT+ を 5 秒間押し続けると、アップデートモード。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "LSDj の SELECT + UP:上の画面。"
+  },
+  {
+   "commande": "SEL",
+   "role": "SCL と呼ばれます:UP(押し続けられます)。"
+  },
+  {
+   "commande": "GLO",
+   "role": "画面の下半分にメニューが出て、音楽は鳴り続けます:画面の色(DMG、POCKET、LIGHT、SGB、DARK)、ステータスバー、エミュレーターのオプション。GLO または B で閉じます。設定はフラッシュに保存されます。"
+  },
+  {
+   "commande": "HOME",
+   "role": "LEFT(押し続けられます)。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "DOWN(押し続けられます)。"
+  },
+  {
+   "commande": "ARP",
+   "role": "RIGHT(押し続けられます)。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "ゲームボーイの SELECT。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "START。電源投入後、最初に押すとプログラムが始まります。LSDj では、もう一度押すとデモソングが再生されます。電源投入後、PLAY はセーブデータを読み込みます。"
+  },
+  {
+   "commande": "REC",
+   "role": "1 秒押し続ける:FM-1 のフラッシュに保存します(SAVING、次に SAVED とサイズ)。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "LEFT と RIGHT(1 クリック = 1 回押す、時計回り = RIGHT)。A を押し続けると、値を 1 ずつ変更します。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "LSDj の SELECT + LEFT または RIGHT:画面を切り替えます。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "UP と DOWN(時計回り = DOWN)。A を押し続けると、値を 1 オクターブまたは 0x10 ずつ変更します。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "LSDj では:一番上の F(F5)が A、一番上の G(G5)が B。DMGo! では:16 個の白鍵がステップ 1〜16 です。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "DMGo! では:D#5 が A、F#5 が B。"
+  }
+ ],
+ "gestes": [
+  "A(一番上の F)を押し続けて SELECT または ALGORITHM:LSDj と同様に、1 ステップまたは 1 オクターブずつ編集します。",
+  "REC を 1 秒押し続ける:保存します。",
+  "OCT- と OCT+ を 5 秒間押し続ける:アップデートモード。"
+ ],
+ "modes": [
+  {
+   "nom": "メニュー(GLO)",
+   "texte": "UP と DOWN(ALGORITHM、SCL、SAVE)で行を選び、LEFT、RIGHT(SELECT、HOME、ARP)または A で変更します:SCREEN、STATUS BAR、DRAW、ROM READ、WAIT LOOP、SOUND。"
+  },
+  {
+   "nom": "ステータスバー",
+   "texte": "FPS(59.7:実時間)、CPU(100% 未満なら追いついています)、GAPS(音声が途切れた秒数)。"
+  }
+ ],
+ "a_savoir": [
+  "LSDj は Johan Kotlinski によるもの(littlesounddj.com)。DMGo! は Audiowanderer によるもので、audiowanderer.com で無料です。同時に使えるのは片方だけで、切り替えるにはもう一方の ROM を読み込みます。",
+  "FX、LFO、EDIT、ENV の各ボタンは何も行いません。"
+ ],
+ "source": {
+  "url": "https://github.com/DeadActive/FMDj/blob/10f98c0cc24677f3bdf0f89570bffdb033d3a68b/README.md",
+  "commit": "10f98c0cc24677f3bdf0f89570bffdb033d3a68b"
+ },
+ "d_apres_le_code": false
+}

@@ -1,0 +1,100 @@
+{
+ "id": "rainbow",
+ "resume": "ごく幼い子どものための音楽のおもちゃ、Felucca のフォーク:94 の友達、それぞれに絵、サウンド、空、お気に入りのリズムがあり、音ごとに 1 つの色、常に調和するベース付きの 21 のリズム。いつも Rainbow モードで始まります。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "KNOB 1 と同じ効果:友達が大きくなり、音が低くなります。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "KNOB 1 と同じ効果:友達が小さくなり、音が高くなります。"
+  },
+  {
+   "commande": "FX",
+   "role": "HICCUP:音がしゃっくりします。"
+  },
+  {
+   "commande": "ENV",
+   "role": "SLEEPY:ノートごとに音が遅くなります。3 秒後に自然に目を覚まします。"
+  },
+  {
+   "commande": "LFO",
+   "role": "SQUEAKY:すべてが 1 オクターブ上がります。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "GIANT:すべてが 1 オクターブ下がります。"
+  },
+  {
+   "commande": "GLO",
+   "role": "FREEZE:音が凍りつきます。"
+  },
+  {
+   "commande": "HOME",
+   "role": "サプライズの友達。1 秒押し続けると:大人用の VOLUME。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "WRITE:自分だけの曲を書きます。もう一度 SAVE で演奏に戻ります。"
+  },
+  {
+   "commande": "ARP",
+   "role": "スパークル:押さえたキーが自分で上がったり下がったりします。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "21 のリズムから、次のリズム。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "リズムを開始/停止します:ドラムとベースは常にキーに合います。"
+  },
+  {
+   "commande": "REC",
+   "role": "次の空。紙吹雪つき。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。大人が選んだ上限の範囲内です。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "リズムを遅く、または速く(SLOW、WALK、FAST)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "次または前の友達。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "演奏の仕方:1 FRIEND、3 FRIENDS、STRUM、ACCORDION、GUESS、FOLLOW、CHORDS、COPY ME。"
+  },
+  {
+   "commande": "Touches",
+   "role": "友達のサウンドを演奏します。音の文字が大きく表示されます。"
+  }
+ ],
+ "gestes": [
+  "HOME を 1 秒押し続ける:大人用の音量と設定。",
+  "HOME と SAVE を 3 秒間同時に押す:完全な Felucca に戻ります。"
+ ],
+ "modes": [
+  {
+   "nom": "ALGORITHM",
+   "texte": "1 FRIEND:キーごとに 1 つの音。3 FRIENDS:キーごとに 1 つのコード。STRUM と ACCORDION:黒鍵がコードを選びます。GUESS、FOLLOW、CHORDS、COPY ME は耳と記憶のゲームです。"
+  },
+  {
+   "nom": "WRITE",
+   "texte": "SAVE で大きな 32 列の五線譜が開き、最大 3 人の友達のための曲を書けます。PLAY でループ再生します。"
+  }
+ ],
+ "a_savoir": [
+  "上段のエフェクトは、1 回押すとオン、もう 1 回押すとオフになり、一度に 1 つずつです。"
+ ],
+ "source": {
+  "url": "https://github.com/joshbartlettband-web/felucca-rainbow/blob/0baf362731c65398ad963229a3fe5500c75c6e3e/RAINBOW.md",
+  "commit": "0baf362731c65398ad963229a3fe5500c75c6e3e"
+ },
+ "d_apres_le_code": false
+}

@@ -1,0 +1,26 @@
+{
+ "id": "coralflower",
+ "resume": "CoralFlower はコードのためのファームウェアです:コードキーを押すと、弾くすべての音がフルコードになり、その下にベース音が加わります。弾いている間に、ピクセルの花が育ちます。",
+ "commandes": [
+  {
+   "commande": "REC",
+   "role": "メイン画面で、1 小節のカウントインのあと、弾いた内容を新しいパターンに録音します。"
+  },
+  {
+   "commande": "Touches",
+   "role": "低いキーは選んだスケールの音を弾き、高いキーは各ノートをコード(メジャー、マイナー、sus2、sus4、6、7、add9)にします。高いキーを 2 つ押すと組み合わさります。Off キーでコードをオフにします。"
+  }
+ ],
+ "gestes": [],
+ "modes": [
+  {
+   "nom": "Top と Side",
+   "texte": "Top では、上段がコードタイプ、下段がルートを選びます。Side では、左の数個のキーがタイプを選び、残りがルートを弾きます。Lock モードは、触れたコードタイプを、そのキーを押し続けなくても保持します。新しい FM-1 は Top と Lock の状態で始まります。"
+  }
+ ],
+ "source": {
+  "url": "https://github.com/FicusFicusov/CoralFlower/blob/46790b943bdb5e4143212d83dc495c832eefdbb8/README.md",
+  "commit": "46790b943bdb5e4143212d83dc495c832eefdbb8"
+ },
+ "d_apres_le_code": false
+}

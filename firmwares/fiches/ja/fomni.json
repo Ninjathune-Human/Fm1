@@ -1,0 +1,95 @@
+{
+ "id": "fomni",
+ "resume": "オムニコードに着想を得たコードハープ:16 個の白鍵がストラム・プレート、11 個の黒鍵がコードボタンです。その背後に、ベース付きのオルガンコードと、OM-84 の 10 のリズムがあります。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "ストラム・プレートを 1 オクターブ下げます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "ストラム・プレートを 1 オクターブ上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "Sound ページ:Reverb、Space、Width、Chord rev。"
+  },
+  {
+   "commande": "SEL",
+   "role": "Chords ページ:黒鍵を押し、KNOB 1(Root)と KNOB 2(Type)でそのコードを変更します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "黒鍵と押し続ける:マイナーコード。LFO と同時に押すと:m7。"
+  },
+  {
+   "commande": "LFO",
+   "role": "黒鍵と押し続ける:セブンス。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "ページを順に切り替えます。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Setup ページ:Tune、MIDI out、Lights。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Play ページ:Voice 1、Voice 2、Sustain、Chord level。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "保存します。FoMni は、変更の数秒後に自動でも保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "CHORD HOLD:離したあともコードが鳴り続けます(同じキーをもう一度押すと止まります)。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Rhythm ページ:Rhythm、Tempo、Drums level、Auto bass。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "リズムを開始/停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "SYNC START:リズムは最初のコードを待ちます。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "テンポ。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "−6〜+6 の移調。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "リズムを選びます。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "ストラム・プレート:各キーがコードの 1 本の弦をはじきます。3 つずつのグループ(ルート、3 度、5 度)で、F# から F までの範囲です。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "コードボタン(初期設定は F、C、G、Dm、Am、Em、G7、E7、D7、B♭、A7)。"
+  }
+ ],
+ "gestes": [
+  "ENV を押し続けて黒鍵:マイナーコード。LFO を押し続ける:セブンス。両方:m7。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "各ページは、KNOB 1〜4 に 4 つの値を割り当てます。",
+  "MIDI は USB と TRS ジャックから入り、USB から出ます。"
+ ],
+ "source": {
+  "url": "https://github.com/charlesvestal/fm1-fomni/blob/17a740b7b2d19615ffe19aa73f8eda67f60f223d/README.md",
+  "commit": "17a740b7b2d19615ffe19aa73f8eda67f60f223d"
+ },
+ "d_apres_le_code": false
+}

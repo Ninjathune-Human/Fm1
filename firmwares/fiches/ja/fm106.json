@@ -1,0 +1,62 @@
+{
+ "id": "fm106",
+ "resume": "FM-106 は、ローランドのアナログシンセ Juno-106 を FM-1 にもたらします:6 ボイス、128 の工場出荷プリセット、MN3009 BBD コーラス。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます(−2〜+2)。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます(−2〜+2)。"
+  },
+  {
+   "commande": "FX",
+   "role": "コーラスのモードを切り替えます:OFF、I、II、I+II。"
+  },
+  {
+   "commande": "SEL",
+   "role": "VCA を ENV と GATE で切り替えます。"
+  },
+  {
+   "commande": "ENV",
+   "role": "Envelope の編集ページへ移ります。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO / ARP の編集ページへ移ります。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "編集ページを順に巡ります。"
+  },
+  {
+   "commande": "HOME",
+   "role": "編集ページを順に巡ります。"
+  },
+  {
+   "commande": "ARP",
+   "role": "アルペジエーターのオン/オフを切り替えます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "128 の Juno-106 プリセットを閲覧して読み込みます。"
+  },
+  {
+   "commande": "Touches",
+   "role": "6 つのポリフォニックなボイスを演奏します。"
+  }
+ ],
+ "gestes": [],
+ "modes": [
+  {
+   "nom": "編集ページ",
+   "texte": "VCF / DCO(カットオフ、レゾナンス、エンベロープモジュレーション、サブ)、ENVELOPE(ADSR)、DCO / PWM(LFO の深さ、PWM、ノイズ、HPF)、LFO / ARP(LFO のレートとディレイ、アルペジオのレートと範囲)。4 つのロータリーノブがページの 4 つの値を設定します。"
+  }
+ ],
+ "source": {
+  "url": "https://github.com/PatttF/fm-106/blob/3833499bfd0f2f4df522793526690f743b7164c9/README.md",
+  "commit": "3833499bfd0f2f4df522793526690f743b7164c9"
+ },
+ "d_apres_le_code": false
+}

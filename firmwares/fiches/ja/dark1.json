@@ -1,0 +1,111 @@
+{
+ "id": "dark1",
+ "resume": "ダークな音楽のための、自分で演奏するバンド:ドラム、ベース、パッド、アシッドライン、プラックのメロディーが、21 のダークジャンル(ダークテクノ、EBM、ウィッチハウス、ダークアンビエントなど)で、各 10 曲、その場で作られます。あなたは指揮者です:コード、ブレイクダウン、エフェクト、ミュート。Wander は音楽を自ら進化させます。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "-3 まで 1 オクターブ下げます:ボイスのページではそのボイス、それ以外では曲全体。シーケンサーでは前のドラム、FX メニューではすべてのエフェクトをオフにします。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "+3 まで 1 オクターブ上げます。同様に動作します。シーケンサーでは次のドラム。"
+  },
+  {
+   "commande": "FX",
+   "role": "エフェクトメニューを開閉します。素早く 2 回:最後に使ったエフェクトの設定。"
+  },
+  {
+   "commande": "SEL",
+   "role": "他のコントロールと押し続けるシフト。単独で押し続けると、そのページでの働きを説明するカードが出ます。"
+  },
+  {
+   "commande": "ENV",
+   "role": "Pad ページ。もう一度押すと Pad env、Pad LFO、Chords。SEL と一緒に:画面のボイスを手で演奏します(もう一度で自動演奏に戻ります)。"
+  },
+  {
+   "commande": "LFO",
+   "role": "Bass ページ。もう一度押すと Bass env、Bass LFO、Bass line。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "次の小節で、次のコード。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Global ページ:ルート、テーマ、チューン、ジャンル。そこで SAVE を押すと曲を保存します。押し続けると、ミックスマップ(ミュート、ソロ、シーン、オート DJ、タップテンポ)。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Tempo ページ。もう一度押すと Perform 画面。素早く 2 回:ビジュアライザー。押し続ける:設定。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "次の小節でブレイクダウン。もう一度押すとビルドとドロップ。押し続ける:ドロップ。Global では:曲を保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "Acid ページ。もう一度押すと Acid env、Acid line、Pluck、Pluck 2、Deja vu。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "Drums ページ。もう一度押すと Links、Kit、Drum drift、Groove、Steps、Feel、Phrase。押し続ける:シーケンサー。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "再生と停止。SEL と一緒に:Dice、Wander の変化をひと振り。"
+  },
+  {
+   "commande": "REC",
+   "role": "フリーズ:コードが保持され、次に押すまでリバーブが鳴り続けます。SEL と一緒に:Capture、Jam で演奏した小節をアシッドラインまたはプラックのループに書き込みます。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "ページを順に進みます。HOME を押し続けると:テンポ。FX メニューではエフェクトバンク。ビジュアライザーでは次のものへ。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "曲、1〜10。SEL と一緒に:次の小節から始まります。GLO を押し続けると:ジャンル。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "スケールのモードで、ムードが決まります。SEL と一緒に:画面のボイスのサウンド(ドラムのページではキット全体)。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "スケール:各キーがその音を追加または削除します(ルートは残ります)。手で演奏するボイスのページと Jam では、そのボイス。シーケンサーでは 16 ステップ。FX メニューではエフェクト。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "白鍵と同じです。"
+  }
+ ],
+ "gestes": [
+  "Global で SEL + SAVE を 1.5 秒押し続ける:曲が工場出荷状態に戻ります。",
+  "ENV、LFO、ARP、EDIT、REC、OCT-、OCT+ を単独で 0.9 秒押し続ける:その働きを説明するカードが出ます。",
+  "エフェクトキー:タップするとラッチされます。長く押し続けると、押している間だけエフェクトがかかります。",
+  "シーンキーを 0.6 秒押し続けるとシーンを保存し、タップすると呼び出します。",
+  "OCT- と OCT+ を 5 秒間押し続ける:アップデートモード。"
+ ],
+ "modes": [
+  {
+   "nom": "Jam",
+   "texte": "Global の次のページで、SELECT ダイヤルで巡る 7 ページ:Jam、Jam Sound、Jam Steps、Jam Steps 2、Jam Arp、Jam Arp 2、Jam Arp 3。アルペジエーター付きで鍵盤でボイスを演奏します。Jam Steps は、ライン(Pluck または Acid)を白鍵上の 16 ステップとして表示し、REC でライブ録音、SEL + REC で消去します。"
+  },
+  {
+   "nom": "Wander",
+   "texte": "音楽を自ら進化させる 2 つの設定ページ(SEL + FX、次にダイヤルで WANDER と WANDER 2):曲やジャンルの切り替え、サウンドの入れ替え、ノブのドリフト、レイヤーのミュートが、スケジュールに従い、設定した量で行われます。キックとスネアには決して触れず、保存した曲にも触れません。"
+  }
+ ],
+ "a_savoir": [
+  "Wander、Auto FX、Drum Vary の設定は、電源を切ると保持されません。"
+ ],
+ "source": {
+  "url": "https://github.com/sparky480v/Dark-1/blob/a2e7fb7d2ce39e6caebbd98206fd3eabbf887796/docs/MANUAL.md",
+  "commit": "a2e7fb7d2ce39e6caebbd98206fd3eabbf887796"
+ },
+ "d_apres_le_code": false
+}

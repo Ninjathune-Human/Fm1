@@ -1,0 +1,70 @@
+{
+ "id": "monk",
+ "resume": "MONK-1 は FM-1 を、MonkSynth のフォルマント・ボーカルシンセに変えます:12 人の歌い手がそれぞれ自分の声を持ち、口が母音に従います。ベロシティが音量を、アフタータッチが母音を動かします。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "オクターブを下げます。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "オクターブを上げます。"
+  },
+  {
+   "commande": "FX",
+   "role": "Echo ページ:Amount、Time。"
+  },
+  {
+   "commande": "ENV",
+   "role": "Envelope ページ:Attack、Decay、Sustain、Release。"
+  },
+  {
+   "commande": "LFO",
+   "role": "Vibrato ページ:Depth、Rate、Tune。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "Choir ページ:Voices、Detune、Spread、Level。"
+  },
+  {
+   "commande": "GLO",
+   "role": "Touch ページ:Pressure、Depth、Sensitive、Velocity。"
+  },
+  {
+   "commande": "HOME",
+   "role": "Sing ページ:Vowel、Head、Breath、Glide。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "すぐに保存します(そうでなければ、数秒後に自動保存されます)。1.5 秒押し続けると、その歌い手の元の声に戻します。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "HOLD:離したあともノートが残り、別のキーが引き継ぎます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "歌い手を選びます:Jerry the monk、Guppo、Philip、Suze、Gerald、Bess、EeOo、Snider、Fipsy、Peppo、Marley、Razor。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "どのページからでも、母音を変更します。"
+  },
+  {
+   "commande": "Touches",
+   "role": "歌います。"
+  }
+ ],
+ "gestes": [
+  "SAVE を 1.5 秒押し続ける:表示中の歌い手が元の声に戻ります。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "単音ボイス:最後に押さえたキーが鳴り、離すと前のキーが再開し、キーからキーへ移るときはグライド(GLIDE)します。"
+ ],
+ "source": {
+  "url": "https://github.com/charlesvestal/fm1-monk/blob/dfb4daa089da741fdf8d226594493e9d6d691ad6/docs/MANUAL.md",
+  "commit": "dfb4daa089da741fdf8d226594493e9d6d691ad6"
+ },
+ "d_apres_le_code": false
+}

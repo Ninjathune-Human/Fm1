@@ -1,0 +1,97 @@
+{
+ "id": "jiant",
+ "resume": "6 トラックのバイオシンセティック・グルーヴボックス:ドラムのステップグリッド、メロディーのピアノロール・シーケンス、ボイスエンジン、ユークリッドツール、パラメーターロック、セクションベースのソングアレンジ。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "鍵盤のオクターブを下げます。ダイアログでは:戻る、または NO。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "鍵盤のオクターブを上げます。ダイアログでは:完了、または YES。両方同時に:オクターブ 0。"
+  },
+  {
+   "commande": "FX",
+   "role": "FX セクション、モジュールごと(TRACK、BUSES、DELAY、REVERB など)。押し続ける:ライブエフェクト(パンチイン)。"
+  },
+  {
+   "commande": "SEL",
+   "role": "ドキュメントでは SCL と印刷されています。SCL セクション:KEY と CHORD。押し続ける:キーがルートを設定します。"
+  },
+  {
+   "commande": "ENV",
+   "role": "ENV セクション:TRACKS、ENV、STAGE。"
+  },
+  {
+   "commande": "LFO",
+   "role": "LFO セクション:MOD、LFO、MSEQ。押し続ける:マクロ、KNOB 1〜4 が M1〜M4。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "EDIT セクション(SOUND、TONE、FOCUS)。押し続ける:INIT、RECALL、DRUM-X のミュート。押し続けて SELECT:サウンドのサイコロ。"
+  },
+  {
+   "commande": "GLO",
+   "role": "GLO セクション:LIVE、MIX、GLOBAL、SYSTEM。押し続ける:ミュート、ソロ、レベル、タップテンポ、UNDO。SELECT と一緒に:テンポ。"
+  },
+  {
+   "commande": "HOME",
+   "role": "HOME ページ。もう一度押すと ECO、BEING、GEN のグループ。0.7 秒押し続ける:MENU。押し続けて SELECT:GEN 曲ジェネレーター。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "SAVE セクション:サウンド、プロジェクト(セクション)、ライブラリー。押し続ける:セクションをライブで再生または収納します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "ARP セクション(ARP と ARP 2)。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "シーケンサー:STEP(ピアノロール)、PATTERN、TRACK、BAR、AUTO。押し続ける:SEQ ツール。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "開始または停止します。"
+  },
+  {
+   "commande": "REC",
+   "role": "選んだトラックの録音を待機状態にする/解除します。押し続ける:CLEAR、CLICK。"
+  },
+  {
+   "commande": "MASTER",
+   "role": "出力音量。"
+  },
+  {
+   "commande": "SELECT",
+   "role": "セクションのページを、1 クリックにつき 1 ページずつ進みます。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "トラックのサウンドを変更します(工場出荷、次にユーザー)。SEQ のページではパターン、GEN ではジャンルを変更します。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "トラック T1〜T6 を選びます(TRACKS 4 では T1〜T4)。"
+  },
+  {
+   "commande": "Touches",
+   "role": "選んだトラックを演奏します。ボタンを押し続けると、そのレイヤーのショートカットになります。"
+  }
+ ],
+ "gestes": [
+  "HOME を押し続けて SELECT:GEN ジェネレーター。",
+  "GLO を押し続けて G4:最後の大きな変更の UNDO。",
+  "押さえているステップ(SEQ、STEP)+ KNOB 1〜4:そのステップのパラメーターロック。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "これは上流の V10.6z2 公開リリースで、開発/プレビューのチャンネルではありません。",
+  "ネイティブのサウンドエンジン統合は、ファームウェア自身の、ハードウェア専用の USB/オーディオ機能の代わりにはなりません。"
+ ],
+ "source": {
+  "url": "https://github.com/juanjiant-bit/JIANT/blob/cac23c6d0bb9a7f6986eb79bbe42ae710805ce98/docs/MANUAL.md",
+  "commit": "cac23c6d0bb9a7f6986eb79bbe42ae710805ce98"
+ },
+ "d_apres_le_code": false
+}

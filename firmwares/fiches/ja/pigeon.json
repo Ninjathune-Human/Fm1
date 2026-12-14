@@ -1,0 +1,76 @@
+{
+ "id": "pigeon",
+ "resume": "パフォーマンス・サンプラー:チョップに切り分けた 2 つのソング(それぞれ最大 32)、16 パッドのドラムキット、シーケンサー、USB 経由のサンプリング。3 つのトラックが 500 KiB のサンプルを共有します。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "ソングでは、半音単位のピッチ。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "ソングでは、半音単位のピッチ。"
+  },
+  {
+   "commande": "FX",
+   "role": "PIGEON のエフェクトページ。ソングで EDIT のあとに押すと、USB サンプラーが開きます。"
+  },
+  {
+   "commande": "SEL",
+   "role": "Patterns、次に Arrangement。チョップキーと押し続けると、チョップの終わりを再生し、押している間ループします。"
+  },
+  {
+   "commande": "ENV",
+   "role": "グリッドではステップの詳細。チョップ設定ではエンベロープ。"
+  },
+  {
+   "commande": "LFO",
+   "role": "ソングでは、K1 の機能(開始、再生ヘッド、方向、セント、ゲイン、フェード)を切り替えます。グリッドでは、タイミングと録音の設定。"
+  },
+  {
+   "commande": "EDIT",
+   "role": "チョップ設定:ホールドループ、ロック、分割と結合、取り消しとやり直し。"
+  },
+  {
+   "commande": "HOME",
+   "role": "波形に戻ります。波形では、設定を開きます。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "Patterns では、フレーズを選んだパターン A〜D に保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "ミキサーとエフェクトのセンド。"
+  },
+  {
+   "commande": "SEQ",
+   "role": "ステップグリッド。もう一度押すと、ピアノロールが開きます。"
+  },
+  {
+   "commande": "REC",
+   "role": "録音を待機状態にします:停止中は、キーがステップを書き込み、再生中はライブで録音します。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "ソングでは、チョップ 1〜16。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "ソングでは、チョップ 17〜27。PRESETS で続きのチョップに進みます。"
+  }
+ ],
+ "gestes": [
+  "SEL を押し続けてチョップキー:チョップの終わりを再生し、キーを押している間ループします。",
+  "ソングで EDIT、次に FX:USB サンプラー。"
+ ],
+ "modes": [],
+ "a_savoir": [
+  "K1〜K4 はページの 4 つのノブです。波形では、K1 と K2 がチョップの開始と終了を、K3 と K4 がスクロールとズームを設定します。",
+  "このファームウェアでは、シンセシスエンジンは使えません。"
+ ],
+ "source": {
+  "url": "https://github.com/TheShrimpBlimp/pigeon/blob/48f028f2ee7f6a0140dfef9d9426dc3237f2e466/docs/PIGEON_CONTROLS.md",
+  "commit": "48f028f2ee7f6a0140dfef9d9426dc3237f2e466"
+ },
+ "d_apres_le_code": false
+}

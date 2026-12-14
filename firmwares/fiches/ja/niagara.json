@@ -1,0 +1,69 @@
+{
+ "id": "niagara",
+ "resume": "ドローンシンセ:常時鳴っている 2 つのドローンを、ノートごとに弾くのではなく、チューニングし、形づくり、動かします。キーはノートではありません:低い 12 個の白鍵がプリセットとシーンを保持し、上の 4 つがジェスチャー、黒鍵がスイッチです。",
+ "commandes": [
+  {
+   "commande": "OCT-",
+   "role": "LFO I の波形:押すと次へ。SEL と一緒だと、前へ。"
+  },
+  {
+   "commande": "OCT+",
+   "role": "LFO II の波形:押すと次へ。SEL と一緒だと、前へ。"
+  },
+  {
+   "commande": "SEL",
+   "role": "押し続ける:微調整。SEL + 上の白鍵でシーンバンクを選びます(D5 が A、E5 が B、F5 が C、G5 が Presets)。SEL + PLAY でドローン II を入れる/外します。"
+  },
+  {
+   "commande": "SAVE",
+   "role": "サウンドをすぐに保存します。SAVE を押し続けてから白鍵を押すと、そのスロットにサウンドを保存します。"
+  },
+  {
+   "commande": "ARP",
+   "role": "押す:Swell のオン/オフ(両方のドローンが拍に合わせて刻まれます)。"
+  },
+  {
+   "commande": "PLAY",
+   "role": "ドローンをフェードイン/アウトします。"
+  },
+  {
+   "commande": "REC",
+   "role": "ノブの動きを録音し、ループさせ、止めます(最大 5 分)。"
+  },
+  {
+   "commande": "PRESETS",
+   "role": "ジェスチャーの長さ、10 倍速から 10 倍遅いまで。"
+  },
+  {
+   "commande": "ALGORITHM",
+   "role": "ムーブメント:すべての LFO の深さをまとめて、静止から 2 倍まで。"
+  },
+  {
+   "commande": "Touches blanches",
+   "role": "下の 12 個(F3〜C5)がシーンを呼び出します。強く押すと、そのシーンへクロスフェードします。上の 4 つ(D5〜G5)は、ジェスチャーの Weight、Shift、Clean、Wash です。"
+  },
+  {
+   "commande": "Touches noires",
+   "role": "スイッチ(点灯 = 有効):パートナー、サブ、フィルター、ピッチロック、ドローン間のリンク。LFO のページでは、LFO のルーティングを設定します。"
+  }
+ ],
+ "gestes": [
+  "ジェスチャー(上のキー)を押し続ける:入ってきて、押し続けたのと同じ遅さで戻っていきます。短く押すと設定され、もう一度押すと取り除かれます。",
+  "ジェスチャーを離すときに SEL を押し続ける:その場所に保持します。"
+ ],
+ "modes": [
+  {
+   "nom": "シーンバンク",
+   "texte": "あなた自身の 3 つのバンク A、B、C(各 12 シーン)と、12 のスターターサウンドを持つ固定の Presets バンク。新しい FM-1 は Presets から始まります。"
+  }
+ ],
+ "a_savoir": [
+  "最初の起動ではピッチロックがオンです:ピッチのノブを回すと PITCH LOCKED と表示され、黒鍵 4 でオフにします。",
+  "Presets バンクには何も保存できません:A、B、C を使ってください。"
+ ],
+ "source": {
+  "url": "https://github.com/evanyerburgh/niagara-drift/blob/802daa818af060293cae77afec013df3dec0a060/README.md",
+  "commit": "802daa818af060293cae77afec013df3dec0a060"
+ },
+ "d_apres_le_code": false
+}
